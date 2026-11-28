@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "fights": [
   {
    "id": "corrales-freitas",
@@ -4324,7 +4324,7 @@
    "startPrecision": "time",
    "startApprox": false,
    "startSource": "votes-close.json",
-   "status": "scheduled",
+   "status": "completed",
    "tournamentId": null,
    "red": {
     "ua": "Агіт Кабаєл",
@@ -4359,13 +4359,20 @@
    },
    "broadcast": {
     "ua": [
+     "Агіт Кабаєл",
+     "Нельсон Хіса",
      "DAZN"
     ],
     "en": [
+     "Agit Kabayel",
+     "Nelson Hysa",
      "DAZN"
     ]
    },
-   "result": null
+   "result": {
+    "winner": "Агіт Кабаєл",
+    "method": "TKO 2"
+   }
   },
   {
    "id": "kraus-deines",
