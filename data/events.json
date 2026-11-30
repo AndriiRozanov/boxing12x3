@@ -5183,7 +5183,7 @@
    "startApprox": false,
    "startSource": "page date",
    "status": "scheduled",
-   "tournamentId": null,
+   "tournamentId": "paul-doumbe",
    "red": {
     "ua": "Джейк Пол",
     "en": "Jake Paul"
@@ -5219,7 +5219,8 @@
      "Netflix"
     ]
    },
-   "result": null
+   "result": null,
+   "main": true
   }
  ],
  "tournaments": [
@@ -5305,6 +5306,24 @@
     "rojo-biea"
    ],
    "poster": "/images/cards/mexico-vs-the-world.jpg"
+  },
+  {
+   "id": "paul-doumbe",
+   "urls": {
+    "ua": "/ua/cards/paul-doumbe",
+    "en": "/en/cards/paul-doumbe"
+   },
+   "name": {
+    "ua": "Пол – Думбе",
+    "en": "Paul vs Doumbé"
+   },
+   "startDate": "2026-12-24",
+   "venue": "Coca-Cola Arena",
+   "organizer": null,
+   "fights": [
+    "paul-doumbe"
+   ],
+   "poster": "/images/cards/paul-doumbe.jpg"
   },
   {
    "id": "rising-stars-ii",

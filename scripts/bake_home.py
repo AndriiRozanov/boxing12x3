@@ -366,7 +366,7 @@ def hero(lk, key, fl, upcoming):
 
 def build(lk):
     h = H[lk]; k = 'ua' if lk == 'uk' else 'en'; u = lk == 'uk'
-    up = [f for f in D['fights'] if f['status'] == 'scheduled' and f['date'] >= (TODAY - datetime.timedelta(days=1)).isoformat()]
+    up = [f for f in D['fights'] if not f.get('light') and f['status'] == 'scheduled' and f['date'] >= (TODAY - datetime.timedelta(days=1)).isoformat()]
     up.sort(key=lambda f: (f['date'], f['startUtc'] or 'z'))
     evs = events(up)[:12]
     boxes = ''.join(hero(lk, key, fl, up)[0] for key, fl in evs)

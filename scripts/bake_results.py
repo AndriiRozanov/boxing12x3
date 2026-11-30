@@ -90,10 +90,10 @@ if(pend){var nowt=Date.now(),any=false;[].slice.call(pend.querySelectorAll('.fr'
 
 def build(lk):
     s, t = S[lk], T[lk]; u = lk == 'uk'
-    fl = [f for f in D['fights'] if f['status'] == 'completed' and f['red']['ua'] and (f.get('result') or {}).get('winner') and f['urls'].get(k := ('ua' if u else 'en'))]
+    fl = [f for f in D['fights'] if f['status'] == 'completed' and f['red']['ua'] and (f.get('result') or {}).get('winner') and (f.get('urls') or {}).get(k := ('ua' if u else 'en'))]
     fl.sort(key=lambda f: (f['date'], f['startUtc'] or ''), reverse=True)
     today = datetime.datetime.now(datetime.timezone.utc).date()
-    pend = [f for f in D['fights'] if f['status'] == 'scheduled' and f['red']['ua'] and f['urls'].get(k) and (today - datetime.timedelta(days=14)).isoformat() <= f['date'] <= today.isoformat()]
+    pend = [f for f in D['fights'] if f['status'] == 'scheduled' and f['red']['ua'] and (f.get('urls') or {}).get(k) and (today - datetime.timedelta(days=14)).isoformat() <= f['date'] <= today.isoformat()]
     pend.sort(key=lambda f: (f['date'], f['startUtc'] or ''))
     pend_html = (f'<div class="pend" id="pend"><div class="dayh"><b>{t["wait"]}</b></div><div class="list">{"".join(row(f, lk, True) for f in pend)}</div></div>') if pend else ''
     groups = {}

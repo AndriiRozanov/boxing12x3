@@ -1194,6 +1194,33 @@
    "fights": [
     {
      "red": {
+      "ua": "Шантель Кемерон",
+      "en": "Chantelle Cameron"
+     },
+     "blue": {
+      "ua": "Мікаела Маєр",
+      "en": "Mikaela Mayer"
+     },
+     "division": {
+      "en": "Super Welterweight",
+      "ua": "Перша середня вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "WBC",
+       "ua": "WBC",
+       "major": true
+      },
+      {
+       "en": "WBO",
+       "ua": "WBO",
+       "major": true
+      }
+     ]
+    },
+    {
+     "red": {
       "ua": "Джамал Гарві",
       "en": "Jahmal Harvey"
      },
@@ -1223,33 +1250,6 @@
      },
      "rounds": 6,
      "belts": []
-    },
-    {
-     "red": {
-      "ua": "Шантель Кемерон",
-      "en": "Chantelle Cameron"
-     },
-     "blue": {
-      "ua": "Мікаела Маєр",
-      "en": "Mikaela Mayer"
-     },
-     "division": {
-      "en": "Super Welterweight",
-      "ua": "Перша середня вага"
-     },
-     "rounds": null,
-     "belts": [
-      {
-       "en": "WBC",
-       "ua": "WBC",
-       "major": true
-      },
-      {
-       "en": "WBO",
-       "ua": "WBO",
-       "major": true
-      }
-     ]
     }
    ]
   },
