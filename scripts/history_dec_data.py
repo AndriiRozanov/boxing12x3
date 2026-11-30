@@ -66,13 +66,13 @@ e(6, 1997, "Луїсіто Еспіноса KO 6 Карлос Альберто �
   "Титул WBC у напівлегкій вазі.", "WBC featherweight title.")
 e(6, 1997, "Оскар Де Ла Хойя KO 8 Вільфредо Рівера", "Oscar De La Hoya KO 8 Wilfredo Rivera", "Атлантік-Сіті, США", "Atlantic City, USA",
   "Титул WBC у напівсередній вазі.", "WBC welterweight title.")
-e(6, 2008, "Карл Фроч – Жан Паскаль", "Carl Froch – Jean Pascal", "Ноттінгем, Англія", "Nottingham, England",
+e(6, 2008, "Карл Фроч UD 12 Жан Паскаль", "Carl Froch UD 12 Jean Pascal", "Ноттінгем, Англія", "Nottingham, England",
   "Перемога Фроча рішенням суддів. Фроч завоював титул WBC у другій середній вазі.", "Froch won on the judges' decision and took the WBC super middleweight title.")
 e(6, 2008, "Менні Пак'яо RTD 8 Оскар Де Ла Хойя", "Manny Pacquiao RTD 8 Oscar De La Hoya", "Лас-Вегас, США", "Las Vegas, USA",
   "Поєдинок в MGM Grand. Де Ла Хойя не вийшов на дев'ятий раунд.", "The fight at the MGM Grand. De La Hoya did not come out for round nine.", "wDqOnlqRlLo")
 e(6, 2013, "Кшиштоф Влодарчик KO Джакоббе Фрагомені", "Krzysztof Wlodarczyk KO Giacobbe Fragomeni", "Чикаго, США", "Chicago, USA",
   "Перемога Влодарчика нокаутом. Титул WBC у важкій вазі.", "Wlodarczyk won by knockout. WBC cruiserweight title.")
-e(6, 2013, "Акіра Йегаші – Едгар Соса", "Akira Yaegashi – Edgar Sosa", "Токіо, Японія", "Tokyo, Japan",
+e(6, 2013, "Акіра Йегаші UD 12 Едгар Соса", "Akira Yaegashi UD 12 Edgar Sosa", "Токіо, Японія", "Tokyo, Japan",
   "Перемога Йегаші рішенням суддів. Титул WBC у найлегшій вазі.", "Yaegashi won on the judges' decision. WBC flyweight title.")
 # ---- 7-8
 e(7, 1963, "Джої Джарделло PTS 15 Дік Тайгер", "Joey Giardello PTS 15 Dick Tiger", "Атлантік-Сіті, США", "Atlantic City, USA",
@@ -81,7 +81,7 @@ e(7, 1970, "Ербіто Салаваррія KO 2 Чартчай Чіоной",
   "Титул WBC у найлегшій вазі.", "WBC flyweight title.")
 e(7, 1974, "Родольфо Мартінес KO 4 Рафаель Еррера", "Rodolfo Martinez KO 4 Rafael Herrera", "Мерида, Мексика", "Merida, Mexico",
   "Титул WBC у легшій вазі.", "WBC bantamweight title.")
-e(7, 1992, "Умберто Гонсалес – Мельчор Коб Кастро", "Humberto Gonzalez – Melchor Cob Castro", "Інґлвуд, США", "Inglewood, USA",
+e(7, 1992, "Умберто Гонсалес UD 12 Мельчор Коб Кастро", "Humberto Gonzalez UD 12 Melchor Cob Castro", "Інґлвуд, США", "Inglewood, USA",
   "Перемога Гонсалеса рішенням суддів. Титул WBC у першій найлегшій вазі.", "Gonzalez won on the judges' decision. WBC light flyweight title.")
 e(7, 1996, "Рікардо Лопес KO 1 Мюнсуп Пак", "Ricardo Lopez KO 1 Mun-Soop Park", "Індіо, США", "Indio, USA",
   "Титул WBC у мінімальній вазі.", "WBC minimumweight title.")
@@ -93,7 +93,7 @@ e(7, 2019, "Джермалл Чарло KO 7 Деніс Гоган", "Jermall Ch
   "Два нокдауни. Захист титулу WBC у середній вазі.", "Two knockdowns. Defence of the WBC middleweight title.")
 e(8, 1931, "Народився Боб Арум", "Bob Arum was born", "", "",
   "Народився відомий американський боксерський промоутер.", "The famous American boxing promoter was born.")
-e(8, 1979, "Марвін Камель D Мате Парлов", "Marvin Camel D Mate Parlov", "Югославія", "Yugoslavia",
+e(8, 1979, "Марвін Камель D-MD 12 Мате Парлов", "Marvin Camel D-MD 12 Mate Parlov", "Югославія", "Yugoslavia",
   "Нічия в поєдинку за титул WBC у важкій вазі.", "A draw in the fight for the WBC cruiserweight title.")
 e(8, 1984, "Азума Нельсон KO 11 Вільфредо Гомес", "Azumah Nelson KO 11 Wilfredo Gomez", "Сан-Хуан, Пуерто-Рико", "San Juan, Puerto Rico",
   "Титул WBC у напівлегкій вазі.", "WBC featherweight title.")
@@ -120,9 +120,9 @@ e(10, 1975, "Альфредо Ескалера TKO 9 Свен Ерік Паул�
   "Бій у другій напівлегкій вазі.", "A super featherweight bout.")
 e(10, 1982, "Майкл Доукс TKO 1 Майк Вівер", "Michael Dokes TKO 1 Mike Weaver", "Лас-Вегас, США", "Las Vegas, USA",
   "Суперечлива перемога Доукса зупинкою рефері в першому раунді (1:03). Титул WBA у надважкій вазі.", "Dokes won controversially, the referee stopping the bout in round one (1:03). WBA heavyweight title.")
-e(10, 1985, "Дж. Б. Вільямсон – Прінс Мухаммад", "J.B. Williamson – Prince Mohammed", "Інґлвуд, США", "Inglewood, USA",
+e(10, 1985, "Дж. Б. Вільямсон UD 12 Прінс Мухаммад", "J.B. Williamson UD 12 Prince Mohammed", "Інґлвуд, США", "Inglewood, USA",
   "Перемога Вільямсона рішенням суддів за 12 раундів. Напівважка вага.", "Williamson won on the judges' decision over 12 rounds. A light heavyweight bout.")
-e(10, 1986, "Сот Чіталада – Габріель Берналь", "Sot Chitalada – Gabriel Bernal", "Бангкок, Таїланд", "Bangkok, Thailand",
+e(10, 1986, "Сот Чіталада UD 12 Габріель Берналь", "Sot Chitalada UD 12 Gabriel Bernal", "Бангкок, Таїланд", "Bangkok, Thailand",
   "Перемога Чіталади рішенням суддів за 12 раундів. Найлегша вага.", "Chitalada won on the judges' decision over 12 rounds. A flyweight bout.")
 e(10, 1986, "Самарт Паякарун TKO 12 Хуан Меса", "Samart Payakaroon TKO 12 Juan Meza", "Бангкок, Таїланд", "Bangkok, Thailand",
   "Бій у другій легшій вазі.", "A super bantamweight bout.")
@@ -135,7 +135,7 @@ e(10, 1994, "Рікардо Лопес KO 1 Яміль Карабальйо", "R
 # ---- 11-13
 e(11, 1964, "Сандро Маццінгі UD 15 Фортунато Манка", "Sandro Mazzinghi UD 15 Fortunato Manca", "", "",
   "Перемога Маццінгі одностайним рішенням суддів.", "Mazzinghi won on a unanimous decision.")
-e(11, 1982, "Боббі Чакон – Рафаель Лімон", "Bobby Chacon – Rafael Limon", "", "",
+e(11, 1982, "Боббі Чакон UD 15 Рафаель Лімон", "Bobby Chacon UD 15 Rafael Limon", "", "",
   "Перемога Чакона. Це був його другий виграш над Лімоном.", "Chacon won, his second victory over Limon.")
 e(11, 2004, "Віталій Кличко TKO 8 Денні Вільямс", "Vitali Klitschko TKO 8 Danny Williams", "Лас-Вегас, США", "Las Vegas, USA",
   "Титульний поєдинок за пояси WBC та The Ring у надважкій вазі.", "A title fight for the WBC and The Ring heavyweight belts.")
@@ -151,7 +151,7 @@ e(12, 1981, "Сальвадор Санчес UD 15 Пет Коуделл", "Salv
   "Бій у напівлегкій вазі.", "A featherweight bout.")
 e(12, 1986, "Хуліо Сесар Чавес UD 12 Хуан Лапорте", "Julio Cesar Chavez UD 12 Juan Laporte", "Нью-Йорк, США", "New York, USA",
   "Бій у другій напівлегкій вазі.", "A super featherweight bout.")
-e(12, 1986, "Джеймс Сміт – Тім Візерспун", "James Smith – Tim Witherspoon", "США", "USA",
+e(12, 1986, "Джеймс Сміт TKO 1 Тім Візерспун", "James Smith TKO 1 Tim Witherspoon", "США", "USA",
   "Перемога Сміта та завоювання титулу WBA у надважкій вазі (турнір Дона Кінга).", "Smith won and took the WBA heavyweight title (a Don King tournament).")
 e(12, 1992, "Найджел Бенн TKO 11 Ніккі Пайпер", "Nigel Benn TKO 11 Nicky Piper", "Лондон, Англія", "London, England",
   "Бій у другій середній вазі.", "A super middleweight bout.")
@@ -205,11 +205,11 @@ e(18, 1993, "Саймон Браун KO 4 Террі Норріс", "Simon Brown
   "A knockout at 1:06 of round four. Brown won the WBC super welterweight title. The Ring and WBC “Upset of the Year”.")
 e(18, 1993, "Хуліо Сесар Чавес TKO 5 Енді Голліган", "Julio Cesar Chavez TKO 5 Andy Holligan", "Пуебла, Мексика", "Puebla, Mexico",
   "Захист титулу WBC у першій напівсередній вазі.", "Defence of the WBC super lightweight title.")
-e(19, 1980, "Лупе Пінтор – Альберто Давіла", "Lupe Pintor – Alberto Davila", "Лас-Вегас, США", "Las Vegas, USA",
+e(19, 1980, "Лупе Пінтор MD 15 Альберто Давіла", "Lupe Pintor MD 15 Alberto Davila", "Лас-Вегас, США", "Las Vegas, USA",
   "Перемога Пінтора рішенням суддів. Титул WBC у легшій вазі.", "Pintor won on the judges' decision. WBC bantamweight title.")
-e(19, 1986, "Хільберто Роман – Конгторані Паякарун", "Gilberto Roman – Kongtoranee Payakaroon", "Бангкок, Таїланд", "Bangkok, Thailand",
+e(19, 1986, "Хільберто Роман UD 12 Конгторані Паякарун", "Gilberto Roman UD 12 Kongtoranee Payakaroon", "Бангкок, Таїланд", "Bangkok, Thailand",
   "Перемога Романа. Титул WBC у другій найлегшій вазі.", "Roman won. WBC super flyweight title.")
-e(19, 1997, "Тулане Малінга – Робін Рід", "Thulane Malinga – Robin Reid", "Лондон, Англія", "London, England",
+e(19, 1997, "Тулане Малінга UD 12 Робін Рід", "Thulane Malinga UD 12 Robin Reid", "Лондон, Англія", "London, England",
   "Перемога Малінги рішенням суддів за 12 раундів. Титул WBC у другій середній вазі.", "Malinga won on the judges' decision over 12 rounds. WBC super middleweight title.")
 e(19, 1997, "Насім Хамед KO 4 Кевін Келлі", "Naseem Hamed KO 4 Kevin Kelley", "Нью-Йорк, США", "New York, USA",
   "Дебют британця в США.", "The Briton's American debut.")
@@ -223,10 +223,10 @@ e(19, 2014, "Адоніс Стівенсон KO 5 Дмитро Сухоцьки�
   "Нокаут на 2:42 п'ятого раунду. Титули WBC та The Ring у напівважкій вазі.", "A knockout at 2:42 of round five. WBC and The Ring light heavyweight titles.")
 e(19, 2020, "Ілунга Макабу KO 7 Оланреваджу Дуродола", "Ilunga Makabu KO 7 Olanrewaju Durodola", "Кіншаса, ДР Конго", "Kinshasa, DR Congo",
   "Титул WBC у важкій вазі.", "WBC cruiserweight title.")
-e(19, 2020, "Сауль «Канело» Альварес – Каллум Сміт", "Saul “Canelo” Alvarez – Callum Smith", "Сан-Антоніо, США", "San Antonio, USA",
+e(19, 2020, "Сауль «Канело» Альварес UD 12 Каллум Сміт", "Saul “Canelo” Alvarez UD 12 Callum Smith", "Сан-Антоніо, США", "San Antonio, USA",
   "Перемога Альвареса рішенням суддів. Титул WBC у другій середній вазі.", "Alvarez won on the judges' decision. WBC super middleweight title.")
 # ---- 20-30
-e(20, 1946, "Шугар Рей Робінсон – Томмі Белл", "Sugar Ray Robinson – Tommy Bell", "Нью-Йорк, США (Медісон-сквер-гарден)", "New York, USA (Madison Square Garden)",
+e(20, 1946, "Шугар Рей Робінсон UD 15 Томмі Белл", "Sugar Ray Robinson UD 15 Tommy Bell", "Нью-Йорк, США (Медісон-сквер-гарден)", "New York, USA (Madison Square Garden)",
   "Перемога Робінсона. Він здобув перший світовий титул у напівсередній вазі після п'яти років очікування.", "Robinson won. He took his first world welterweight title after five years of waiting.")
 e(21, 1974, "Роберто Дюран TKO 1 Масатака Такаяма", "Roberto Duran TKO 1 Masataka Takayama", "Сан-Хосе, Коста-Рика", "San Jose, Costa Rica",
   "Кілька нокдаунів. Бій у легкій вазі.", "Several knockdowns. A lightweight bout.")
@@ -239,19 +239,19 @@ e(21, 2024, "Сергій Богачук TKO 6 Ішмаель Девіс", "Serh
   "Відмова бійця. Андеркард Usyk–Fury II.", "The opponent retired. The undercard of Usyk–Fury II.")
 e(21, 2024, "Мозес Ітаума KO 1 Демсі Маккін", "Moses Itauma KO 1 Demsey McKean", "Ер-Ріяд, Саудівська Аравія", "Riyadh, Saudi Arabia",
   "Перемога в першому раунді (KO / TKO). Андеркард Usyk–Fury II.", "A first-round win (KO / TKO). The undercard of Usyk–Fury II.")
-e(23, 1993, "Ясуей Якушіджі – Чон Іль Бьон", "Yasuei Yakushiji – Jung-Il Byun", "", "",
+e(23, 1993, "Ясуей Якушіджі SD 12 Чон Іль Бьон", "Yasuei Yakushiji SD 12 Jung-Il Byun", "", "",
   "Перемога Якушіджі та завоювання титулу WBC в легшій вазі.", "Yakushiji won and took the WBC bantamweight title.")
 e(23, 2008, "Дайсуке Найто TKO 11 Шінго Ямагучі", "Daisuke Naito TKO 11 Shingo Yamaguchi", "", "",
   "Бій у найлегшій вазі.", "A flyweight bout.")
-e(23, 2011, "Понгсаклек Вонджонкгам – Хірофумі Мукаї", "Pongsaklek Wonjongkam – Hirofumi Mukai", "", "",
+e(23, 2011, "Понгсаклек Вонджонкгам D-TD1 Хірофумі Мукаї", "Pongsaklek Wonjongkam D-TD1 Hirofumi Mukai", "", "",
   "Технічна нічия в першому раунді через випадкове зіткнення головами.", "A technical draw in round one after an accidental clash of heads.")
 e(23, 2011, "Компаяк Порпрамук – Адріан Ернандес", "Kompayak Porpramook – Adrian Hernandez", "", "",
   "Перемога Порпрамука в домашньому бою та завоювання пояса WBC.", "Porpramook won at home and took the WBC belt.")
 e(23, 2019, "Кеншіро Тераджі TKO 4 Ренді Петалкорін", "Kenshiro Teraji TKO 4 Randy Petalcorin", "", "",
   "Три нокдауни в третьому раунді. Титул WBC у першій найлегшій вазі.", "Three knockdowns in round three. WBC light flyweight title.")
 e(23, 2023, "Вечір боксу «Day of Reckoning»", "“Day of Reckoning” boxing night", "Саудівська Аравія", "Saudi Arabia",
-  "Масштабний турнір за участю Ентоні Джошуа (хедлайнер) і Деонтея Вайлдера. Джошуа переміг Отто Валліна технічним нокаутом у п'ятому раунді, Джозеф Паркер переміг Вайлдера одностайним рішенням.",
-  "A major card headlined by Anthony Joshua, with Deontay Wilder also on the bill. Joshua stopped Otto Wallin in round five, and Joseph Parker beat Wilder on a unanimous decision.")
+  "Масштабний турнір за участю Ентоні Джошуа (хедлайнер) і Деонтея Вайлдера. Результати вечора:<br>Ентоні Джошуа RTD 5 Отто Валлін<br>Джозеф Паркер UD 12 Деонтей Вайлдер<br>Джей Опетая KO 1 Елліс Зорро<br>Агіт Кабаєл TKO 4 Арсланбек Махмудов<br>Даніель Дюбуа TKO 10 Джаррелл Міллер<br>Френк Санчес TKO 7 Джуніор Фа<br>Філіп Хргович TKO 1 Марк Де Морі",
+  "A major card headlined by Anthony Joshua, with Deontay Wilder also on the bill. Results of the night:<br>Anthony Joshua RTD 5 Otto Wallin<br>Joseph Parker UD 12 Deontay Wilder<br>Jai Opetaia KO 1 Ellis Zorro<br>Agit Kabayel TKO 4 Arslanbek Makhmudov<br>Daniel Dubois TKO 10 Jarrell Miller<br>Frank Sanchez TKO 7 Junior Fa<br>Filip Hrgovic TKO 1 Mark De Mori")
 e(26, 1908, "Джек Джонсон TKO 14 Томмі Бернс", "Jack Johnson TKO 14 Tommy Burns", "Сідней, Австралія", "Sydney, Australia",
   "Джонсон став першим темношкірим чемпіоном світу у надважкій вазі.", "Johnson became the first Black heavyweight world champion.")
 e(26, 2023, "Наоя Іноуе TKO 10 Марлон Тапалес", "Naoya Inoue TKO 10 Marlon Tapales", "Токіо, Японія", "Tokyo, Japan",
