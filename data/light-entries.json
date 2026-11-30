@@ -1,0 +1,1326 @@
+{
+ "note": "Light entries: fights without their own page. Shown only in the calendar (no badge, not on the home page). Hand-maintained; read by scripts/bake_calendar.py. When a fight gets a page, delete it here.",
+ "events": [
+  {
+   "id": "le-12-02-gensan",
+   "date": "2026-12-02",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Villa Kristen Resort and Hotel",
+    "cityUa": "Дженерал-Сантос",
+    "cityEn": "General Santos City",
+    "countryIso": "PH",
+    "continent": "Asia",
+    "lat": 6.1164,
+    "lon": 125.1716
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Марлон Тапалес",
+      "en": "Marlon Tapales"
+     },
+     "blue": {
+      "ua": "Браян Джеймс Вайлд",
+      "en": "Bryan James Wild"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-04-antigua",
+   "date": "2026-12-04",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "La Polvora",
+    "cityUa": "Антигуа-Гватемала",
+    "cityEn": "Antigua Guatemala",
+    "countryIso": "GT",
+    "continent": "North America",
+    "lat": 14.5586,
+    "lon": -90.7295
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Вайєтт Трухільйо",
+      "en": "Wyatt Trujillo"
+     },
+     "blue": {
+      "ua": "Ефраїн Урена",
+      "en": "Efrain Urena"
+     },
+     "division": {
+      "en": "Super Middleweight",
+      "ua": "Друга середня вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "Vacant WBF World",
+       "ua": "Вакантний WBF World",
+       "major": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "le-12-04-hamilton",
+   "date": "2026-12-04",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Claudelands Arena",
+    "cityUa": "Гамільтон",
+    "cityEn": "Hamilton",
+    "countryIso": "NZ",
+    "continent": "Oceania",
+    "lat": -37.787,
+    "lon": 175.2793
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Макс Макінтайр",
+      "en": "Max McIntyre"
+     },
+     "blue": {
+      "ua": "Френсіс Вайтай",
+      "en": "Francis Waitai"
+     },
+     "division": {
+      "en": "Super Middleweight",
+      "ua": "Друга середня вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "Vacant IBF Pan Pacific",
+       "ua": "Вакантний IBF Pan Pacific",
+       "major": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "le-12-04-istanbul",
+   "date": "2026-12-04",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Sinan Erdem Sport Complex",
+    "cityUa": "Стамбул",
+    "cityEn": "Istanbul",
+    "countryIso": "TR",
+    "continent": "Europe",
+    "lat": 40.9898,
+    "lon": 28.8365
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Хасанбой Дусматов",
+      "en": "Hasanboy Dusmatov"
+     },
+     "blue": {
+      "ua": "Родерік Баутіста",
+      "en": "Roderick Bautista"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-04-copper",
+   "date": "2026-12-04",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Copper Box Arena",
+    "cityUa": "Лондон",
+    "cityEn": "London",
+    "countryIso": "GB",
+    "continent": "Europe",
+    "lat": 51.5435,
+    "lon": -0.0158
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Адам Азім",
+      "en": "Adam Azim"
+     },
+     "blue": {
+      "ua": "Габріель Голлас Валенсуела",
+      "en": "Gabriel Gollaz Valenzuela"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Франческа Геннессі",
+      "en": "Francesca Hennessy"
+     },
+     "blue": {
+      "ua": "Йоганна Вонью",
+      "en": "Johanna Wonyou"
+     },
+     "division": {
+      "en": "Bantamweight",
+      "ua": "Легша вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "WBC Interim",
+       "ua": "WBC Interim",
+       "major": true
+      }
+     ]
+    },
+    {
+     "red": {
+      "ua": "Фрейзер Кларк",
+      "en": "Frazer Clarke"
+     },
+     "blue": {
+      "ua": "TBA",
+      "en": "TBA"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-05-gien",
+   "date": "2026-12-05",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Salle Cuiry",
+    "cityUa": "Жьєн",
+    "cityEn": "Gien",
+    "countryIso": "FR",
+    "continent": "Europe",
+    "lat": 47.6903,
+    "lon": 2.6317
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Ефрем Барико",
+      "en": "Ephrem Bariko"
+     },
+     "blue": {
+      "ua": "Ентоні Саес",
+      "en": "Anthony Saez"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-05-paranaque",
+   "date": "2026-12-05",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "The Flash Grand Ballroom of the Elorde Sports Complex",
+    "cityUa": "Паранаке",
+    "cityEn": "Parañaque",
+    "countryIso": "PH",
+    "continent": "Asia",
+    "lat": 14.4793,
+    "lon": 121.0198
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Джон Вінсент Панґга",
+      "en": "John Vincent Pangga"
+     },
+     "blue": {
+      "ua": "Кеннет Албіно",
+      "en": "Kenneth Albino"
+     },
+     "division": {
+      "en": "Super Flyweight",
+      "ua": "Друга найлегша вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "Vacant WBO Asia Pacific Youth",
+       "ua": "Вакантний WBO Asia Pacific Youth",
+       "major": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "le-12-05-harrow",
+   "date": "2026-12-05",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Harrow Leisure Centre",
+    "cityUa": "Гарроу",
+    "cityEn": "Harrow",
+    "countryIso": "GB",
+    "continent": "Europe",
+    "lat": 51.5898,
+    "lon": -0.3346
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Елліс Зорро",
+      "en": "Ellis Zorro"
+     },
+     "blue": {
+      "ua": "Росс Макгуайґан",
+      "en": "Ross McGuigan"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-05-glendale",
+   "date": "2026-12-05",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Desert Diamond Arena",
+    "cityUa": "Глендейл",
+    "cityEn": "Glendale",
+    "countryIso": "US",
+    "continent": "North America",
+    "lat": 33.5319,
+    "lon": -112.2606
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Вірджіл Ортіс-молодший",
+      "en": "Vergil Ortiz Jr"
+     },
+     "blue": {
+      "ua": "Браян Мендоса",
+      "en": "Brian Mendoza"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Еміліано Варгас",
+      "en": "Emiliano Vargas"
+     },
+     "blue": {
+      "ua": "Омар Хуарес",
+      "en": "Omar Juarez"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Нікіта Цзю",
+      "en": "Nikita Tszyu"
+     },
+     "blue": {
+      "ua": "Роберто Валенсуела-молодший",
+      "en": "Roberto Valenzuela Jr"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-10-vale",
+   "date": "2026-12-10",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Vale Sports Arena",
+    "cityUa": "Кардіфф",
+    "cityEn": "Cardiff",
+    "countryIso": "GB",
+    "continent": "Europe",
+    "lat": 51.4816,
+    "lon": -3.1791
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Джеймі Чікева",
+      "en": "Jeamie Tshikeva"
+     },
+     "blue": {
+      "ua": "Джастіс Хуні",
+      "en": "Justis Huni"
+     },
+     "division": {
+      "en": "Heavyweight",
+      "ua": "Надважка вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "Vacant Commonwealth",
+       "ua": "Вакантний Commonwealth",
+       "major": false
+      }
+     ]
+    },
+    {
+     "red": {
+      "ua": "Султан Альмохаммед",
+      "en": "Sultan Almohammed"
+     },
+     "blue": {
+      "ua": "Хорхе Бальмаседа",
+      "en": "Jorge Balmaceda"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-10-orlando",
+   "date": "2026-12-10",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Caribe Royale Orlando",
+    "cityUa": "Орландо",
+    "cityEn": "Orlando",
+    "countryIso": "US",
+    "continent": "North America",
+    "lat": 28.3626,
+    "lon": -81.512
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Робейсі Рамірес",
+      "en": "Robeisy Ramirez"
+     },
+     "blue": {
+      "ua": "Хесус Еммануель Домінгес Акоста",
+      "en": "Jesus Emmanuel Dominguez Acosta"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-11-principality",
+   "date": "2026-12-11",
+   "group": "fury-joshua",
+   "platform": "Netflix",
+   "venue": {
+    "name": "Principality Stadium",
+    "cityUa": "Кардіфф",
+    "cityEn": "Cardiff",
+    "countryIso": "GB",
+    "continent": "Europe",
+    "lat": 51.4782,
+    "lon": -3.1826
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Хаято Цуцумі",
+      "en": "Hayato Tsutsumi"
+     },
+     "blue": {
+      "ua": "Віктор Пасільяс",
+      "en": "Victor Pasillas"
+     },
+     "division": {
+      "en": "Super Featherweight",
+      "ua": "Друга напівлегка вага"
+     },
+     "rounds": 12,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Джо Кордіна",
+      "en": "Joe Cordina"
+     },
+     "blue": {
+      "ua": "Маурісіо Лара",
+      "en": "Mauricio Lara"
+     },
+     "division": {
+      "en": "Lightweight",
+      "ua": "Легка вага"
+     },
+     "rounds": 10,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Мозес Джоллі",
+      "en": "Moses Jolly"
+     },
+     "blue": {
+      "ua": "Ігор Адієль Маседу",
+      "en": "Igor Adiel Macedo"
+     },
+     "division": {
+      "en": "Heavyweight",
+      "ua": "Надважка вага"
+     },
+     "rounds": 10,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Константіно Нанга",
+      "en": "Constantino Nanga"
+     },
+     "blue": {
+      "ua": "Леррон Річардс",
+      "en": "Lerrone Richards"
+     },
+     "division": {
+      "en": "Light Heavyweight",
+      "ua": "Напівважка вага"
+     },
+     "rounds": 8,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Да'Мейзон Ванхаутер",
+      "en": "Da'Mazion Vanhouter"
+     },
+     "blue": {
+      "ua": "Майкл Ессомба",
+      "en": "Michael Essomba"
+     },
+     "division": {
+      "en": "Heavyweight",
+      "ua": "Надважка вага"
+     },
+     "rounds": 8,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Рейто Цуцумі",
+      "en": "Reito Tsutsumi"
+     },
+     "blue": {
+      "ua": "Мухіб Фазелдін",
+      "en": "Muheeb Fazeldin"
+     },
+     "division": {
+      "en": "Super Featherweight",
+      "ua": "Друга напівлегка вага"
+     },
+     "rounds": 8,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Майкі Таллон",
+      "en": "Mikie Tallon"
+     },
+     "blue": {
+      "ua": "Шон Брюс",
+      "en": "Sean Bruce"
+     },
+     "division": {
+      "en": "Super Flyweight",
+      "ua": "Друга найлегша вага"
+     },
+     "rounds": 6,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Мохаммед Алакель",
+      "en": "Mohammed Alakel"
+     },
+     "blue": {
+      "ua": "Роджер Рівера",
+      "en": "Rogger Rivera"
+     },
+     "division": {
+      "en": "Super Featherweight",
+      "ua": "Друга напівлегка вага"
+     },
+     "rounds": 6,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Одел Камара",
+      "en": "Odel Kamara"
+     },
+     "blue": {
+      "ua": "Патрік Матейчек",
+      "en": "Patrik Matejcek"
+     },
+     "division": {
+      "en": "Super Welterweight",
+      "ua": "Перша середня вага"
+     },
+     "rounds": 4,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Роман Ф'юрі",
+      "en": "Roman Fury"
+     },
+     "blue": {
+      "ua": "Адам Коларік",
+      "en": "Adam Kolarik"
+     },
+     "division": {
+      "en": "Heavyweight",
+      "ua": "Надважка вага"
+     },
+     "rounds": 4,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-12-ottawa",
+   "date": "2026-12-12",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Hard Rock Casino Ottawa",
+    "cityUa": "Оттава",
+    "cityEn": "Ottawa",
+    "countryIso": "CA",
+    "continent": "North America",
+    "lat": 45.4215,
+    "lon": -75.6972
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Вадим Клим",
+      "en": "Vadym Klym"
+     },
+     "blue": {
+      "ua": "Брендон Паласіос Рейєс",
+      "en": "Brandon Palacios Reyes"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-12-monaco",
+   "date": "2026-12-12",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Salle des Étoiles",
+    "cityUa": "Монте-Карло",
+    "cityEn": "Monte Carlo",
+    "countryIso": "MC",
+    "continent": "Europe",
+    "lat": 43.7384,
+    "lon": 7.4246
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Джош Падлі",
+      "en": "Josh Padley"
+     },
+     "blue": {
+      "ua": "Мусса Голам",
+      "en": "Moussa Gholam"
+     },
+     "division": {
+      "en": "Super Featherweight",
+      "ua": "Друга напівлегка вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "WBA Interim",
+       "ua": "WBA Interim",
+       "major": true
+      }
+     ]
+    },
+    {
+     "red": {
+      "ua": "Девід Аделеї",
+      "en": "David Adeleye"
+     },
+     "blue": {
+      "ua": "TBA",
+      "en": "TBA"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Лео Атанг",
+      "en": "Leo Atang"
+     },
+     "blue": {
+      "ua": "TBA",
+      "en": "TBA"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-12-unknown",
+   "date": "2026-12-12",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": null,
+    "cityUa": null,
+    "cityEn": null,
+    "countryIso": null,
+    "continent": null,
+    "lat": null,
+    "lon": null
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Дмітрій Бівол",
+      "en": "Dmitrii Bivol"
+     },
+     "blue": {
+      "ua": "Каллум Сміт",
+      "en": "Callum Smith"
+     },
+     "division": {
+      "en": "Light Heavyweight",
+      "ua": "Напівважка вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "IBF",
+       "ua": "IBF",
+       "major": true
+      },
+      {
+       "en": "WBA",
+       "ua": "WBA",
+       "major": true
+      },
+      {
+       "en": "WBO",
+       "ua": "WBO",
+       "major": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "le-12-13-goldcoast",
+   "date": "2026-12-13",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Cbus Super Stadium",
+    "cityUa": "Голд-Кост",
+    "cityEn": "Gold Coast",
+    "countryIso": "AU",
+    "continent": "Oceania",
+    "lat": -28.0722,
+    "lon": 153.3834
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Ерісланді Лара",
+      "en": "Erislandy Lara"
+     },
+     "blue": {
+      "ua": "Тім Цзю",
+      "en": "Tim Tszyu"
+     },
+     "division": {
+      "en": "Middleweight",
+      "ua": "Середня вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "WBA",
+       "ua": "WBA",
+       "major": true
+      }
+     ]
+    },
+    {
+     "red": {
+      "ua": "Джермелл Чарло",
+      "en": "Jermell Charlo"
+     },
+     "blue": {
+      "ua": "Брок Джарвіс",
+      "en": "Brock Jarvis"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-13-ichinomiya",
+   "date": "2026-12-13",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "City Gymnasium",
+    "cityUa": "Ітіномія",
+    "cityEn": "Ichinomiya",
+    "countryIso": "JP",
+    "continent": "Asia",
+    "lat": 35.304,
+    "lon": 136.803
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Отоя Інузука",
+      "en": "Otoya Inuzuka"
+     },
+     "blue": {
+      "ua": "Рюшо Ендо",
+      "en": "Ryusho Endo"
+     },
+     "division": {
+      "en": "Flyweight",
+      "ua": "Найлегша вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "Vacant WBC Youth World",
+       "ua": "Вакантний WBC Youth World",
+       "major": false
+      }
+     ]
+    },
+    {
+     "red": {
+      "ua": "Ренто Міядзава",
+      "en": "Rento Miyazawa"
+     },
+     "blue": {
+      "ua": "Джунні Бугас",
+      "en": "Junny Bugas"
+     },
+     "division": {
+      "en": "Minimumweight",
+      "ua": "Мінімальна вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "WBC Youth World",
+       "ua": "WBC Youth World",
+       "major": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "le-12-15-paris",
+   "date": "2026-12-15",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Palais de la Mutualité",
+    "cityUa": "Париж",
+    "cityEn": "Paris",
+    "countryIso": "FR",
+    "continent": "Europe",
+    "lat": 48.8498,
+    "lon": 2.3479
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Анауель Нгамісенге",
+      "en": "Anauel Ngamissengue"
+     },
+     "blue": {
+      "ua": "Есківа Фалкао",
+      "en": "Esquiva Falcao"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-17-cosprings",
+   "date": "2026-12-17",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Norris Event Center",
+    "cityUa": "Колорадо-Спрінгс",
+    "cityEn": "Colorado Springs",
+    "countryIso": "US",
+    "continent": "North America",
+    "lat": 38.8339,
+    "lon": -104.8214
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Трой Неш",
+      "en": "Troy Nash"
+     },
+     "blue": {
+      "ua": "Адан Гонсалес",
+      "en": "Adan Gonzales"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-19-surfers",
+   "date": "2026-12-19",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Mantra on View Hotel",
+    "cityUa": "Серферс-Парадайз",
+    "cityEn": "Surfers Paradise",
+    "countryIso": "AU",
+    "continent": "Oceania",
+    "lat": -28.0027,
+    "lon": 153.4306
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Девід Н'їка",
+      "en": "David Nyika"
+     },
+     "blue": {
+      "ua": "Джоел Тамбве Джеко",
+      "en": "Joel Tambwe Djeko"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-19-laval",
+   "date": "2026-12-19",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": null,
+    "cityUa": "Лаваль",
+    "cityEn": "Laval",
+    "countryIso": "FR",
+    "continent": "Europe",
+    "lat": 48.0698,
+    "lon": -0.7733
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Жорді Вейс",
+      "en": "Jordy Weiss"
+     },
+     "blue": {
+      "ua": "Ксолісані Ндонґені",
+      "en": "Xolisani Ndongeni"
+     },
+     "division": {
+      "en": "Welterweight",
+      "ua": "Напівсередня вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "Vacant IBO Inter-Continental",
+       "ua": "Вакантний IBO Inter-Continental",
+       "major": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "le-12-19-oberhausen",
+   "date": "2026-12-19",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Rudolf Weber-Arena",
+    "cityUa": "Оберхаузен",
+    "cityEn": "Oberhausen",
+    "countryIso": "DE",
+    "continent": "Europe",
+    "lat": 51.4909,
+    "lon": 6.8808
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Гюсейн Джинкара",
+      "en": "Huseyin Cinkara"
+     },
+     "blue": {
+      "ua": "Васіль Дуцар",
+      "en": "Vasil Ducar"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-19-belfast",
+   "date": "2026-12-19",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "The SSE Arena (Odyssey Arena)",
+    "cityUa": "Белфаст",
+    "cityEn": "Belfast",
+    "countryIso": "GB",
+    "continent": "Europe",
+    "lat": 54.6076,
+    "lon": -5.9141
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Ентоні Какаче",
+      "en": "Anthony Cacace"
+     },
+     "blue": {
+      "ua": "Нік Болл",
+      "en": "Nick Ball"
+     },
+     "division": {
+      "en": "Super Featherweight",
+      "ua": "Друга напівлегка вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "WBA Super",
+       "ua": "WBA Super",
+       "major": true
+      }
+     ]
+    },
+    {
+     "red": {
+      "ua": "Льюїс Крокер",
+      "en": "Lewis Crocker"
+     },
+     "blue": {
+      "ua": "Оуен Купер",
+      "en": "Owen Cooper"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-19-sf",
+   "date": "2026-12-19",
+   "group": "haney-paro",
+   "platform": null,
+   "venue": {
+    "name": "Chase Center",
+    "cityUa": "Сан-Франциско",
+    "cityEn": "San Francisco",
+    "countryIso": "US",
+    "continent": "North America",
+    "lat": 37.768,
+    "lon": -122.3877
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Хесус Алехандро Рамос-молодший",
+      "en": "Jesus Alejandro Ramos Jr"
+     },
+     "blue": {
+      "ua": "Френсіс Гоґан",
+      "en": "Francis Hogan"
+     },
+     "division": {
+      "en": "Middleweight",
+      "ua": "Середня вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "WBC Interim",
+       "ua": "WBC Interim",
+       "major": true
+      }
+     ]
+    },
+    {
+     "red": {
+      "ua": "Браян Норман-молодший",
+      "en": "Brian Norman Jr"
+     },
+     "blue": {
+      "ua": "Абель Рамос",
+      "en": "Abel Ramos"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  },
+  {
+   "id": "le-12-20-accra",
+   "date": "2026-12-20",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "The Grand Arena",
+    "cityUa": "Акра",
+    "cityEn": "Accra",
+    "countryIso": "GH",
+    "continent": "Africa",
+    "lat": 5.6037,
+    "lon": -0.187
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Теофіл Кпакпо Аллоті",
+      "en": "Theophilous Kpakpo Allotey"
+     },
+     "blue": {
+      "ua": "Чарлі Едвардс",
+      "en": "Charlie Edwards"
+     },
+     "division": {
+      "en": "Super Flyweight",
+      "ua": "Друга найлегша вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "WBO Global",
+       "ua": "WBO Global",
+       "major": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "le-12-24-dubai",
+   "date": "2026-12-24",
+   "group": "paul-doumbe",
+   "platform": null,
+   "venue": {
+    "name": "Coca-Cola Arena",
+    "cityUa": "Дубай",
+    "cityEn": "Dubai",
+    "countryIso": "AE",
+    "continent": "Asia",
+    "lat": 25.2064,
+    "lon": 55.2625
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Джамал Гарві",
+      "en": "Jahmal Harvey"
+     },
+     "blue": {
+      "ua": "Крейг Морган",
+      "en": "Craig Morgan"
+     },
+     "division": {
+      "en": "Lightweight",
+      "ua": "Легка вага"
+     },
+     "rounds": 8,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Алістер Оверім",
+      "en": "Alistair Overeem"
+     },
+     "blue": {
+      "ua": "Бабаджамі Мануа",
+      "en": "Babajami Manuwa"
+     },
+     "division": {
+      "en": "Heavyweight",
+      "ua": "Надважка вага"
+     },
+     "rounds": 6,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Шантель Кемерон",
+      "en": "Chantelle Cameron"
+     },
+     "blue": {
+      "ua": "Мікаела Маєр",
+      "en": "Mikaela Mayer"
+     },
+     "division": {
+      "en": "Super Welterweight",
+      "ua": "Перша середня вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "WBC",
+       "ua": "WBC",
+       "major": true
+      },
+      {
+       "en": "WBO",
+       "ua": "WBO",
+       "major": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "le-12-26-incheon",
+   "date": "2026-12-26",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": "Nova Boxing Gymnasium",
+    "cityUa": "Інчхон",
+    "cityEn": "Incheon",
+    "countryIso": "KR",
+    "continent": "Asia",
+    "lat": 37.4563,
+    "lon": 126.7052
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Су Хьон Лім",
+      "en": "Su Hyeon Im"
+     },
+     "blue": {
+      "ua": "Хьон У Ю",
+      "en": "Hyun Woo Yuh"
+     },
+     "division": {
+      "en": "Super Lightweight",
+      "ua": "Перша напівсередня вага"
+     },
+     "rounds": null,
+     "belts": [
+      {
+       "en": "South Korean title",
+       "ua": "Пояс Південної Кореї",
+       "major": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "le-12-31-unknown",
+   "date": "2026-12-31",
+   "group": null,
+   "platform": null,
+   "venue": {
+    "name": null,
+    "cityUa": null,
+    "cityEn": null,
+    "countryIso": null,
+    "continent": null,
+    "lat": null,
+    "lon": null
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Дайґо Хіґа",
+      "en": "Daigo Higa"
+     },
+     "blue": {
+      "ua": "Йоннайкер Рондон",
+      "en": "Yonnaiquer Rondon"
+     },
+     "division": null,
+     "rounds": null,
+     "belts": []
+    }
+   ]
+  }
+ ]
+}

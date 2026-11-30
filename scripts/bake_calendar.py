@@ -12,6 +12,26 @@ MS = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath
 D = json.load(open(f'{R}/data/events.json', encoding='utf-8'))
 TODAY = datetime.datetime.now(datetime.timezone.utc).date()
 TOUR = {t['id']: t for t in D['tournaments']}
+
+# ---- light entries: fights without their own page (data/light-entries.json), shown only in the calendar
+def load_light():
+    p = f'{R}/data/light-entries.json'
+    if not os.path.exists(p): return []
+    out = []
+    for e in json.load(open(p, encoding='utf-8'))['events']:
+        for i, x in enumerate(e['fights']):
+            dv = x.get('division') or {}
+            plat = e.get('platform')
+            out.append({'id': f"{e['id']}-{i + 1}", 'urls': None, 'light': True, 'group': e.get('group') or e['id'], 'date': e['date'], 'startUtc': None,
+                'startPrecision': 'date', 'startApprox': False, 'status': 'scheduled', 'tournamentId': e['group'] if e.get('group') in TOUR else None,
+                'red': x['red'], 'blue': x['blue'], 'division': {'ua': dv.get('ua'), 'en': dv.get('en')}, 'rounds': x.get('rounds'),
+                'belts': [b['ua'] for b in x.get('belts') or []], 'beltsEn': [b['en'] for b in x.get('belts') or []], 'beltMajor': [b['major'] for b in x.get('belts') or []],
+                'pa': None, 'ko': None, 'main': i == 0 and not e.get('group'),
+                'venue': {'name': e['venue']['name'], 'cityUa': e['venue']['cityUa'], 'cityEn': e['venue']['cityEn'], 'countryIso': e['venue']['countryIso'],
+                          'continent': e['venue']['continent'], 'tz': None, 'lat': e['venue']['lat'], 'lon': e['venue']['lon']},
+                'broadcast': {'ua': [plat] if plat else [], 'en': [plat] if plat else []}, 'result': None})
+    return out
+D['fights'] = D['fights'] + load_light()
 BASE = 'https://boxing12x3.com'
 
 S = {
@@ -54,6 +74,9 @@ S = {
    footer=[('/en', 'Home'), ('/en/scorecard', 'Scorecard'), ('/en/guide', 'Guide'), ('/en/height-compare', 'Height Compare'), ('/en/about', 'About'), ('/privacy', 'Privacy')],
    home='/en', ph_fights=('fight', 'fights', 'fights'), cx_ph=('cancelled', 'cancelled', 'cancelled'), repl_tag='Replacement', instead='replaces', why_even='Even odds', why_belts='Two belts at stake', why_ko='Heavy hitters', night_tag='Worth staying up', night_start='card starts around {t}'),
 }
+
+S['uk']['countries'].update({'PH': 'Філіппіни', 'GT': 'Гватемала', 'NZ': 'Нова Зеландія', 'TR': 'Туреччина', 'FR': 'Франція', 'MC': 'Монако', 'KR': 'Південна Корея', 'GH': 'Гана'})
+S['en']['countries'].update({'PH': 'Philippines', 'GT': 'Guatemala', 'NZ': 'New Zealand', 'TR': 'Turkey', 'FR': 'France', 'MC': 'Monaco', 'KR': 'South Korea', 'GH': 'Ghana'})
 
 CSS = """
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -168,6 +191,7 @@ a.fr:hover{background:#fcfbf9}
 .nt[hidden]{display:none}
 .nt b{display:inline-flex;align-items:center;line-height:1;background:#111;color:#fff;font-size:11px;font-weight:700;padding:4px 9px 5px;border-radius:4px;letter-spacing:.02em}
 .tag.tour{background:var(--red-l);color:var(--red)}
+.tag.bm{background:#111;color:#fff}
 .tag.watch{background:#111;color:#fff}
 .fa{flex-shrink:0;padding:0 14px;display:flex;align-items:center;color:var(--muted);font-size:15px}
 .empty{display:none;background:var(--card);border:0.5px solid var(--border);border-radius:var(--r);padding:24px;text-align:center;color:#555}
@@ -268,7 +292,7 @@ function render(){
    list.appendChild(hd);box=document.createElement('div');box.className='list';list.appendChild(box);cxd=null;}
   var t=r.tm;
   if(r.start){t.innerHTML='<b>'+hm(new Date(r.start),tz)+'</b>';}
-  else{t.innerHTML='<b class="tba">'+(r.el.classList.contains('cx')?'–':T.tba)+'</b>';}
+  else{t.innerHTML='<b class="tba">'+(r.el.classList.contains('cx')||r.el.classList.contains('light')?'–':T.tba)+'</b>';}
   if(r.nt){var hh=r.start?hm(new Date(r.start),tz):'';var hr=hh?parseInt(hh.slice(0,2),10):-1;
    if(hr>=0&&hr<8){var rm=Math.round((parseInt(hh.slice(0,2),10)*60+parseInt(hh.slice(3),10))/60)%24;var ts=(rm<10?'0':'')+rm+':00';
     r.nt.querySelector('span').textContent=r.nt.getAttribute('data-r')+' · '+T.night_start.replace('{t}',ts);r.nt.hidden=false;}else{r.nt.hidden=true;}}
@@ -372,7 +396,8 @@ def row_html(f, lk):
     iso = (v.get('countryIso') or '')
     t = TOUR.get(f.get('tournamentId'))
     tname = (t['name']['ua' if u else 'en'] if t else None)
-    href = f['urls']['ua' if u else 'en']
+    href = (f['urls'] or {}).get('ua' if u else 'en') if f['urls'] else None
+    light = bool(f.get('light'))
     bc = (f['broadcast']['ua' if u else 'en'] or [None])[0]
     cx = f['status'] == 'cancelled'
     tags = ''
@@ -380,10 +405,12 @@ def row_html(f, lk):
     rep_ = f.get('replaces') or []
     if rep_ and not cx: tags += f'<span class="tag repl">{s["repl_tag"]}</span>'
     if bc and not cx: tags += f'<span class="tag watch">{esc(bc.split(" · ")[0])}</span>'
-    for x in ((f.get('beltsEn') if not u and f.get('beltsEn') else f['belts']) or [])[:2]: tags += f'<span class="tag">{esc(x)}</span>'
+    bl = (f.get('beltsEn') if not u and f.get('beltsEn') else f['belts']) or []
+    bm = f.get('beltMajor') or []
+    for i, x in enumerate(bl[:3] if light else bl[:2]): tags += f'<span class="tag{" bm" if i < len(bm) and bm[i] else ""}">{esc(x)}</span>'
     if tname: tags += f'<span class="tag tour">{esc(tname)}</span>'
     why = []
-    if f['status'] == 'scheduled':
+    if f['status'] == 'scheduled' and not light:
         pa = f.get('pa')
         if pa is not None and abs(pa - 50) <= 6: why.append((s['why_even'], f'{s["why_even"].lower()} {pa} / {100 - pa}'))
         if len(f['belts'] or []) >= 2: why.append((s['why_belts'], s['why_belts'].lower()))
@@ -393,8 +420,11 @@ def row_html(f, lk):
     night = ''
     if len(why) >= 2 and f['startUtc']:
         night = f'<div class="nt" hidden data-r="{esc(", ".join(w[1] for w in why))}"><b>{s["night_tag"]}</b><span></span></div>'
-    flag = f'<img class="flag" src="/images/flags/{iso.lower()}.png" width="16" height="12" alt="" loading="lazy"> ' if iso else ''
-    meta = f'{flag}{esc(city)} · {esc(div)} · {f["rounds"]} {s["rounds"]}'
+    flag = f'<img class="flag" src="/images/flags/{iso.lower()}.png" width="16" height="12" alt="" loading="lazy"> ' if iso and os.path.exists(f'{R}/images/flags/{iso.lower()}.png') else ''
+    mparts = [flag + esc(city)] if city else ([flag.strip()] if flag else [])
+    if div: mparts.append(esc(div))
+    if f['rounds']: mparts.append(f'{f["rounds"]} {s["rounds"]}')
+    meta = ' · '.join(mparts)
     if rep_ and not cx:
         k = 'ua' if u else 'en'
         meta += ' · ' + ' · '.join(f'{s["instead"]} {esc(sname(x["red"][k]))} – {esc(sname(x["blue"][k]))}' for x in rep_)
@@ -410,10 +440,12 @@ def row_html(f, lk):
         tcell = f'<b class="tba">{s["tba"]}</b>'; start = ''
     q = ' '.join([f['red']['ua'], f['red']['en'], f['blue']['ua'], f['blue']['en'], (t['name']['ua'] or '') if t else '', (t['name']['en'] or '') if t else '', f['venue']['cityUa'] or '', f['venue']['cityEn'] or '',
                   s['countries'].get(iso, iso), S['uk']['countries'].get(iso, ''), S['en']['countries'].get(iso, ''), v.get('name') or '']).lower()
-    attrs = (f'data-tour="{esc(f.get("tournamentId") or "")}" data-main="{1 if f.get("main") else 0}" data-id="{f["id"]}" data-start="{start}" data-ms="{MS.get(f["id"], "")}" data-date="{f["date"]}" data-iso="{iso}" data-cont="{esc(v.get("continent"))}" data-div="{div_key(f)}" data-belt="{1 if f.get("belts") else 0}" '
+    attrs = (f'data-tour="{esc(f.get("tournamentId") or (f.get("group") if light else "") or "")}" data-main="{1 if f.get("main") else 0}" data-id="{f["id"]}" data-start="{start}" data-ms="{MS.get(f["id"], "")}" data-date="{f["date"]}" data-iso="{iso}" data-cont="{esc(v.get("continent"))}" data-div="{div_key(f)}" data-belt="{1 if f.get("belts") else 0}" '
              f'data-lat="{v.get("lat") if v.get("lat") is not None else ""}" data-lon="{v.get("lon") if v.get("lon") is not None else ""}" data-q="{esc(q)}"')
     inner = (f'<div class="ft{" ap" if f.get("startApprox") and f["startUtc"] else ""}">{tcell}</div><div class="fd"></div><div class="fi"><div class="fp">{esc(a)}<span class="vs">–</span>{esc(b)}</div>'
              f'<div class="fm">{meta}</div><div class="tags">{tags}</div>{night}</div>')
+    if not href:
+        return f'<div class="fr nolink{" light" if light else ""}" {attrs}>{inner}</div>'
     return f'<a class="fr{" cx" if cx else ""}" href="{href}" {attrs}>{inner}<div class="fa">›</div></a>'
 
 def build(lk):
@@ -421,9 +453,9 @@ def build(lk):
     fl = [f for f in D['fights'] if f['status'] in ('scheduled', 'cancelled') and f['date'] >= (TODAY - datetime.timedelta(days=1)).isoformat()]
     gmin = {}
     for f in fl:
-        k = (f['date'], f.get('tournamentId') or f['id'])
+        k = (f['date'], f.get('tournamentId') or f.get('group') or f['id'])
         gmin[k] = min(gmin.get(k, 'z'), f['startUtc'] or 'z')
-    fl.sort(key=lambda f: (f['date'], gmin[(f['date'], f.get('tournamentId') or f['id'])], f.get('tournamentId') or f['id'], 0 if f.get('main') else 1, f['startUtc'] or 'z'))
+    fl.sort(key=lambda f: (f['date'], gmin[(f['date'], f.get('tournamentId') or f.get('group') or f['id'])], f.get('tournamentId') or f.get('group') or f['id'], 0 if f.get('main') else 1, f['startUtc'] or 'z'))
     fa = [f for f in fl if f['status'] == 'scheduled']  # cancelled fights stay in the list but are not counted
     # baked fallback grouping by fallback-tz day
     from zoneinfo import ZoneInfo
@@ -460,7 +492,7 @@ def build(lk):
     radius = ''.join(f'<option value="{v}"{" selected" if v == 700 else ""}>{v} {s["km"]}</option>' for v in (500, 700, 1000, 2500, 5000)) + f'<option value="0">{s["radius_all"]}</option>'
     url = f'{BASE}/{s["path"]}/calendar'
     ua_url, en_url = f'{BASE}/ua/calendar', f'{BASE}/en/calendar'
-    items = [{'@type': 'ListItem', 'position': i + 1, 'url': BASE + f['urls']['ua' if u else 'en'], 'name': f"{f['red']['ua' if u else 'en']} – {f['blue']['ua' if u else 'en']}"} for i, f in enumerate(fa[:50])]
+    items = [{'@type': 'ListItem', 'position': i + 1, 'url': BASE + f['urls']['ua' if u else 'en'], 'name': f"{f['red']['ua' if u else 'en']} – {f['blue']['ua' if u else 'en']}"} for i, f in enumerate([x for x in fa if x['urls']][:50])]
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', 'name': s['h1'], 'description': s['desc'], 'url': url, 'inLanguage': s['lang'],
          'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(items), 'itemListElement': items}},
