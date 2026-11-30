@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-30",
  "fights": [
   {
    "id": "corrales-freitas",
@@ -4385,7 +4385,7 @@
    "startPrecision": "time",
    "startApprox": false,
    "startSource": "votes-close.json",
-   "status": "scheduled",
+   "status": "completed",
    "tournamentId": null,
    "red": {
     "ua": "Градус Краус",
@@ -4401,10 +4401,12 @@
    },
    "rounds": 10,
    "belts": [
-    "Пояс IBF European"
+    "Пояс IBF European",
+    "Пояс WBO European"
    ],
    "beltsEn": [
-    "IBF European"
+    "IBF European",
+    "WBO European"
    ],
    "pa": null,
    "ko": null,
@@ -4426,7 +4428,10 @@
      "Videoland"
     ]
    },
-   "result": null
+   "result": {
+    "winner": "Градус Краус",
+    "method": "KO 2"
+   }
   },
   {
    "id": "chelli-hart",
