@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "fights": [
   {
    "id": "corrales-freitas",
@@ -4745,10 +4745,10 @@
     "en": "/en/lozan-burgos"
    },
    "date": "2026-12-05",
-   "startUtc": null,
-   "startPrecision": "date",
-   "startApprox": false,
-   "startSource": "page date",
+   "startUtc": "2026-12-05T14:00Z",
+   "startPrecision": "time",
+   "startApprox": true,
+   "startSource": "votes-close.json",
    "status": "scheduled",
    "tournamentId": "lozan-burgos",
    "red": {
@@ -4800,10 +4800,10 @@
     "en": "/en/petrosyan-jara"
    },
    "date": "2026-12-05",
-   "startUtc": null,
-   "startPrecision": "date",
-   "startApprox": false,
-   "startSource": "page date",
+   "startUtc": "2026-12-05T14:00Z",
+   "startPrecision": "time",
+   "startApprox": true,
+   "startSource": "votes-close.json",
    "status": "scheduled",
    "tournamentId": "lozan-burgos",
    "red": {
@@ -4850,10 +4850,10 @@
     "en": "/en/sorokin-serguta"
    },
    "date": "2026-12-05",
-   "startUtc": null,
-   "startPrecision": "date",
-   "startApprox": false,
-   "startSource": "page date",
+   "startUtc": "2026-12-05T14:00Z",
+   "startPrecision": "time",
+   "startApprox": true,
+   "startSource": "votes-close.json",
    "status": "scheduled",
    "tournamentId": "lozan-burgos",
    "red": {
@@ -4954,10 +4954,10 @@
     "en": "/en/bakole-wilder"
    },
    "date": "2026-12-11",
-   "startUtc": null,
-   "startPrecision": "date",
-   "startApprox": false,
-   "startSource": "page date",
+   "startUtc": "2026-12-11T23:00Z",
+   "startPrecision": "time",
+   "startApprox": true,
+   "startSource": "votes-close.json",
    "status": "scheduled",
    "tournamentId": "fury-joshua",
    "red": {
@@ -5017,10 +5017,10 @@
     "en": "/en/fury-joshua"
    },
    "date": "2026-12-11",
-   "startUtc": null,
-   "startPrecision": "date",
-   "startApprox": false,
-   "startSource": "broadcast block (Kyiv time)",
+   "startUtc": "2026-12-12T01:30Z",
+   "startPrecision": "time",
+   "startApprox": true,
+   "startSource": "votes-close.json",
    "status": "scheduled",
    "tournamentId": "fury-joshua",
    "red": {

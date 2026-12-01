@@ -1,0 +1,17 @@
+{
+  "_readme": "Platforms by country for upcoming fights and cards. Keys: fight id or card id. Countries: UA, GB (UK and Ireland), US, PH, XX (any other country). A value is a string, or {uk,en} when the name differs by language, or null (not confirmed). xg:true means the XX platform is worldwide, so the 'not confirmed' note is not shown. confirmed:false marks draft data that the owner has not checked yet. Baked into pages by scripts/bake_broadcast.py (data-bc attribute), shown by js/broadcast-country.js.",
+  "zuffa-boxing-14": {"UA":"Setanta Sports","GB":"Sky Sports","US":"Paramount+","PH":null,"XX":"YouTube","xg":false,"confirmed":false,"src":"ufc.com/news/how-to-watch-and-stream-zuffa-boxing (US Paramount+, UK/IE Sky Sports, CIS and Ukraine Setanta Sports, rest of world YouTube; Philippines not listed)"},
+  "chelli-hart": "@zuffa-boxing-14",
+  "massey-tabiti": "@zuffa-boxing-14",
+  "mckenna-aleksejevs": "@zuffa-boxing-14",
+  "rozicki-ntambwe": "@zuffa-boxing-14",
+  "sirenko-martin": "@zuffa-boxing-14",
+  "talley-musah": "@zuffa-boxing-14",
+  "lozan-burgos": {"UA":{"uk":"Київстар ТБ","en":"Kyivstar TV"},"GB":null,"US":null,"PH":null,"XX":null,"xg":false,"confirmed":false,"src":"only Ukraine confirmed (Kyivstar TV); no international stream found"},
+  "petrosyan-jara": "@lozan-burgos",
+  "sorokin-serguta": "@lozan-burgos",
+  "fury-joshua": {"UA":"Netflix","GB":"Netflix","US":"Netflix","PH":"Netflix","XX":"Netflix","xg":true,"confirmed":false,"src":"netflix.com/tudum: streams live on Netflix globally to all members"},
+  "bakole-wilder": "@fury-joshua",
+  "haney-paro": {"UA":"DAZN","GB":"DAZN","US":"DAZN","PH":null,"XX":"DAZN","xg":false,"confirmed":false,"src":"boxingnews.com/how-to-watch/haney-vs-paro-2026-12-19: DAZN, no country details"},
+  "paul-doumbe": {"UA":"Netflix","GB":"Netflix","US":"Netflix","PH":"Netflix","XX":"Netflix","xg":true,"confirmed":false,"src":"WARNING: Oct 29-30 reports (NY Post via Yahoo Sports, middleeasy.com) say it will NOT stream on Netflix; DAZN pay-per-view is the likeliest but unsigned. Page currently says Netflix: owner must confirm."}
+}
