@@ -6,7 +6,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPT = '<script src="/js/broadcast-country.js" defer></script>'
 D = json.load(open(f'{R}/data/broadcast.json', encoding='utf-8'))
 D.pop('_readme', None)
-KEYS = ('UA', 'GB', 'US', 'PH', 'XX')
+KEYS = ('UA', 'GB', 'US', 'XX')
 
 def entry(k):
     v = D[k]

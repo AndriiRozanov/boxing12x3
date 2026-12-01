@@ -5,22 +5,21 @@
   var data; try { data = JSON.parse(box.getAttribute('data-bc')); } catch (e) { return; }
   var uk = (document.documentElement.lang || '').indexOf('uk') === 0;
   var T = uk ? {
-    UA: 'Україна', GB: 'Велика Британія', US: 'США', PH: 'Філіппіни', XX: 'Інша країна', cap: 'Країна',
+    UA: 'Україна', GB: 'Велика Британія', US: 'США', XX: 'Інша країна', cap: 'Країна',
     nc: 'Для вашої країни не підтверджено. Показано платформу для інших країн: перевірте доступність у вашому регіоні.',
     xx: 'Платформа може відрізнятися залежно від країни. Перевірте доступність у вашому регіоні.',
-    none: 'Платформу ще не оголошено'
+    none: 'Для вашої країни платформу не підтверджено'
   } : {
-    UA: 'Ukraine', GB: 'UK & Ireland', US: 'USA', PH: 'Philippines', XX: 'Other', cap: 'Country',
+    UA: 'Ukraine', GB: 'UK & Ireland', US: 'USA', XX: 'Other', cap: 'Country',
     nc: 'Not confirmed for your country. Showing the platform for other countries: check availability in your region.',
     xx: 'The platform may differ by country. Check availability in your region.',
-    none: 'Platform to be announced'
+    none: 'Platform not confirmed for your country'
   };
-  var ORDER = ['UA', 'GB', 'US', 'PH', 'XX'];
-  var FLAG = { UA: 'ua', GB: 'gb', US: 'us', PH: 'ph' };
+  var ORDER = ['UA', 'GB', 'US', 'XX'];
+  var FLAG = { UA: 'ua', GB: 'gb', US: 'us' };
   var TZ = {
     UA: ['Europe/Kyiv', 'Europe/Kiev', 'Europe/Uzhgorod', 'Europe/Zaporozhye'],
-    GB: ['Europe/London', 'Europe/Dublin', 'Europe/Belfast', 'Europe/Jersey', 'Europe/Guernsey', 'Europe/Isle_of_Man'],
-    PH: ['Asia/Manila']
+    GB: ['Europe/London', 'Europe/Dublin', 'Europe/Belfast', 'Europe/Jersey', 'Europe/Guernsey', 'Europe/Isle_of_Man']
   };
   function detect() {
     var tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
