@@ -20,12 +20,21 @@
    "uk": "Київстар ТБ",
    "en": "Kyivstar TV"
   },
-  "GB": null,
-  "US": null,
-  "XX": null,
+  "GB": {
+   "uk": "Трансляції немає",
+   "en": "No broadcast"
+  },
+  "US": {
+   "uk": "Трансляції немає",
+   "en": "No broadcast"
+  },
+  "XX": {
+   "uk": "Трансляції немає",
+   "en": "No broadcast"
+  },
   "xg": false,
-  "confirmed": false,
-  "src": "only Ukraine confirmed (Kyivstar TV); no international stream found"
+  "confirmed": true,
+  "src": "owner: Kyivstar TV only; no broadcast in other countries"
  },
  "petrosyan-jara": "@lozan-burgos",
  "sorokin-serguta": "@lozan-burgos",
