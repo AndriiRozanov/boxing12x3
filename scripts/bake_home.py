@@ -268,9 +268,10 @@ def group_row(key, fl, lk):
     out = row(main, lk)
     if t and len(fl) > 1:
         a, b = names(main, lk); name = t['name'][k]
-        n = count(lk, h['fights'], len(fl))
+        total = len(fl) + sum(1 for x in D['fights'] if x.get('light') and x.get('group') == key)
+        n = count(lk, h['fights'], total)
         redundant = a.split()[-1] in name and b.split()[-1] in name
-        label = (n + (' в картці' if lk == 'uk' else ' on the card')) if redundant else f'{name} · {n}'
+        label = (n + (' в карді' if lk == 'uk' else ' on the card')) if redundant else f'{name} · {n}'
         out = out.replace('<div class="fm">', f'<div class="fgrp">{esc(label)}</div><div class="fm">', 1)
         out = out.replace(f'href="{main["urls"][k]}"', f'href="{t["urls"][k]}"', 1)
     return out
