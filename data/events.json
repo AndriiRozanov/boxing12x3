@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-03",
  "fights": [
   {
    "id": "corrales-freitas",
@@ -4475,10 +4475,14 @@
    },
    "broadcast": {
     "ua": [
-     "Setanta Sports"
+     "Setanta Sports",
+     "Зак Челлі",
+     "Джессі Гарт"
     ],
     "en": [
-     "Sky Sports · Paramount+ · Setanta Sports"
+     "Sky Sports · Paramount+ · Setanta Sports",
+     "Zak Chelli",
+     "Jesse Hart"
     ]
    },
    "result": null
@@ -4525,10 +4529,14 @@
    },
    "broadcast": {
     "ua": [
-     "Setanta Sports"
+     "Setanta Sports",
+     "Джек Мессі",
+     "Ендрю Табіті"
     ],
     "en": [
-     "Sky Sports · Paramount+ · Setanta Sports"
+     "Sky Sports · Paramount+ · Setanta Sports",
+     "Jack Massey",
+     "Andrew Tabiti"
     ]
    },
    "result": null
@@ -4579,10 +4587,14 @@
    },
    "broadcast": {
     "ua": [
-     "Setanta Sports"
+     "Setanta Sports",
+     "Аарон Маккена",
+     "Євгеній Алексєєв"
     ],
     "en": [
-     "Sky Sports · Paramount+ · Setanta Sports"
+     "Sky Sports · Paramount+ · Setanta Sports",
+     "Aaron McKenna",
+     "Jevgenijs Aleksejevs"
     ]
    },
    "result": null,
@@ -4630,10 +4642,14 @@
    },
    "broadcast": {
     "ua": [
-     "Setanta Sports"
+     "Setanta Sports",
+     "Раян Розицький",
+     "Гаетан Нтамбве"
     ],
     "en": [
-     "Sky Sports · Paramount+ · Setanta Sports"
+     "Sky Sports · Paramount+ · Setanta Sports",
+     "Ryan Rozicki",
+     "Gaetan Ntambwe"
     ]
    },
    "result": null
@@ -4680,10 +4696,14 @@
    },
    "broadcast": {
     "ua": [
-     "Setanta Sports"
+     "Setanta Sports",
+     "Владислав Сіренко",
+     "Чарльз Мартін"
     ],
     "en": [
-     "Sky Sports · Paramount+ · Setanta Sports"
+     "Sky Sports · Paramount+ · Setanta Sports",
+     "Vladyslav Sirenko",
+     "Charles Martin"
     ]
    },
    "result": null
