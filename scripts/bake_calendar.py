@@ -56,7 +56,7 @@ S = {
    lead='Найближчі боксерські бої світу з часом у вашому часовому поясі. Обирайте країну, континент чи дату або знайдіть бій поруч із собою.',
    months=['січня','лютого','березня','квітня','травня','червня','липня','серпня','вересня','жовтня','листопада','грудня'],
    wd=['неділя','понеділок','вівторок','середа','четвер','пʼятниця','субота'], wds=['Нд','Пн','Вт','Ср','Чт','Пт','Сб'],
-   tba='Час уточнюється', card_note='Час у розкладі – початок трансляції карду. Час головного бою вказуємо, коли він відомий.', ms_lbl='Головний бій ≈ {t} за вашим часом', fallback_label='за Києвом', fb_tz='Europe/Kyiv', tz_fixed='Час показано за Києвом (увімкніть JavaScript, щоб побачити свій час).',
+   tba='Час уточнюється', card_note='Час у розкладі – час головного бою, якщо він відомий, інакше початок трансляції карду. Орієнтовний час позначено ≈.', ms_lbl='Головний бій ≈ {t} за вашим часом', fallback_label='за Києвом', fb_tz='Europe/Kyiv', tz_fixed='Час показано за Києвом (увімкніть JavaScript, щоб побачити свій час).',
    search='Боксер, турнір, місто…', f_date='Дата', f_near='Біля мене', f_cont='Континент', f_ctry='Країна', f_div='Дивізіон', f_title='Титул', f_titled='Лише титульні', f_cat='Категорія', f_women='Жіночі бої', f_tz='Показувати час',
    filters='Фільтри', tz_change='Змінити', d_all='Усі', d_today='Сьогодні', d_7='7 днів', d_month='Місяць', d_pick='Обрати дати…', from_='З', to_='До',
    near_btn='📍 Показати поруч', near_on='📍 Біля мене', near_denied='Дозвіл на місце не надано. Його можна увімкнути в налаштуваннях браузера.',
@@ -75,7 +75,7 @@ S = {
    lead='Upcoming boxing fights worldwide, with times in your own time zone. Pick a country, a continent or a date, or find a fight near you.',
    months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
    wd=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'], wds=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],
-   tba='Time TBA', card_note='The time in the schedule is the start of the card broadcast. We show the main event time when it is known.', ms_lbl='Main event ≈ {t} your time', fallback_label='UTC', fb_tz='UTC', tz_fixed='Times are shown in UTC (turn on JavaScript to see your local time).',
+   tba='Time TBA', card_note='The time in the schedule is the main event time when it is known, otherwise the start of the card broadcast. Approximate times are marked ≈.', ms_lbl='Main event ≈ {t} your time', fallback_label='UTC', fb_tz='UTC', tz_fixed='Times are shown in UTC (turn on JavaScript to see your local time).',
    search='Boxer, event, city…', f_date='Date', f_near='Near me', f_cont='Continent', f_ctry='Country', f_div='Division', f_title='Title', f_titled='Title fights only', f_cat='Category', f_women="Women's fights", f_tz='Show times in',
    filters='Filters', tz_change='Change', d_all='All', d_today='Today', d_7='7 days', d_month='Month', d_pick='Pick dates…', from_='From', to_='To',
    near_btn='📍 Show nearby', near_on='📍 Near me', near_denied='Location permission was not granted. You can allow it in your browser settings.',
@@ -439,7 +439,7 @@ def row_html(f, lk):
         if ko and len(ko) == 2 and min(ko) >= 80: why.append((s['why_ko'], s['why_ko'].lower()))
     for w in why: tags += f'<span class="tag why">{w[0]}</span>'
     night = ''
-    if len(why) >= 2 and f['startUtc']:
+    if u and len(why) >= 2 and f['startUtc']:  # "worth staying up" is UA only
         night = f'<div class="nt" hidden data-r="{esc(", ".join(w[1] for w in why))}"><b>{s["night_tag"]}</b><span></span></div>'
     flag = f'<img class="flag" src="/images/flags/{iso.lower()}.png" width="16" height="12" alt="" loading="lazy"> ' if iso and os.path.exists(f'{R}/images/flags/{iso.lower()}.png') else ''
     mparts = [flag + esc(city)] if city else ([flag.strip()] if flag else [])

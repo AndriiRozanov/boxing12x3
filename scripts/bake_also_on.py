@@ -59,6 +59,14 @@ def fdate(iso, lg):
     return f'{MON_EN[m-1]} {d}' if lg == 'en' else f'{d} {MON_UA[m-1]}'
 
 
+def kdate(f, lg):
+    """UA shows Kyiv time, so the date is the Kyiv date when a time is shown; EN keeps the venue date (ET time matches it)."""
+    if lg == 'ua' and f.get('startPrecision') == 'time' and f.get('startUtc'):
+        u = dt.datetime.strptime(f['startUtc'], '%Y-%m-%dT%H:%MZ').replace(tzinfo=dt.timezone.utc)
+        return u.astimezone(KYIV).date().isoformat()
+    return f['date']
+
+
 def ftime(f, lg):
     if f.get('startPrecision') != 'time' or not f.get('startUtc'):
         return ''
@@ -113,7 +121,7 @@ def row(f, lg, src, grp, mode):
     else:
         tm = ftime(f, lg)
         if mode == 'cal':
-            meta = esc(fdate(f['date'], lg) + (' · ' + tm if tm else ''))
+            meta = esc(fdate(kdate(f, lg), lg) + (' · ' + tm if tm else ''))
         else:
             meta = esc(tm)
     return (f'<a class="ao-row" href="/{lg}/{f["id"]}" data-ao="{grp}" data-f="{f["id"]}" data-s="{src}">'
