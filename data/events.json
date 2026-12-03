@@ -5266,9 +5266,9 @@
     "en": "/en/haney-paro"
    },
    "date": "2026-12-19",
-   "startUtc": "2026-12-20T01:00Z",
+   "startUtc": "2026-12-20T04:00Z",
    "startPrecision": "time",
-   "startApprox": false,
+   "startApprox": true,
    "startSource": "votes-close.json",
    "status": "scheduled",
    "tournamentId": null,
@@ -5322,9 +5322,9 @@
     "en": "/en/miller-yoka"
    },
    "date": "2026-12-20",
-   "startUtc": "2026-12-20T19:00Z",
+   "startUtc": "2026-12-20T21:00Z",
    "startPrecision": "time",
-   "startApprox": false,
+   "startApprox": true,
    "startSource": "votes-close.json",
    "status": "scheduled",
    "tournamentId": "miller-yoka",

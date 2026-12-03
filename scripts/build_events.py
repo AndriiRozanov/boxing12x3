@@ -249,6 +249,8 @@ def first_platforms(arr):
     return out
 def _nm(x): return x.get('name') if isinstance(x,dict) else x
 APPROX=set(json.load(open('data/approx_start.json')))
+MAIN_START=json.load(open('data/fight_time.json'))  # calendar time = main-fight time (approx), not broadcast start
+APPROX|=set(MAIN_START)
 lean={'generated':TODAY,'fights':[],'tournaments':[],'promoters':[]}
 for r in DB['fights']:
     if not r.get('hasPage') or not r.get('date'): continue
@@ -256,7 +258,7 @@ for r in DB['fights']:
     if not co: issues.append((r['id'],'no coords for city',city))
     prec='time' if r['startUtcPrecision']=='time' else 'date'
     res=r.get('result') or {}
-    lean['fights'].append({'id':r['id'],'urls':r['urls'],'date':r['date'][:10],'startUtc':r['startUtc'] if prec=='time' else None,'startPrecision':prec,'startApprox':r['id'] in APPROX,
+    lean['fights'].append({'id':r['id'],'urls':r['urls'],'date':r['date'][:10],'startUtc':MAIN_START.get(r['id']) or (r['startUtc'] if prec=='time' else None),'startPrecision':'time' if r['id'] in MAIN_START else prec,'startApprox':r['id'] in APPROX,
       'startSource':r['startUtcSource'],'status':r['status'],'tournamentId':r['tournamentId'],
       'red':{'ua':r['fighters']['red']['ua'] or _nm(r['fighters']['red']['page_ua']),'en':r['fighters']['red']['en'] or _nm(r['fighters']['red']['page_en'])},
       'blue':{'ua':r['fighters']['blue']['ua'] or _nm(r['fighters']['blue']['page_ua']),'en':r['fighters']['blue']['en'] or _nm(r['fighters']['blue']['page_en'])},

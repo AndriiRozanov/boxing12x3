@@ -22,7 +22,7 @@ def load_light():
         for i, x in enumerate(e['fights']):
             dv = x.get('division') or {}
             plat = e.get('platform')
-            out.append({'id': f"{e['id']}-{i + 1}", 'urls': None, 'light': True, 'group': e.get('group') or e['id'], 'date': e['date'], 'startUtc': x.get('startUtc'),
+            out.append({'id': f"{e['id']}-{i + 1}", 'urls': None, 'light': True, 'group': e.get('group') or e['id'], 'groupTag': e.get('groupTag'), 'date': e['date'], 'startUtc': x.get('startUtc'),
                 'startPrecision': 'time' if x.get('startUtc') else 'date', 'startApprox': bool(x.get('startUtc')), 'status': 'scheduled', 'tournamentId': e['group'] if e.get('group') in TOUR else None,
                 'red': x['red'], 'blue': x['blue'], 'division': {'ua': dv.get('ua'), 'en': dv.get('en')}, 'rounds': x.get('rounds'),
                 'belts': [b['ua'] for b in x.get('belts') or []], 'beltsEn': [b['en'] for b in x.get('belts') or []], 'beltMajor': [b['major'] for b in x.get('belts') or []],
@@ -67,7 +67,7 @@ S = {
    countries={'SA':'Саудівська Аравія','US':'США','GB':'Британія','AU':'Австралія','JP':'Японія','DE':'Німеччина','NL':'Нідерланди','AE':'ОАЕ','UA':'Україна','IE':'Ірландія','CA':'Канада','ZA':'ПАР','MX':'Мексика'},
    conts={'Europe':'Європа','Asia':'Азія','North America':'Пн. Америка','South America':'Пд. Америка','Oceania':'Океанія','Africa':'Африка'},
    footer=[('/', 'Головна'), ('/ua/scorecard', 'Картка'), ('/ua/guide', 'Довідник'), ('/height-compare', 'Порівняй зріст'), ('/about', 'Про нас'), ('/privacy', 'Конфіденційність')],
-   home='/', ph_fights=('бій', 'бої', 'боїв'), cx_ph=('скасований', 'скасовані', 'скасованих'), cx_one='скасований', repl_tag='Заміна', instead='замість', why_even='Рівні шанси', why_belts='Два пояси на кону', why_ko='Нокаутери', night_tag='Варто не спати', night_start='початок карду близько {t}'),
+   home='/', ph_fights=('бій', 'бої', 'боїв'), cx_ph=('скасований', 'скасовані', 'скасованих'), cx_one='скасований', repl_tag='Заміна', instead='замість', why_even='Рівні шанси', why_belts='Два пояси на кону', why_ko='Нокаутери', night_tag='Варто не спати', night_start='початок близько {t}'),
  'en': dict(lang='en', path='en', other='ua', loc='en_US', og='og-default-en.png',
    title='Boxing Schedule: Fight Dates and Times | Boxing 12×3',
    desc='Boxing schedule with fight dates, times in your own time zone, countries and broadcasters. Filter by country, continent and date, search, or find fights near you.',
@@ -86,7 +86,7 @@ S = {
    countries={'SA':'Saudi Arabia','US':'USA','GB':'UK','AU':'Australia','JP':'Japan','DE':'Germany','NL':'Netherlands','AE':'UAE','UA':'Ukraine','IE':'Ireland','CA':'Canada','ZA':'South Africa','MX':'Mexico'},
    conts={'Europe':'Europe','Asia':'Asia','North America':'N. America','South America':'S. America','Oceania':'Oceania','Africa':'Africa'},
    footer=[('/en', 'Home'), ('/en/scorecard', 'Scorecard'), ('/en/guide', 'Guide'), ('/en/height-compare', 'Height Compare'), ('/en/about', 'About'), ('/privacy', 'Privacy')],
-   home='/en', ph_fights=('fight', 'fights', 'fights'), cx_ph=('cancelled', 'cancelled', 'cancelled'), repl_tag='Replacement', instead='replaces', why_even='Even odds', why_belts='Two belts at stake', why_ko='Heavy hitters', night_tag='Worth staying up', night_start='card starts around {t}'),
+   home='/en', ph_fights=('fight', 'fights', 'fights'), cx_ph=('cancelled', 'cancelled', 'cancelled'), repl_tag='Replacement', instead='replaces', why_even='Even odds', why_belts='Two belts at stake', why_ko='Heavy hitters', night_tag='Worth staying up', night_start='starts around {t}'),
 }
 
 S['uk']['countries'].update({'PH': 'Філіппіни', 'GT': 'Гватемала', 'NZ': 'Нова Зеландія', 'TR': 'Туреччина', 'FR': 'Франція', 'MC': 'Монако', 'KR': 'Південна Корея', 'GH': 'Гана'})
@@ -297,7 +297,7 @@ function render(){
  strip.innerHTML=h;
  var vis=base.filter(function(r){return !st.day||r.day===st.day;});
  var gm={},allt={};vis.forEach(function(r){r.gk=r.day+'|'+(r.tour||r.id);var s=r.start||'9';if(!gm[r.gk]||s<gm[r.gk])gm[r.gk]=s;allt[r.gk]=(allt[r.gk]===undefined?true:allt[r.gk])&&!!r.start;});
- vis.sort(function(a,b){if(a.day!==b.day)return a.day<b.day?-1:1;var x=gm[a.gk],y=gm[b.gk];if(x!==y)return x<y?-1:1;if(a.gk!==b.gk)return a.gk<b.gk?-1:1;if(a.main!==b.main&&!(allt[a.gk]))return a.main?-1:1;var s1=a.start||'9',s2=b.start||'9';return s1<s2?-1:(s1>s2?1:0);});
+ vis.sort(function(a,b){if(a.day!==b.day)return a.day<b.day?-1:1;var x=gm[a.gk],y=gm[b.gk];if(x!==y)return x<y?-1:1;if(a.gk!==b.gk)return a.gk<b.gk?-1:1;var ra=a.main?2:(a.start?1:0),rb=b.main?2:(b.start?1:0);if(ra!==rb)return ra-rb;var s1=a.start||'',s2=b.start||'';return s1<s2?-1:(s1>s2?1:0);});
  var list=document.getElementById('list');list.innerHTML='';
  var lastDay='',box=null,cxd=null;
  vis.forEach(function(r){
@@ -425,6 +425,7 @@ def row_html(f, lk):
     bm = f.get('beltMajor') or []
     for i, x in enumerate(bl[:3] if light else bl[:2]): tags += f'<span class="tag{" bm" if i < len(bm) and bm[i] else ""}">{esc(x)}</span>'
     if tname: tags += f'<span class="tag tour">{esc(tname)}</span>'
+    elif f.get('groupTag'): tags += f'<span class="tag tour">{esc(f["groupTag"]["ua" if u else "en"])}</span>'
     why = []
     if f['status'] == 'scheduled' and not light:
         pa = f.get('pa')
@@ -475,13 +476,13 @@ def build(lk):
     for f in fl:
         k = (f['date'], f.get('tournamentId') or f.get('group') or f['id'])
         gmin[k] = min(gmin.get(k, 'z'), f['startUtc'] or 'z')
-    # a card whose every fight has a time is listed in time order (main fight last); otherwise the main fight goes first
+    # within a card: undercard first (untimed in card order, then by time), main fight always last
     gall = {}
     for f in fl:
         k = (f['date'], f.get('tournamentId') or f.get('group') or f['id'])
         gall[k] = gall.get(k, True) and bool(f['startUtc'])
     fl.sort(key=lambda f: (f['date'], gmin[(f['date'], f.get('tournamentId') or f.get('group') or f['id'])], f.get('tournamentId') or f.get('group') or f['id'],
-                           0 if (f.get('main') and not gall[(f['date'], f.get('tournamentId') or f.get('group') or f['id'])]) else 1, f['startUtc'] or 'z'))
+                           2 if f.get('main') else (1 if f['startUtc'] else 0), f['startUtc'] or ''))
     fa = [f for f in fl if f['status'] == 'scheduled']  # cancelled fights stay in the list but are not counted
     # baked fallback grouping by fallback-tz day
     from zoneinfo import ZoneInfo

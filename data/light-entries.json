@@ -1139,7 +1139,11 @@
      "rounds": null,
      "belts": []
     }
-   ]
+   ],
+   "groupTag": {
+    "ua": "Хейні – Паро",
+    "en": "Haney vs Paro"
+   }
   },
   {
    "id": "le-12-20-accra",
