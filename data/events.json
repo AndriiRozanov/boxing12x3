@@ -4874,7 +4874,7 @@
    "startPrecision": "time",
    "startApprox": true,
    "startSource": "votes-close.json",
-   "status": "scheduled",
+   "status": "cancelled",
    "tournamentId": "lozan-burgos",
    "red": {
     "ua": "Василь Сорокін",
@@ -4883,6 +4883,58 @@
    "blue": {
     "ua": "Дмитро Сергута",
     "en": "Dmytro Serguta"
+   },
+   "division": {
+    "ua": "Надважка вага",
+    "en": "Heavyweight"
+   },
+   "rounds": 10,
+   "belts": [
+    "Ukrainian"
+   ],
+   "beltsEn": [],
+   "pa": null,
+   "ko": null,
+   "venue": {
+    "name": "Stereo Plaza",
+    "cityUa": "Київ",
+    "cityEn": "Kyiv",
+    "countryIso": "UA",
+    "continent": "Europe",
+    "tz": "Europe/Kyiv",
+    "lat": 50.45,
+    "lon": 30.52
+   },
+   "broadcast": {
+    "ua": [
+     "Київстар ТБ"
+    ],
+    "en": [
+     "Kyivstar TV"
+    ]
+   },
+   "result": null
+  },
+  {
+   "id": "sorokin-timchenko",
+   "urls": {
+    "ua": "/ua/sorokin-timchenko",
+    "en": "/en/sorokin-timchenko"
+   },
+   "date": "2026-12-05",
+   "startUtc": "2026-12-05T14:00Z",
+   "startPrecision": "time",
+   "startApprox": true,
+   "startSource": "votes-close.json",
+   "status": "scheduled",
+   "tournamentId": "lozan-burgos",
+   "red": {
+    "ua": "Василь Сорокін",
+    "en": "Vasyl Sorokin"
+   },
+   "blue": {
+    "ua": "Олексій Тимченко",
+    "en": "Oleksiy Timchenko"
    },
    "division": {
     "ua": "Надважка вага",
@@ -4915,7 +4967,20 @@
      "Kyivstar TV"
     ]
    },
-   "result": null
+   "result": null,
+   "replaces": [
+    {
+     "id": "sorokin-serguta",
+     "red": {
+      "ua": "Василь Сорокін",
+      "en": "Vasyl Sorokin"
+     },
+     "blue": {
+      "ua": "Дмитро Сергута",
+      "en": "Dmytro Serguta"
+     }
+    }
+   ]
   },
   {
    "id": "bakole-adebayo",
@@ -5299,7 +5364,7 @@
    "organizer": "Top Boxing Generation",
    "fights": [
     "lozan-burgos",
-    "sorokin-serguta",
+    "sorokin-timchenko",
     "petrosyan-jara"
    ],
    "poster": "/images/cards/lozan-burgos.jpg"

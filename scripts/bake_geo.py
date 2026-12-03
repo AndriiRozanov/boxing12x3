@@ -39,9 +39,9 @@ INTRO = {
  'lozan-burgos': (
   "Бій Лозан – Бургос на 8 раундів у напівсередній вазі: на кону пояс чемпіона світу WBC серед молоді. Бій відбудеться 5 грудня в Києві, трансляція на Київстар ТБ, час початку ще не оголошено.",
   "Lozan vs Burgos is a scheduled 8-round welterweight fight for the WBC Youth World title. It takes place on December 5 in Kyiv and is shown on Kyivstar TV; the start time has not been announced yet."),
- 'sorokin-serguta': (
-  "Бій Сорокін – Сергута на 10 раундів у надважкій вазі: на кону пояс чемпіона України. Бій відбудеться 5 грудня в Києві, у карді вечора Лозан – Бургос, трансляція на Київстар ТБ, час початку ще не оголошено.",
-  "Sorokin vs Serguta is a scheduled 10-round heavyweight fight for the Ukrainian title. It takes place on December 5 in Kyiv on the Lozan vs Burgos card and is shown on Kyivstar TV; the start time has not been announced yet."),
+ 'sorokin-timchenko': (
+  "Бій Сорокін – Тимченко на 10 раундів у надважкій вазі: на кону пояс чемпіона України. Бій відбудеться 5 грудня в Києві, у карді вечора Лозан – Бургос, трансляція на Київстар ТБ, час початку ще не оголошено.",
+  "Sorokin vs Timchenko is a scheduled 10-round heavyweight fight for the Ukrainian title. It takes place on December 5 in Kyiv on the Lozan vs Burgos card and is shown on Kyivstar TV; the start time has not been announced yet."),
  'petrosyan-jara': (
   "Бій Петросян – Хара на 8 раундів у напівсередній вазі, без пояса. Бій відбудеться 5 грудня в Києві, у карді вечора Лозан – Бургос, трансляція на Київстар ТБ, час початку ще не оголошено.",
   "Petrosyan vs Jara is a scheduled 8-round non-title welterweight fight. It takes place on December 5 in Kyiv on the Lozan vs Burgos card and is shown on Kyivstar TV; the start time has not been announced yet."),

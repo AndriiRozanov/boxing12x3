@@ -129,7 +129,7 @@ def adjust(me, op):
 
 def calc(ent, name, rec, ko, rounds, cells, me=None, op=None):
     w, l, d = [int(x) for x in rec.split('-')]
-    n = w + l + d; k = int(ko.split()[0]); r = int(rounds.replace(',', ''))
+    n = w + l + d; k = int(ko.split()[0]); r = int(rounds.replace(',', '')) if rounds.replace(',', '').isdigit() else 0   # unknown rounds count as no data (Index hidden)
     low = n < 15 or r < 50
     F = form_score(cells); S = status(ent, name)
     K = (k + (2.5 if low else 0)) / (w + (5 if low else 0)) * 100
