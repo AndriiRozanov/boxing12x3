@@ -5316,6 +5316,61 @@
    "result": null
   },
   {
+   "id": "miller-yoka",
+   "urls": {
+    "ua": "/ua/miller-yoka",
+    "en": "/en/miller-yoka"
+   },
+   "date": "2026-12-20",
+   "startUtc": "2026-12-20T19:00Z",
+   "startPrecision": "time",
+   "startApprox": false,
+   "startSource": "votes-close.json",
+   "status": "scheduled",
+   "tournamentId": "miller-yoka",
+   "red": {
+    "ua": "Джаррелл Міллер",
+    "en": "Jarrell Miller"
+   },
+   "blue": {
+    "ua": "Тоні Йока",
+    "en": "Tony Yoka"
+   },
+   "division": {
+    "ua": "Надважка вага",
+    "en": "Heavyweight"
+   },
+   "rounds": 10,
+   "belts": [
+    "Елімінатор WBA"
+   ],
+   "beltsEn": [
+    "WBA Eliminator"
+   ],
+   "pa": 64,
+   "ko": null,
+   "venue": {
+    "name": "The Grand Arena",
+    "cityUa": "Аккра, Гана",
+    "cityEn": "Accra",
+    "countryIso": "GH",
+    "continent": "Africa",
+    "tz": "Africa/Accra",
+    "lat": 5.6,
+    "lon": -0.19
+   },
+   "broadcast": {
+    "ua": [
+     "DAZN"
+    ],
+    "en": [
+     "DAZN"
+    ]
+   },
+   "result": null,
+   "main": true
+  },
+  {
    "id": "paul-doumbe",
    "urls": {
     "ua": "/ua/paul-doumbe",
@@ -5468,6 +5523,24 @@
     "rojo-biea"
    ],
    "poster": "/images/cards/mexico-vs-the-world.jpg"
+  },
+  {
+   "id": "miller-yoka",
+   "urls": {
+    "ua": "/ua/cards/miller-yoka",
+    "en": "/en/cards/miller-yoka"
+   },
+   "name": {
+    "ua": "Міллер – Йока",
+    "en": "Miller vs Yoka"
+   },
+   "startDate": "2026-12-20",
+   "venue": "The Grand Arena",
+   "organizer": null,
+   "fights": [
+    "miller-yoka"
+   ],
+   "poster": "/images/cards/miller-yoka.jpg"
   },
   {
    "id": "paul-doumbe",

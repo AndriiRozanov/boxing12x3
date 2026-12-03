@@ -72,6 +72,9 @@ INTRO = {
  'benavidez-cieslak': (
   "Бій Бенавідес – Чесляк на 12 раундів – об'єднання поясів у важкій вазі: Давід Бенавідес захищає пояси WBA і WBO, Міхал Чесляк – пояс WBC. Бій відбудеться 5 грудня в Глендейлі, трансляція на DAZN починається 6 грудня о 01:00 за Києвом, головний бій вечора – орієнтовно о 07:15 за Києвом.",
   "Benavidez vs Cieslak is a scheduled 12-round cruiserweight unification fight: David Benavidez is the WBA and WBO champion and Michal Cieslak is the WBC champion. It takes place on December 5 in Glendale, Arizona, and is streamed on DAZN from 6:00 PM ET / 11:00 PM GMT; the main event is expected at about 12:15 AM ET / 5:15 AM GMT."),
+ 'miller-yoka': (
+  "Бій Міллер – Йока на 10 раундів – елімінатор WBA в надважкій вазі: американець Джаррелл Міллер зустрінеться з французом Тоні Йокою. Бій відбудеться 20 грудня в Аккрі, трансляція на DAZN починається о 21:00 за Києвом.",
+  "Miller vs Yoka is a scheduled 10-round heavyweight WBA eliminator: American Jarrell Miller faces Frenchman Tony Yoka. It takes place on December 20 in Accra, Ghana, and is streamed on DAZN from 2:00 PM ET / 7:00 PM GMT."),
  'haney-paro': (
   "Бій Хейні – Паро на 12 раундів – об'єднання поясів у напівсередній вазі: Девін Хейні захищає пояс WBO, Ліам Паро – пояс IBF. Бій відбудеться 19 грудня в Сан-Франциско, трансляція на DAZN починається 20 грудня о 03:00 за Києвом, головний бій – орієнтовно о 06:00.",
   "Haney vs Paro is a scheduled 12-round welterweight unification fight: Devin Haney is the WBO champion and Liam Paro is the IBF champion. It takes place on December 19 in San Francisco and is streamed on DAZN from 8:00 PM ET / 1:00 AM GMT; the main event is expected around 11:00 PM ET / 4:00 AM GMT."),

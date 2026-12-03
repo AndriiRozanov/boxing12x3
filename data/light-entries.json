@@ -1144,11 +1144,11 @@
   {
    "id": "le-12-20-accra",
    "date": "2026-12-20",
-   "group": null,
+   "group": "miller-yoka",
    "platform": null,
    "venue": {
     "name": "The Grand Arena",
-    "cityUa": "Акра",
+    "cityUa": "Аккра",
     "cityEn": "Accra",
     "countryIso": "GH",
     "continent": "Africa",
@@ -1156,6 +1156,22 @@
     "lon": -0.187
    },
    "fights": [
+    {
+     "red": {
+      "ua": "Джонатан Теттех",
+      "en": "Jonathan Tetteh"
+     },
+     "blue": {
+      "ua": "Елвіс Агорга",
+      "en": "Elvis Ahorgah"
+     },
+     "division": {
+      "en": "Super Middleweight",
+      "ua": "Друга середня вага"
+     },
+     "rounds": 10,
+     "belts": []
+    },
     {
      "red": {
       "ua": "Теофіл Кпакпо Аллоті",
@@ -1169,7 +1185,7 @@
       "en": "Super Flyweight",
       "ua": "Друга найлегша вага"
      },
-     "rounds": null,
+     "rounds": 12,
      "belts": [
       {
        "en": "WBO Global",
@@ -1177,6 +1193,86 @@
        "major": false
       }
      ]
+    },
+    {
+     "red": {
+      "ua": "Абу Камоко",
+      "en": "Abu Kamoko"
+     },
+     "blue": {
+      "ua": "Абдул Азіз Куартей",
+      "en": "Abdul Aziz Quartey"
+     },
+     "division": {
+      "en": "Light Heavyweight",
+      "ua": "Напівважка вага"
+     },
+     "rounds": 10,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Семюел Таккі",
+      "en": "Samuel Takyi"
+     },
+     "blue": {
+      "ua": "Рис Беллотті",
+      "en": "Reece Bellotti"
+     },
+     "division": {
+      "en": "Lightweight",
+      "ua": "Легка вага"
+     },
+     "rounds": 10,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Джеррі Ларті",
+      "en": "Jerry Lartey"
+     },
+     "blue": {
+      "ua": "Римпассакде Кінда",
+      "en": "Rimpassakde Kinda"
+     },
+     "division": {
+      "en": "Super Lightweight",
+      "ua": "Перша напівсередня вага"
+     },
+     "rounds": 10,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Деніел Оту",
+      "en": "Daniel Otoo"
+     },
+     "blue": {
+      "ua": "Крайст Есабе",
+      "en": "Christ Esabe"
+     },
+     "division": {
+      "en": "Super Featherweight",
+      "ua": "Друга напівлегка вага"
+     },
+     "rounds": 8,
+     "belts": []
+    },
+    {
+     "red": {
+      "ua": "Джурслі Варгас",
+      "en": "Jursly Vargas"
+     },
+     "blue": {
+      "ua": "Айзек Масембе",
+      "en": "Isaac Masembe"
+     },
+     "division": {
+      "en": "Super Lightweight",
+      "ua": "Перша напівсередня вага"
+     },
+     "rounds": 8,
+     "belts": []
     }
    ]
   },

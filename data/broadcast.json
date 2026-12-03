@@ -57,6 +57,15 @@
   "confirmed": true,
   "src": "owner: DAZN everywhere"
  },
+ "miller-yoka": {
+  "UA": "DAZN",
+  "GB": "DAZN",
+  "US": "DAZN",
+  "XX": "DAZN",
+  "xg": true,
+  "confirmed": true,
+  "src": "owner: DAZN"
+ },
  "haney-paro": {
   "UA": "DAZN",
   "GB": "DAZN",
