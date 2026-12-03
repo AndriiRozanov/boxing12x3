@@ -266,9 +266,9 @@ def group_row(key, fl, lk):
     h = H[lk]; k = 'ua' if lk == 'uk' else 'en'
     t = TOUR.get(key); main = main_of(key, fl)
     out = row(main, lk)
-    if t and len(fl) > 1:
+    total = len(fl) + sum(1 for x in D['fights'] if x.get('light') and x.get('group') == key)
+    if t and total > 1:
         a, b = names(main, lk); name = t['name'][k]
-        total = len(fl) + sum(1 for x in D['fights'] if x.get('light') and x.get('group') == key)
         n = count(lk, h['fights'], total)
         redundant = a.split()[-1] in name and b.split()[-1] in name
         label = (n + (' в карді' if lk == 'uk' else ' on the card')) if redundant else f'{name} · {n}'
@@ -318,7 +318,8 @@ def hero(lk, key, fl, upcoming):
     name = t['name'][k] if t else f'{a} – {b}'
     v = main['venue']; city = v['cityUa'] if lk == 'uk' else v['cityEn']
     bc = (main['broadcast'][k] or [None])[0]
-    line1 = f'{a} – {b}' + (f' · {count(lk, h["fights"], len(fl))}' if len(fl) > 1 else '')
+    ntot = len(fl) + sum(1 for x in D['fights'] if x.get('light') and x.get('group') == key)
+    line1 = f'{a} – {b}' + (f' · {count(lk, h["fights"], ntot)}' if ntot > 1 else '')
     line2 = esc(city) + (f' · {esc(bc.split(" · ")[0])}' if bc else '')
     img = ''
     if t and t.get('poster') and os.path.exists(f'{R}{t["poster"]}'):

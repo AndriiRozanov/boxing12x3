@@ -429,7 +429,11 @@ def row_html(f, lk):
     if f['status'] == 'scheduled' and not light:
         pa = f.get('pa')
         if pa is not None and abs(pa - 50) <= 6: why.append((s['why_even'], f'{s["why_even"].lower()} {pa} / {100 - pa}'))
-        if len(f['belts'] or []) >= 2: why.append((s['why_belts'], s['why_belts'].lower()))
+        nb = len(f['belts'] or [])
+        if nb >= 2:
+            w = (['Два', 'Три', 'Чотири'] if u else ['Two', 'Three', 'Four'])[min(nb, 4) - 2]
+            lbl = (f'{w} пояси на кону' if u else f'{w} belts at stake')
+            why.append((lbl, lbl.lower()))
         ko = f.get('ko')
         if ko and len(ko) == 2 and min(ko) >= 80: why.append((s['why_ko'], s['why_ko'].lower()))
     for w in why: tags += f'<span class="tag why">{w[0]}</span>'
