@@ -423,7 +423,7 @@ def row_html(f, lk):
     if bc and not cx: tags += f'<span class="tag watch">{esc(bc.split(" · ")[0])}</span>'
     bl = (f.get('beltsEn') if not u and f.get('beltsEn') else f['belts']) or []
     bm = f.get('beltMajor') or []
-    for i, x in enumerate(bl[:3] if light else bl[:2]): tags += f'<span class="tag{" bm" if i < len(bm) and bm[i] else ""}">{esc(x)}</span>'
+    for i, x in enumerate(bl): tags += f'<span class="tag{" bm" if i < len(bm) and bm[i] else ""}">{esc(x)}</span>'
     if tname: tags += f'<span class="tag tour">{esc(tname)}</span>'
     elif f.get('groupTag'): tags += f'<span class="tag tour">{esc(f["groupTag"]["ua" if u else "en"])}</span>'
     why = []
