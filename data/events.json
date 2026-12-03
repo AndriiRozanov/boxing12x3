@@ -4765,9 +4765,9 @@
     "en": "/en/benavidez-cieslak"
    },
    "date": "2026-12-05",
-   "startUtc": "2026-12-06T03:00Z",
+   "startUtc": "2026-12-06T05:15Z",
    "startPrecision": "time",
-   "startApprox": false,
+   "startApprox": true,
    "startSource": "votes-close.json",
    "status": "scheduled",
    "tournamentId": "benavidez-cieslak",

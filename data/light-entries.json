@@ -329,7 +329,8 @@
      },
      "division": null,
      "rounds": null,
-     "belts": []
+     "belts": [],
+     "startUtc": "2026-12-06T04:15Z"
     },
     {
      "red": {
@@ -342,7 +343,8 @@
      },
      "division": null,
      "rounds": null,
-     "belts": []
+     "belts": [],
+     "startUtc": "2026-12-06T02:30Z"
     },
     {
      "red": {
@@ -355,7 +357,8 @@
      },
      "division": null,
      "rounds": null,
-     "belts": []
+     "belts": [],
+     "startUtc": "2026-12-06T01:45Z"
     }
    ]
   },

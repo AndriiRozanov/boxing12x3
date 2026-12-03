@@ -22,8 +22,8 @@ def load_light():
         for i, x in enumerate(e['fights']):
             dv = x.get('division') or {}
             plat = e.get('platform')
-            out.append({'id': f"{e['id']}-{i + 1}", 'urls': None, 'light': True, 'group': e.get('group') or e['id'], 'date': e['date'], 'startUtc': None,
-                'startPrecision': 'date', 'startApprox': False, 'status': 'scheduled', 'tournamentId': e['group'] if e.get('group') in TOUR else None,
+            out.append({'id': f"{e['id']}-{i + 1}", 'urls': None, 'light': True, 'group': e.get('group') or e['id'], 'date': e['date'], 'startUtc': x.get('startUtc'),
+                'startPrecision': 'time' if x.get('startUtc') else 'date', 'startApprox': bool(x.get('startUtc')), 'status': 'scheduled', 'tournamentId': e['group'] if e.get('group') in TOUR else None,
                 'red': x['red'], 'blue': x['blue'], 'division': {'ua': dv.get('ua'), 'en': dv.get('en')}, 'rounds': x.get('rounds'),
                 'belts': [b['ua'] for b in x.get('belts') or []], 'beltsEn': [b['en'] for b in x.get('belts') or []], 'beltMajor': [b['major'] for b in x.get('belts') or []],
                 'pa': None, 'ko': None, 'main': i == 0 and not e.get('group'),
@@ -32,6 +32,14 @@ def load_light():
                 'broadcast': {'ua': [plat] if plat else [], 'en': [plat] if plat else []}, 'result': None})
     return out
 D['fights'] = D['fights'] + load_light()
+# a fight without its own time sits on the same (Kyiv/visitor) day as the main fight of its card or evening
+_MS = {}
+for _f in D['fights']:
+    if not _f.get('light') and _f.get('startUtc'):
+        if _f.get('main') and _f.get('tournamentId'): _MS[_f['tournamentId']] = _f['startUtc']
+        _MS.setdefault(_f['id'], _f['startUtc'])
+for _f in D['fights']:
+    _f['dayFrom'] = None if _f.get('startUtc') else _MS.get(_f.get('tournamentId') or _f.get('group') or _f['id'])
 
 # ---- women's fights (data/women.json): a fight is women's when either boxer is on the list
 import unicodedata
@@ -241,7 +249,7 @@ JS = r"""
 var T=__T__;T.empty_default=document.getElementById('emptytxt').textContent;
 var LANG='__LANG__';
 var els=[].slice.call(document.querySelectorAll('#list .fr'));
-var rows=els.map(function(e){return{el:e,id:e.dataset.id,start:e.dataset.start||'',date:e.dataset.date,iso:e.dataset.iso,cont:e.dataset.cont,div:e.dataset.div,belt:e.dataset.belt==='1',w:e.dataset.w==='1',
+var rows=els.map(function(e){return{el:e,id:e.dataset.id,start:e.dataset.start||'',dayfrom:e.dataset.dayfrom||'',date:e.dataset.date,iso:e.dataset.iso,cont:e.dataset.cont,div:e.dataset.div,belt:e.dataset.belt==='1',w:e.dataset.w==='1',
  tour:e.dataset.tour||'',main:e.dataset.main==='1',lat:parseFloat(e.dataset.lat),lon:parseFloat(e.dataset.lon),q:e.dataset.q,ms:e.dataset.ms||'',tm:e.querySelector('.ft'),nt:e.querySelector('.nt'),meta:e.querySelector('.fm'),metaBase:e.querySelector('.fm').innerHTML};});
 var st={q:'',mode:'all',from:'',to:'',day:'',conts:{},ctrs:{},divs:{},titled:false,women:false,near:false,pos:null,radius:700,tz:'auto'};
 try{var saved=localStorage.getItem('b12x3_cal_tz');if(saved)st.tz=saved;}catch(e){}
@@ -250,7 +258,7 @@ function fmt(opts){try{return new Intl.DateTimeFormat('en-GB',opts);}catch(e){re
 function ymd(d,tz){var p=fmt({timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(d),o={};p.forEach(function(x){o[x.type]=x.value;});return o.year+'-'+o.month+'-'+o.day;}
 function hm(d,tz){var p=fmt({timeZone:tz,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(d),o={};p.forEach(function(x){o[x.type]=x.value;});return o.hour+':'+o.minute;}
 function tzName(tz){if(tz==='Europe/Kiev')tz='Europe/Kyiv';if(T.tz_names[tz])return T.tz_names[tz];var s=String(tz).split('/').pop().replace(/_/g,' ');return s;}
-function rowDay(r,tz){return r.start?ymd(new Date(r.start),tz):r.date;}
+function rowDay(r,tz){return r.start?ymd(new Date(r.start),tz):(r.dayfrom?ymd(new Date(r.dayfrom),tz):r.date);}
 function addDays(s,n){var p=s.split('-');var d=new Date(Date.UTC(+p[0],+p[1]-1,+p[2]+n));return d.toISOString().slice(0,10);}
 function dayLabel(s){var p=s.split('-'),d=new Date(Date.UTC(+p[0],+p[1]-1,+p[2]));var w=T.wd[d.getUTCDay()],m=T.months[+p[1]-1],n=+p[2];return LANG==='uk'?(n+' '+m+', '+w):(w+', '+m+' '+n);}
 function plural(n){if(LANG!=='uk')return n+' '+(n===1?T.ph[0]:T.ph[1]);var a=n%10,b=n%100;return n+' '+(a===1&&b!==11?T.ph[0]:(a>=2&&a<=4&&(b<12||b>14)?T.ph[1]:T.ph[2]));}
@@ -288,8 +296,8 @@ function render(){
   h+='<button type="button" class="dc'+(has?'':' e')+(i===0?' tod':'')+(st.day===dd?' on':'')+'" data-d="'+dd+'"><small>'+T.wds[dt.getUTCDay()]+'</small><b>'+(+p[2])+'</b><i></i></button>';}
  strip.innerHTML=h;
  var vis=base.filter(function(r){return !st.day||r.day===st.day;});
- var gm={};vis.forEach(function(r){r.gk=r.day+'|'+(r.tour||r.id);var s=r.start||'9';if(!gm[r.gk]||s<gm[r.gk])gm[r.gk]=s;});
- vis.sort(function(a,b){if(a.day!==b.day)return a.day<b.day?-1:1;var x=gm[a.gk],y=gm[b.gk];if(x!==y)return x<y?-1:1;if(a.gk!==b.gk)return a.gk<b.gk?-1:1;if(a.main!==b.main)return a.main?-1:1;var s1=a.start||'9',s2=b.start||'9';return s1<s2?-1:(s1>s2?1:0);});
+ var gm={},allt={};vis.forEach(function(r){r.gk=r.day+'|'+(r.tour||r.id);var s=r.start||'9';if(!gm[r.gk]||s<gm[r.gk])gm[r.gk]=s;allt[r.gk]=(allt[r.gk]===undefined?true:allt[r.gk])&&!!r.start;});
+ vis.sort(function(a,b){if(a.day!==b.day)return a.day<b.day?-1:1;var x=gm[a.gk],y=gm[b.gk];if(x!==y)return x<y?-1:1;if(a.gk!==b.gk)return a.gk<b.gk?-1:1;if(a.main!==b.main&&!(allt[a.gk]))return a.main?-1:1;var s1=a.start||'9',s2=b.start||'9';return s1<s2?-1:(s1>s2?1:0);});
  var list=document.getElementById('list');list.innerHTML='';
  var lastDay='',box=null,cxd=null;
  vis.forEach(function(r){
@@ -448,7 +456,7 @@ def row_html(f, lk):
         tcell = f'<b class="tba">{s["tba"]}</b>'; start = ''
     q = ' '.join([f['red']['ua'], f['red']['en'], f['blue']['ua'], f['blue']['en'], (t['name']['ua'] or '') if t else '', (t['name']['en'] or '') if t else '', f['venue']['cityUa'] or '', f['venue']['cityEn'] or '',
                   s['countries'].get(iso, iso), S['uk']['countries'].get(iso, ''), S['en']['countries'].get(iso, ''), v.get('name') or '']).lower()
-    attrs = (f'data-tour="{esc(f.get("tournamentId") or (f.get("group") if light else "") or "")}" data-main="{1 if f.get("main") else 0}" data-id="{f["id"]}" data-start="{start}" data-ms="{MS.get(f["id"], "")}" data-date="{f["date"]}" data-iso="{iso}" data-cont="{esc(v.get("continent"))}" data-div="{div_key(f)}" data-belt="{1 if f.get("belts") else 0}" data-w="{1 if is_women(f) else 0}" '
+    attrs = (f'data-tour="{esc(f.get("tournamentId") or (f.get("group") if light else "") or "")}" data-main="{1 if f.get("main") else 0}" data-id="{f["id"]}" data-start="{start}" data-dayfrom="{f.get("dayFrom") or ""}" data-ms="{MS.get(f["id"], "")}" data-date="{f["date"]}" data-iso="{iso}" data-cont="{esc(v.get("continent"))}" data-div="{div_key(f)}" data-belt="{1 if f.get("belts") else 0}" data-w="{1 if is_women(f) else 0}" '
              f'data-lat="{v.get("lat") if v.get("lat") is not None else ""}" data-lon="{v.get("lon") if v.get("lon") is not None else ""}" data-q="{esc(q)}"')
     inner = (f'<div class="ft{" ap" if f.get("startApprox") and f["startUtc"] else ""}">{tcell}</div><div class="fd"></div><div class="fi"><div class="fp">{esc(a)}<span class="vs">–</span>{esc(b)}</div>'
              f'<div class="fm">{meta}</div><div class="tags">{tags}</div>{night}</div>')
@@ -463,7 +471,13 @@ def build(lk):
     for f in fl:
         k = (f['date'], f.get('tournamentId') or f.get('group') or f['id'])
         gmin[k] = min(gmin.get(k, 'z'), f['startUtc'] or 'z')
-    fl.sort(key=lambda f: (f['date'], gmin[(f['date'], f.get('tournamentId') or f.get('group') or f['id'])], f.get('tournamentId') or f.get('group') or f['id'], 0 if f.get('main') else 1, f['startUtc'] or 'z'))
+    # a card whose every fight has a time is listed in time order (main fight last); otherwise the main fight goes first
+    gall = {}
+    for f in fl:
+        k = (f['date'], f.get('tournamentId') or f.get('group') or f['id'])
+        gall[k] = gall.get(k, True) and bool(f['startUtc'])
+    fl.sort(key=lambda f: (f['date'], gmin[(f['date'], f.get('tournamentId') or f.get('group') or f['id'])], f.get('tournamentId') or f.get('group') or f['id'],
+                           0 if (f.get('main') and not gall[(f['date'], f.get('tournamentId') or f.get('group') or f['id'])]) else 1, f['startUtc'] or 'z'))
     fa = [f for f in fl if f['status'] == 'scheduled']  # cancelled fights stay in the list but are not counted
     # baked fallback grouping by fallback-tz day
     from zoneinfo import ZoneInfo
@@ -472,6 +486,8 @@ def build(lk):
         if f['startUtc']:
             dt = datetime.datetime.strptime(f['startUtc'], '%Y-%m-%dT%H:%MZ').replace(tzinfo=datetime.timezone.utc).astimezone(ZoneInfo(s['fb_tz']))
             d = dt.date()
+        elif f.get('dayFrom'):
+            d = datetime.datetime.strptime(f['dayFrom'], '%Y-%m-%dT%H:%MZ').replace(tzinfo=datetime.timezone.utc).astimezone(ZoneInfo(s['fb_tz'])).date()
         else:
             d = datetime.date.fromisoformat(f['date'])
         groups.setdefault(d, []).append(f)
