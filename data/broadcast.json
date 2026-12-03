@@ -48,6 +48,15 @@
   "src": "netflix.com/tudum: streams live on Netflix globally to all members"
  },
  "bakole-wilder": "@fury-joshua",
+ "benavidez-cieslak": {
+  "UA": "DAZN",
+  "GB": "DAZN",
+  "US": "DAZN",
+  "XX": "DAZN",
+  "xg": true,
+  "confirmed": true,
+  "src": "owner: DAZN everywhere"
+ },
  "haney-paro": {
   "UA": "DAZN",
   "GB": "DAZN",

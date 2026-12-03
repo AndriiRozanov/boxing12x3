@@ -4759,6 +4759,65 @@
    "result": null
   },
   {
+   "id": "benavidez-cieslak",
+   "urls": {
+    "ua": "/ua/benavidez-cieslak",
+    "en": "/en/benavidez-cieslak"
+   },
+   "date": "2026-12-05",
+   "startUtc": "2026-12-06T03:00Z",
+   "startPrecision": "time",
+   "startApprox": false,
+   "startSource": "votes-close.json",
+   "status": "scheduled",
+   "tournamentId": "benavidez-cieslak",
+   "red": {
+    "ua": "Давід Бенавідес",
+    "en": "David Benavidez"
+   },
+   "blue": {
+    "ua": "Міхал Чеслак",
+    "en": "Michal Cieslak"
+   },
+   "division": {
+    "ua": "Важка вага",
+    "en": "Cruiserweight"
+   },
+   "rounds": 12,
+   "belts": [
+    "Пояс WBA",
+    "Пояс WBO",
+    "Пояс WBC"
+   ],
+   "beltsEn": [
+    "WBA",
+    "WBO",
+    "WBC"
+   ],
+   "pa": 64,
+   "ko": null,
+   "venue": {
+    "name": "Desert Diamond Arena",
+    "cityUa": "Глендейл",
+    "cityEn": "Glendale",
+    "countryIso": "US",
+    "continent": "North America",
+    "tz": "America/Phoenix",
+    "lat": 33.53,
+    "lon": -112.26
+   },
+   "broadcast": {
+    "ua": [
+     "DAZN"
+    ],
+    "en": [
+     "DAZN"
+    ]
+   },
+   "result": null,
+   "main": true
+  },
+  {
    "id": "lozan-burgos",
    "urls": {
     "ua": "/ua/lozan-burgos",
@@ -5309,6 +5368,24 @@
   }
  ],
  "tournaments": [
+  {
+   "id": "benavidez-cieslak",
+   "urls": {
+    "ua": "/ua/cards/benavidez-cieslak",
+    "en": "/en/cards/benavidez-cieslak"
+   },
+   "name": {
+    "ua": "Бенавідес – Чеслак",
+    "en": "Benavidez vs Cieslak"
+   },
+   "startDate": "2026-12-05",
+   "venue": "Desert Diamond Arena",
+   "organizer": null,
+   "fights": [
+    "benavidez-cieslak"
+   ],
+   "poster": "/images/cards/benavidez-cieslak.jpg"
+  },
   {
    "id": "big-boxing-night-2020",
    "urls": {

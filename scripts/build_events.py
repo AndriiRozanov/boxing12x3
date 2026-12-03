@@ -41,11 +41,11 @@ TZ={'Riyadh':'Asia/Riyadh','Dubai':'Asia/Dubai','Tokyo':'Asia/Tokyo','Koto-Ku':'
  'London':'Europe/London','Manchester':'Europe/London','Sheffield':'Europe/London','Birmingham':'Europe/London','Bournemouth':'Europe/London','Cardiff':'Europe/London',
  'Dublin':'Europe/Dublin','Düsseldorf':'Europe/Berlin','Rust':'Europe/Berlin','Amsterdam':'Europe/Amsterdam','Kyiv':'Europe/Kyiv','Lviv':'Europe/Kyiv','Lisnyky':'Europe/Kyiv','Vinnytsia':'Europe/Kyiv',
  'Las Vegas':'America/Los_Angeles','Carson':'America/Los_Angeles','San Diego':'America/Los_Angeles','San Francisco':'America/Los_Angeles','New York':'America/New_York',
- 'Mashantucket':'America/New_York','San Antonio':'America/Chicago','Quebec City':'America/Toronto'}
+ 'Mashantucket':'America/New_York','San Antonio':'America/Chicago','Quebec City':'America/Toronto','Glendale':'America/Phoenix'}
 
 VM={ '!FESTrepublic':('Lviv','Ukraine'),'3Arena':('Dublin','Ireland'),'Bournemouth International Centre':('Bournemouth','United Kingdom'),
  'Capitole de Quebec':('Quebec City','Canada'),'Chase Center':('San Francisco','USA'),'Coca-Cola Arena':('Dubai','UAE'),'Copper Box Arena':('London','United Kingdom'),
- 'Dignity Health Sports Park':('Carson','USA'),'ESPRIT arena':('Düsseldorf','Germany'),'Ebara Wave Arena Ota':('Tokyo','Japan'),'Equides Club':('Lisnyky','Ukraine'),
+ 'Dignity Health Sports Park':('Carson','USA'),'Desert Diamond Arena':('Glendale','USA'),'ESPRIT arena':('Düsseldorf','Germany'),'Ebara Wave Arena Ota':('Tokyo','Japan'),'Equides Club':('Lisnyky','Ukraine'),
  'EuropaPark Rust':('Rust','Germany'),'Foxwoods Resort':('Mashantucket','USA'),'Frost Bank Center':('San Antonio','USA'),
  'Infosys Theater at Madison Square Garden':('New York','USA'),'Kingdom Arena':('Riyadh','Saudi Arabia'),'Manchester Arena':('Manchester','United Kingdom'),
  'Meta Apex':('Las Vegas','USA'),'O2 Arena':('London','United Kingdom'),'Passenger Terminal Amsterdam':('Amsterdam','Netherlands'),'Pechanga Arena':('San Diego','USA'),
@@ -239,7 +239,7 @@ COORDS={'Riyadh':(24.71,46.68),'Dubai':(25.20,55.27),'Tokyo':(35.68,139.69),'Joh
  'London':(51.51,-0.13),'Manchester':(53.48,-2.24),'Sheffield':(53.38,-1.47),'Birmingham':(52.48,-1.90),'Bournemouth':(50.72,-1.88),'Cardiff':(51.48,-3.18),
  'Dublin':(53.35,-6.26),'Düsseldorf':(51.23,6.78),'Rust':(48.27,7.73),'Amsterdam':(52.37,4.90),'Kyiv':(50.45,30.52),'Lviv':(49.84,24.03),'Lisnyky':(50.20,30.40),
  'Vinnytsia':(49.23,28.47),'Las Vegas':(36.17,-115.14),'Carson':(33.83,-118.28),'San Diego':(32.72,-117.16),'San Francisco':(37.77,-122.42),'New York':(40.71,-74.01),
- 'Mashantucket':(41.47,-71.96),'San Antonio':(29.42,-98.49),'Quebec City':(46.81,-71.21)}
+ 'Mashantucket':(41.47,-71.96),'San Antonio':(29.42,-98.49),'Quebec City':(46.81,-71.21),'Glendale':(33.53,-112.26)}
 def first_platforms(arr):
     out=[]
     for b in arr or []:
