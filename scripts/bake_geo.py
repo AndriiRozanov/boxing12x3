@@ -70,7 +70,7 @@ INTRO = {
   "Бій Баколе – Вайлдер на 10 раундів у надважкій вазі, без пояса, у карді вечора Ф'юрі – Джошуа. Бій відбудеться 11 грудня в Кардіффі, трансляція на Netflix, час початку цього бою ще не оголошено.",
   "Bakole vs Wilder is a scheduled 10-round non-title heavyweight fight on the Fury vs Joshua card. It takes place on December 11 in Cardiff and is streamed on Netflix; the start time of this fight has not been announced yet."),
  'benavidez-cieslak': (
-  "Бій Бенавідес – Чеслак на 12 раундів – об'єднання поясів у важкій вазі: Давід Бенавідес захищає пояси WBA і WBO, Міхал Чеслак – пояс WBC. Бій відбудеться 5 грудня в Глендейлі, трансляція на DAZN починається 6 грудня о 01:00 за Києвом, головний бій вечора – орієнтовно о 07:15 за Києвом.",
+  "Бій Бенавідес – Чесляк на 12 раундів – об'єднання поясів у важкій вазі: Давід Бенавідес захищає пояси WBA і WBO, Міхал Чесляк – пояс WBC. Бій відбудеться 5 грудня в Глендейлі, трансляція на DAZN починається 6 грудня о 01:00 за Києвом, головний бій вечора – орієнтовно о 07:15 за Києвом.",
   "Benavidez vs Cieslak is a scheduled 12-round cruiserweight unification fight: David Benavidez is the WBA and WBO champion and Michal Cieslak is the WBC champion. It takes place on December 5 in Glendale, Arizona, and is streamed on DAZN from 6:00 PM ET / 11:00 PM GMT; the main event is expected at about 12:15 AM ET / 5:15 AM GMT."),
  'haney-paro': (
   "Бій Хейні – Паро на 12 раундів – об'єднання поясів у напівсередній вазі: Девін Хейні захищає пояс WBO, Ліам Паро – пояс IBF. Бій відбудеться 19 грудня в Сан-Франциско, трансляція на DAZN починається 20 грудня о 03:00 за Києвом, головний бій – орієнтовно о 06:00.",
