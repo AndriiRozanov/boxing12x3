@@ -1,0 +1,61 @@
+{
+ "_readme": "Women boxers. A fight is flagged women's when red or blue English name matches (case/accents ignored). Used by scripts/bake_calendar.py for the 'Women's fights' filter. Add a new boxer here when she appears in the calendar.",
+ "boxers": [
+  {
+   "en": "Francesca Hennessy",
+   "ua": "Франческа Геннессі"
+  },
+  {
+   "en": "Johanna Wonyou",
+   "ua": "Йоганна Вонью"
+  },
+  {
+   "en": "Chantelle Cameron",
+   "ua": "Шантель Кемерон"
+  },
+  {
+   "en": "Mikaela Mayer",
+   "ua": "Мікаела Маєр"
+  },
+  {
+   "en": "Katie Taylor",
+   "ua": "Кеті Тейлор"
+  },
+  {
+   "en": "Amanda Serrano",
+   "ua": "Аманда Серрано"
+  },
+  {
+   "en": "Claressa Shields",
+   "ua": "Клареса Шилдс"
+  },
+  {
+   "en": "Natasha Jonas",
+   "ua": "Наташа Джонас"
+  },
+  {
+   "en": "Alycia Baumgardner",
+   "ua": "Алісія Баумгарднер"
+  },
+  {
+   "en": "Seniesa Estrada",
+   "ua": "Сеніеса Естрада"
+  },
+  {
+   "en": "Savannah Marshall",
+   "ua": "Саванна Маршалл"
+  },
+  {
+   "en": "Skye Nicolson",
+   "ua": "Скай Ніколсон"
+  },
+  {
+   "en": "Ramla Ali",
+   "ua": "Рамла Алі"
+  },
+  {
+   "en": "Lauren Price",
+   "ua": "Лорен Прайс"
+  }
+ ]
+}
