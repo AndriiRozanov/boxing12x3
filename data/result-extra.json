@@ -6,5 +6,11 @@
   {"w": {"ua": "Жахонгір Зокіров", "en": "Jakhongir Zokirov"}, "l": {"ua": "Брендон Колантоніо", "en": "Brandon Colantonio"}, "m": "RTD 1"},
   {"w": {"ua": "Раян Авадзі", "en": "Rayan Awaji"}, "l": {"ua": "Судаїс Лубега", "en": "Sudais Lubega"}, "m": "TKO 3"},
   {"w": {"ua": "Абдулазіз Алотебі", "en": "Abdullaziz Alotebi"}, "l": {"ua": "Езра Ссалі", "en": "Ezra Ssali"}, "m": "UD 4"}
+ ],
+ "zuffa-boxing-14": [
+  {"w": {"ua": "Джамар Таллі", "en": "Jamar Talley"}, "l": {"ua": "Джон Франк Менді", "en": "John Franck Mendy"}, "m": "TKO 8"},
+  {"w": {"ua": "Рахім Анімашаун", "en": "Raheem Animashaun"}, "l": {"ua": "Джейк Джон Клірі", "en": "Jake Jon Cleary"}, "m": "UD 6"},
+  {"w": {"ua": "Найіф Алмовалад", "en": "Nayif Almowalad"}, "l": {"ua": "Бхарані Велмуруган", "en": "Bharany Velmurugan"}, "m": "TKO 1"},
+  {"w": {"ua": "Раян Авадзі", "en": "Rayan Awaji"}, "l": {"ua": "Аарон Ссевалу", "en": "Aaron Ssewalu"}, "m": "TKO 3"}
  ]
 }

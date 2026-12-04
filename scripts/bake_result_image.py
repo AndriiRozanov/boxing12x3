@@ -39,7 +39,7 @@ L = {
 
 def seg(lk, tid):
     s = L[lk]; t = next(x for x in D['tournaments'] if x['id'] == tid)
-    fl = [FIGHT[i] for i in t['fights'] if i in FIGHT]
+    fl = [FIGHT[i] for i in t['fights'] if i in FIGHT and FIGHT[i]['status'] != 'cancelled']
     bad = [f['id'] for f in fl if f['status'] != 'completed' or not (f.get('result') or {}).get('winner')]
     if bad:
         sys.exit(f'Not finished or no winner in data/events.json: {", ".join(bad)}')
