@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "fights": [
   {
    "id": "corrales-freitas",
@@ -4665,7 +4665,7 @@
    "startPrecision": "time",
    "startApprox": false,
    "startSource": "votes-close.json",
-   "status": "scheduled",
+   "status": "completed",
    "tournamentId": "zuffa-boxing-14",
    "red": {
     "ua": "Владислав Сіренко",
@@ -4706,7 +4706,10 @@
      "Charles Martin"
     ]
    },
-   "result": null
+   "result": {
+    "winner": "Владислав Сіренко",
+    "method": "UD 10"
+   }
   },
   {
    "id": "talley-musah",
