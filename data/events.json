@@ -4501,7 +4501,7 @@
    "startPrecision": "time",
    "startApprox": false,
    "startSource": "votes-close.json",
-   "status": "scheduled",
+   "status": "completed",
    "tournamentId": "zuffa-boxing-14",
    "red": {
     "ua": "Джек Мессі",
@@ -4542,7 +4542,10 @@
      "Andrew Tabiti"
     ]
    },
-   "result": null
+   "result": {
+    "winner": "Ендрю Табіті",
+    "method": "UD 10"
+   }
   },
   {
    "id": "mckenna-aleksejevs",

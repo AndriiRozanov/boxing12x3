@@ -1,6 +1,6 @@
 {
  "hits": 4,
- "total": 4,
+ "total": 5,
  "show_from": 30,
  "fights": [
   {
@@ -26,6 +26,14 @@
    "winner": "r",
    "counted": true,
    "hit": true
+  },
+  {
+   "id": "massey-tabiti",
+   "pa": 53,
+   "pb": 47,
+   "winner": "b",
+   "counted": true,
+   "hit": false
   },
   {
    "id": "sirenko-martin",
