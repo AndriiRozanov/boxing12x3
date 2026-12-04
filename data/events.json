@@ -4558,7 +4558,7 @@
    "startPrecision": "time",
    "startApprox": false,
    "startSource": "votes-close.json",
-   "status": "scheduled",
+   "status": "completed",
    "tournamentId": "zuffa-boxing-14",
    "red": {
     "ua": "Аарон Маккена",
@@ -4603,7 +4603,10 @@
      "Jevgenijs Aleksejevs"
     ]
    },
-   "result": null,
+   "result": {
+    "winner": "Аарон Маккена",
+    "method": "UD 12"
+   },
    "main": true
   },
   {

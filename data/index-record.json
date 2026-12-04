@@ -1,6 +1,6 @@
 {
- "hits": 4,
- "total": 5,
+ "hits": 5,
+ "total": 6,
  "show_from": 30,
  "fights": [
   {
@@ -34,6 +34,14 @@
    "winner": "b",
    "counted": true,
    "hit": false
+  },
+  {
+   "id": "mckenna-aleksejevs",
+   "pa": 65,
+   "pb": 35,
+   "winner": "r",
+   "counted": true,
+   "hit": true
   },
   {
    "id": "sirenko-martin",
