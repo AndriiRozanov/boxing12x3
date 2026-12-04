@@ -663,3 +663,9 @@ Source: the owner's per-division table (`heavyweight_dataset.xlsx`: sheets "Бі
 - `bake_also_on.py`: `kdate()` makes UA rows use the Kyiv date when a Kyiv time is shown; EN keeps the venue date with ET time.
 - `bake_home.py`: card fight count includes light entries of the group; label shown when total > 1 and a tournament page exists.
 - Open: Miller-Yoka main-event time is an estimate (about 23:00 Kyiv); Haney card page missing; Yoka boxer card not built (add to heavyweight dataset first); Search Console submission of new URLs; AI-search baseline not started.
+
+## Zuffa Boxing 14 results (Dec 4 2026, branch zuffa14-results-2)
+- Finished fight pages (Sirenko-Martin pattern, result block, referee + judges named, scorecards, visible FAQ, EventCompleted, Index frozen): `sirenko-martin` (UD 10, 98-89 Kardyni, 97-90 Kitanoski, 97-90 Thakshala Tiran, referee Jankowiak, knockdown R5, 2 points off Sirenko in R8 for a headbutt), `chelli-hart` (SD 10, 96-94 Kardyni and 96-94 Sakraoui for Chelli, 94-96 Terlizzi for Hart, referee Padulo Jr). Chelli boxer card updated (18-3-1, last fight, last 5).
+- `talley-musah` is a cancelled page (Opetaia-Wilder pattern, `cancelled:true`): Musah was replaced by John Franck Mendy, reason unknown. No page for Talley-Mendy (quick row only on the card: TKO 8, 3:00).
+- Card `cards/zuffa-boxing-14`: result rows (class `pr mut done`) for Animashaun-Cleary (UD 6, replaces Ledesma, super lightweight), Almowalad-Velmurugan (TKO 1, 1:36) and Awaji-Ssewalu (TKO 3, 1:07), both welterweight 4 rounds, added to the card; fight count 9 -> 11 (card, TOURNAMENTS sub in scorecard.html, tstrips on fight pages, cards.html). Kasparian-Miledzi and MacMillan-Abdallah results to come.
+- "Other fights" FAQ no longer repeats McKenna-Aleksejevs (card page and five fight pages); Lozan-Burgos card FAQ the same. Promoter page statistics for Zuffa are updated after the whole event.

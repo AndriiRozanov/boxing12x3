@@ -1,6 +1,6 @@
 {
- "hits": 3,
- "total": 3,
+ "hits": 4,
+ "total": 4,
  "show_from": 30,
  "fights": [
   {
@@ -13,6 +13,14 @@
   },
   {
    "id": "kabayel-hysa",
+   "pa": 65,
+   "pb": 35,
+   "winner": "r",
+   "counted": true,
+   "hit": true
+  },
+  {
+   "id": "chelli-hart",
    "pa": 65,
    "pb": 35,
    "winner": "r",

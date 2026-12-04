@@ -4444,7 +4444,7 @@
    "startPrecision": "time",
    "startApprox": false,
    "startSource": "votes-close.json",
-   "status": "scheduled",
+   "status": "completed",
    "tournamentId": "zuffa-boxing-14",
    "red": {
     "ua": "Зак Челлі",
@@ -4485,7 +4485,10 @@
      "Jesse Hart"
     ]
    },
-   "result": null
+   "result": {
+    "winner": "Зак Челлі",
+    "method": "SD 10"
+   }
   },
   {
    "id": "massey-tabiti",
@@ -4722,7 +4725,7 @@
    "startPrecision": "time",
    "startApprox": false,
    "startSource": "votes-close.json",
-   "status": "scheduled",
+   "status": "cancelled",
    "tournamentId": "zuffa-boxing-14",
    "red": {
     "ua": "Джамар Таллі",
