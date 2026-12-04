@@ -1782,7 +1782,7 @@
    "status": "completed",
    "tournamentId": null,
    "red": {
-    "ua": "Аарон Маккенна",
+    "ua": "Аарон Маккена",
     "en": "Aaron McKenna"
    },
    "blue": {
@@ -1823,7 +1823,7 @@
     ]
    },
    "result": {
-    "winner": "Аарон Маккенна",
+    "winner": "Аарон Маккена",
     "method": "UD 12"
    },
    "main": true
