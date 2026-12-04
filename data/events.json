@@ -4614,7 +4614,7 @@
    "startPrecision": "time",
    "startApprox": false,
    "startSource": "votes-close.json",
-   "status": "scheduled",
+   "status": "completed",
    "tournamentId": "zuffa-boxing-14",
    "red": {
     "ua": "Раян Розицький",
@@ -4655,7 +4655,10 @@
      "Gaetan Ntambwe"
     ]
    },
-   "result": null
+   "result": {
+    "winner": "Гаетан Нтамбве",
+    "method": "UD 10"
+   }
   },
   {
    "id": "sirenko-martin",
