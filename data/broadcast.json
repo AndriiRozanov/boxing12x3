@@ -76,12 +76,12 @@
   "src": "owner: DAZN"
  },
  "paul-doumbe": {
-  "UA": "Netflix",
-  "GB": "Netflix",
-  "US": "Netflix",
-  "XX": "Netflix",
+  "UA": "DAZN",
+  "GB": "DAZN",
+  "US": "DAZN",
+  "XX": "DAZN",
   "xg": true,
   "confirmed": true,
-  "src": "owner: Netflix"
+  "src": "owner: DAZN"
  }
 }

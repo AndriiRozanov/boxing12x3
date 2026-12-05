@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "fights": [
   {
    "id": "corrales-freitas",
@@ -4823,10 +4823,14 @@
    },
    "broadcast": {
     "ua": [
-     "DAZN"
+     "DAZN",
+     "Давід Бенавідес",
+     "Міхал Чесляк"
     ],
     "en": [
-     "DAZN"
+     "DAZN",
+     "David Benavidez",
+     "Michal Cieslak"
     ]
    },
    "result": null,
@@ -5427,10 +5431,10 @@
    },
    "broadcast": {
     "ua": [
-     "Netflix"
+     "DAZN"
     ],
     "en": [
-     "Netflix"
+     "DAZN"
     ]
    },
    "result": null,
