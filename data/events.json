@@ -4847,7 +4847,7 @@
    "startPrecision": "time",
    "startApprox": true,
    "startSource": "votes-close.json",
-   "status": "scheduled",
+   "status": "completed",
    "tournamentId": "lozan-burgos",
    "red": {
     "ua": "Данило Лозан",
@@ -4888,7 +4888,10 @@
      "Kyivstar TV"
     ]
    },
-   "result": null,
+   "result": {
+    "winner": "Данило Лозан",
+    "method": "UD 8"
+   },
    "main": true
   },
   {
@@ -5004,7 +5007,7 @@
    "startPrecision": "time",
    "startApprox": true,
    "startSource": "votes-close.json",
-   "status": "scheduled",
+   "status": "completed",
    "tournamentId": "lozan-burgos",
    "red": {
     "ua": "Василь Сорокін",
@@ -5045,7 +5048,10 @@
      "Kyivstar TV"
     ]
    },
-   "result": null,
+   "result": {
+    "winner": "Василь Сорокін",
+    "method": "TKO 5"
+   },
    "replaces": [
     {
      "id": "sorokin-serguta",
