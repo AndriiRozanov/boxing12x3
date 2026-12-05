@@ -6,14 +6,16 @@
   var uk = (document.documentElement.lang || '').indexOf('uk') === 0;
   var T = uk ? {
     UA: 'Україна', GB: 'Велика Британія', US: 'США', XX: 'Інша країна', cap: 'Країна',
-    nc: 'Для вашої країни не підтверджено. Показано платформу для інших країн: перевірте доступність у вашому регіоні.',
+    nc: 'Для цієї країни платформу не підтверджено. Показано платформу для інших країн: перевірте доступність у вашому регіоні.',
     xx: 'Платформа може відрізнятися залежно від країни. Перевірте доступність у вашому регіоні.',
-    none: 'Для вашої країни платформу не підтверджено'
+    none: 'Для цієї країни платформу не підтверджено',
+    noneXX: 'Для інших країн офіційного мовника не підтверджено'
   } : {
     UA: 'Ukraine', GB: 'UK & Ireland', US: 'USA', XX: 'Other', cap: 'Country',
-    nc: 'Not confirmed for your country. Showing the platform for other countries: check availability in your region.',
+    nc: 'Not confirmed for this country. Showing the platform for other countries: check availability in your region.',
     xx: 'The platform may differ by country. Check availability in your region.',
-    none: 'Platform not confirmed for your country'
+    none: 'Platform not confirmed for this country',
+    noneXX: 'No official broadcaster confirmed for other countries'
   };
   var ORDER = ['UA', 'GB', 'US', 'XX'];
   var FLAG = { UA: 'ua', GB: 'gb', US: 'us' };
@@ -55,7 +57,7 @@
     var p = data[c], fb = false;
     if (!p) { p = data.XX; fb = true; }
     var msg = '';
-    if (!p) { p = T.none; }
+    if (!p) { p = (c === 'XX') ? T.noneXX : T.none; }
     else if (fb && !data.xg) msg = T.nc;
     else if (c === 'XX' && !data.xg) msg = T.xx;
     [].forEach.call(box.querySelectorAll('.broadcast-platform'), function (el) { setText(el, p); });
