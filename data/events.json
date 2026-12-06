@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "fights": [
   {
    "id": "corrales-freitas",
@@ -4784,7 +4784,7 @@
    "startPrecision": "time",
    "startApprox": true,
    "startSource": "votes-close.json",
-   "status": "scheduled",
+   "status": "completed",
    "tournamentId": "benavidez-cieslak",
    "red": {
     "ua": "Давід Бенавідес",
@@ -4833,7 +4833,10 @@
      "Michal Cieslak"
     ]
    },
-   "result": null,
+   "result": {
+    "winner": "Давід Бенавідес",
+    "method": "TKO 3"
+   },
    "main": true
   },
   {
@@ -4905,7 +4908,7 @@
    "startPrecision": "time",
    "startApprox": true,
    "startSource": "votes-close.json",
-   "status": "scheduled",
+   "status": "completed",
    "tournamentId": "lozan-burgos",
    "red": {
     "ua": "Зоравор Петросян",
@@ -4942,7 +4945,10 @@
      "Kyivstar TV"
     ]
    },
-   "result": null
+   "result": {
+    "winner": "Зоравор Петросян",
+    "method": "UD 8"
+   }
   },
   {
    "id": "sorokin-serguta",
