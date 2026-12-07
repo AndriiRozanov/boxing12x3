@@ -127,9 +127,9 @@
       "ua": "Перша напівсередня вага",
       "en": "Super lightweight"
      },
-     "rounds": null,
+     "rounds": 8,
      "winner": "red",
-     "method": null
+     "method": "TKO 3"
     }
    ]
   },
