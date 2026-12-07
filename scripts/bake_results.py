@@ -24,6 +24,21 @@ T = {
 
 GEN = json.load(open(f'{R}/data/names_gen_ua.json', encoding='utf-8'))
 
+def load_past_light():
+    """Quick records (data/past-light.json): finished fights without their own page, shown as rows without a link."""
+    p = f'{R}/data/past-light.json'
+    if not os.path.exists(p): return []
+    out = []
+    for e in json.load(open(p, encoding='utf-8'))['events']:
+        for i, x in enumerate(e['fights']):
+            w = x['red'] if x['winner'] == 'red' else x['blue']
+            dv = x.get('division') or {}
+            out.append({'id': f"{e['id']}-{i + 1}", 'urls': None, 'light': True, 'date': e['date'], 'startUtc': None, 'status': 'completed',
+                        'tournamentId': e.get('tournament'), 'red': x['red'], 'blue': x['blue'], 'division': {'ua': dv.get('ua'), 'en': dv.get('en')},
+                        'venue': {'name': e['venue']['name'], 'cityUa': e['venue']['cityUa'], 'cityEn': e['venue']['cityEn'], 'countryIso': e['venue'].get('countryIso')},
+                        'result': {'winner': w['ua'], 'method': x.get('method')}})
+    return out
+
 def method(m):
     return (m or '').replace('ТКО', 'TKO').replace('КО', 'KO').replace(' · Раунд ', ' ').replace(' · Round ', ' ').strip()
 
@@ -60,6 +75,9 @@ def row(f, lk, pending=False):
         else: st = (datetime.datetime.fromisoformat(f['date']) + datetime.timedelta(days=1, hours=6)).strftime('%Y-%m-%dT%H:%MZ')
         return (f'<a class="fr wait" data-from="{st}" href="{f["urls"][k]}"><div class="ft">{dc}</div><div class="fd"></div><div class="fi">'
                 f'<div class="fp">{esc(a)}<span class="vs">–</span>{esc(b)}</div><div class="rs">{rs_html}</div><div class="fm">{meta}</div></div><div class="fa">›</div></a>')
+    if f.get('light'):
+        return (f'<div class="fr nolink" data-y="{f["date"][:4]}" data-ym="{ym}" data-q="{esc(q)}"><div class="ft">{dc}</div><div class="fd"></div><div class="fi">'
+                f'<div class="fp">{esc(a)}<span class="vs">–</span>{esc(b)}</div><div class="rs">{rs_html}</div><div class="fm">{meta}</div></div></div>')
     return (f'<a class="fr" data-y="{f["date"][:4]}" data-ym="{ym}" href="{f["urls"][k]}" data-q="{esc(q)}"><div class="ft">{dc}</div><div class="fd"></div><div class="fi">'
             f'<div class="fp">{esc(a)}<span class="vs">–</span>{esc(b)}</div><div class="rs">{rs_html}</div><div class="fm">{meta}</div></div><div class="fa">›</div></a>')
 
@@ -90,7 +108,8 @@ if(pend){var nowt=Date.now(),any=false;[].slice.call(pend.querySelectorAll('.fr'
 
 def build(lk):
     s, t = S[lk], T[lk]; u = lk == 'uk'
-    fl = [f for f in D['fights'] if f['status'] == 'completed' and f['red']['ua'] and (f.get('result') or {}).get('winner') and (f.get('urls') or {}).get(k := ('ua' if u else 'en'))]
+    k = 'ua' if u else 'en'
+    fl = [f for f in D['fights'] + load_past_light() if f['status'] == 'completed' and f['red']['ua'] and (f.get('result') or {}).get('winner') and (f.get('light') or (f.get('urls') or {}).get(k))]
     fl.sort(key=lambda f: (f['date'], f['startUtc'] or ''), reverse=True)
     today = datetime.datetime.now(datetime.timezone.utc).date()
     pend = [f for f in D['fights'] if f['status'] == 'scheduled' and f['red']['ua'] and (f.get('urls') or {}).get(k) and (today - datetime.timedelta(days=14)).isoformat() <= f['date'] <= today.isoformat()]
@@ -105,7 +124,7 @@ def build(lk):
     yms = sorted({f['date'][:7] for f in fl}, reverse=True)
     ychips = f'<button type="button" class="chip on" data-yr="">{t["all"]}</button>' + ''.join(f'<button type="button" class="chip" data-yr="{ym}">{t["mon"][int(ym[5:])-1][:3]} {ym[:4]}</button>' for ym in yms)
     k = s['path']; url = f'{BASE}/{k}/results'
-    items = [{'@type': 'ListItem', 'position': i + 1, 'url': BASE + f['urls'][('ua' if u else 'en')], 'name': f"{f['red']['ua' if u else 'en']} – {f['blue']['ua' if u else 'en']}"} for i, f in enumerate(fl[:50])]
+    items = [{'@type': 'ListItem', 'position': i + 1, 'url': BASE + f['urls'][('ua' if u else 'en')], 'name': f"{f['red']['ua' if u else 'en']} – {f['blue']['ua' if u else 'en']}"} for i, f in enumerate([x for x in fl if x.get("urls")][:50])]
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', 'name': t['h1'], 'description': t['desc'], 'url': url, 'inLanguage': s['lang'], 'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(items), 'itemListElement': items}},
         {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': s['crumb'][0], 'item': BASE + ('/' if u else '/en')}, {'@type': 'ListItem', 'position': 2, 'name': t['crumb'], 'item': url}]}]}

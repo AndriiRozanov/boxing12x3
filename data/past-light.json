@@ -1,0 +1,192 @@
+{
+ "note": "Past fights without their own page (quick records). Shown only on the Results page, no link. Hand-maintained; read by scripts/bake_results.py. winner is red or blue. When a fight gets a page, delete it here.",
+ "events": [
+  {
+   "id": "pl-lozan-burgos",
+   "date": "2026-12-05",
+   "tournament": "lozan-burgos",
+   "venue": {
+    "name": "Stereo Plaza",
+    "cityUa": "Київ",
+    "cityEn": "Kyiv",
+    "countryIso": "UA"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Максим Ніженський",
+      "en": "Maksym Nizhenskyi"
+     },
+     "blue": {
+      "ua": "Дьордь Мізей",
+      "en": "Gyorgy Mizsei"
+     },
+     "division": {
+      "ua": "Перша середня вага",
+      "en": "Super welterweight"
+     },
+     "rounds": 6,
+     "winner": "red",
+     "method": "TKO 3"
+    },
+    {
+     "red": {
+      "ua": "Артем Мельник",
+      "en": "Artem Melnyk"
+     },
+     "blue": {
+      "ua": "Руслан Мєхін",
+      "en": "Ruslan Miekhin"
+     },
+     "division": {
+      "ua": "Надважка вага",
+      "en": "Heavyweight"
+     },
+     "rounds": 6,
+     "winner": "red",
+     "method": "UD 6"
+    },
+    {
+     "red": {
+      "ua": "Павло Романов",
+      "en": "Pavlo Romanov"
+     },
+     "blue": {
+      "ua": "Дмитро Ничипуренко",
+      "en": "Dmytro Nychypurenko"
+     },
+     "division": {
+      "ua": "Середня вага",
+      "en": "Middleweight"
+     },
+     "rounds": 6,
+     "winner": "red",
+     "method": "MD 6"
+    },
+    {
+     "red": {
+      "ua": "Іван Возний",
+      "en": "Ivan Voznyi"
+     },
+     "blue": {
+      "ua": "Олександр Карнарук",
+      "en": "Oleksandr Karnaruk"
+     },
+     "division": {
+      "ua": "Середня вага",
+      "en": "Middleweight"
+     },
+     "rounds": 4,
+     "winner": "red",
+     "method": "TKO 1"
+    },
+    {
+     "red": {
+      "ua": "Ігор Розумович",
+      "en": "Ihor Rozumovych"
+     },
+     "blue": {
+      "ua": "Артем Григорян",
+      "en": "Artem Hryhorian"
+     },
+     "division": {
+      "ua": "Надважка вага",
+      "en": "Heavyweight"
+     },
+     "rounds": 4,
+     "winner": "red",
+     "method": "TKO 2"
+    },
+    {
+     "red": {
+      "ua": "Андрей Трацеускі",
+      "en": "Andrei Tratseuski"
+     },
+     "blue": {
+      "ua": "Денис Чечета",
+      "en": "Denys Checheta"
+     },
+     "division": {
+      "ua": "Друга середня вага",
+      "en": "Super middleweight"
+     },
+     "rounds": 4,
+     "winner": "red",
+     "method": "TKO 1"
+    },
+    {
+     "red": {
+      "ua": "Ілля Штиль",
+      "en": "Illia Shtyl"
+     },
+     "blue": {
+      "ua": "Азат Арга",
+      "en": "Azat Arga"
+     },
+     "division": {
+      "ua": "Перша напівсередня вага",
+      "en": "Super lightweight"
+     },
+     "rounds": null,
+     "winner": "red",
+     "method": null
+    }
+   ]
+  },
+  {
+   "id": "pl-benavidez-cieslak",
+   "date": "2026-12-05",
+   "tournament": "benavidez-cieslak",
+   "venue": {
+    "name": "Desert Diamond Arena",
+    "cityUa": "Глендейл",
+    "cityEn": "Glendale",
+    "countryIso": "US"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Вірджіл Ортіс-молодший",
+      "en": "Vergil Ortiz Jr"
+     },
+     "blue": {
+      "ua": "Браян Мендоса",
+      "en": "Brian Mendoza"
+     },
+     "division": null,
+     "rounds": 10,
+     "winner": "red",
+     "method": "MD 10"
+    },
+    {
+     "red": {
+      "ua": "Еміліано Варгас",
+      "en": "Emiliano Vargas"
+     },
+     "blue": {
+      "ua": "Омар Хуарес",
+      "en": "Omar Juarez"
+     },
+     "division": null,
+     "rounds": 10,
+     "winner": "red",
+     "method": "SD 10"
+    },
+    {
+     "red": {
+      "ua": "Нікіта Цзю",
+      "en": "Nikita Tszyu"
+     },
+     "blue": {
+      "ua": "Роберто Валенсуела-молодший",
+      "en": "Roberto Valenzuela Jr"
+     },
+     "division": null,
+     "rounds": 8,
+     "winner": "red",
+     "method": "UD 8"
+    }
+   ]
+  }
+ ]
+}
