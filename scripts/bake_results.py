@@ -63,7 +63,7 @@ def row(f, lk, pending=False):
     iso = v.get('countryIso') or ''
     flag = f'<img class="flag" src="/images/flags/{iso.lower()}.png" width="16" height="12" alt="" loading="lazy"> ' if iso else ''
     div = (f['division'] or {}).get(k) or ''
-    meta = flag + esc(city) + (f' · {esc(div)}' if div else '')
+    meta = flag + esc(city) + ((' · ' if city else '') + esc(div) if div else '')
     d = datetime.date.fromisoformat(f['date'])
     dc = f'<b>{d.day}</b><small>{s["months"][d.month-1][:3] if u else s["months"][d.month-1]}</small>'
     tour = C.TOUR.get(f.get('tournamentId'))

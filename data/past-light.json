@@ -370,6 +370,373 @@
      "method": "PTS 4"
     }
    ]
+  },
+  {
+   "id": "pl-12-02-gensan",
+   "date": "2026-12-02",
+   "tournament": null,
+   "venue": {
+    "name": "Villa Kristen Resort and Hotel",
+    "cityUa": "Дженерал-Сантос",
+    "cityEn": "General Santos City",
+    "countryIso": "PH"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Марлон Тапалес",
+      "en": "Marlon Tapales"
+     },
+     "blue": {
+      "ua": "Браян Джеймс Вайлд",
+      "en": "Bryan James Wild"
+     },
+     "division": null,
+     "rounds": null,
+     "winner": "red",
+     "method": "KO 5"
+    }
+   ]
+  },
+  {
+   "id": "pl-12-04-antigua",
+   "date": "2026-12-04",
+   "tournament": null,
+   "venue": {
+    "name": "La Polvora",
+    "cityUa": "Антигуа-Гватемала",
+    "cityEn": "Antigua Guatemala",
+    "countryIso": "GT"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Вайєтт Трухільйо",
+      "en": "Wyatt Trujillo"
+     },
+     "blue": {
+      "ua": "Ефраїн Урена",
+      "en": "Efrain Urena"
+     },
+     "division": {
+      "ua": "Друга середня вага",
+      "en": "Super Middleweight"
+     },
+     "rounds": null,
+     "winner": "red",
+     "method": "KO 2"
+    }
+   ]
+  },
+  {
+   "id": "pl-12-04-hamilton",
+   "date": "2026-12-04",
+   "tournament": null,
+   "venue": {
+    "name": "Claudelands Arena",
+    "cityUa": "Гамільтон",
+    "cityEn": "Hamilton",
+    "countryIso": "NZ"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Макс Макінтайр",
+      "en": "Max McIntyre"
+     },
+     "blue": {
+      "ua": "Френсіс Вайтай",
+      "en": "Francis Waitai"
+     },
+     "division": {
+      "ua": "Друга середня вага",
+      "en": "Super Middleweight"
+     },
+     "rounds": 12,
+     "winner": "red",
+     "method": "UD 12"
+    }
+   ]
+  },
+  {
+   "id": "pl-12-04-istanbul",
+   "date": "2026-12-04",
+   "tournament": null,
+   "venue": {
+    "name": "Sinan Erdem Sport Complex",
+    "cityUa": "Стамбул",
+    "cityEn": "Istanbul",
+    "countryIso": "TR"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Хасанбой Дусматов",
+      "en": "Hasanboy Dusmatov"
+     },
+     "blue": {
+      "ua": "Родерік Баутіста",
+      "en": "Roderick Bautista"
+     },
+     "division": null,
+     "rounds": 10,
+     "winner": "red",
+     "method": "UD 10"
+    }
+   ]
+  },
+  {
+   "id": "pl-12-04-copper",
+   "date": "2026-12-04",
+   "tournament": null,
+   "venue": {
+    "name": "Copper Box Arena",
+    "cityUa": "Лондон",
+    "cityEn": "London",
+    "countryIso": "GB"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Адам Азім",
+      "en": "Adam Azim"
+     },
+     "blue": {
+      "ua": "Габріель Голлас Валенсуела",
+      "en": "Gabriel Gollaz Valenzuela"
+     },
+     "division": null,
+     "rounds": 12,
+     "winner": "red",
+     "method": "UD 12"
+    },
+    {
+     "red": {
+      "ua": "Франческа Геннессі",
+      "en": "Francesca Hennessy"
+     },
+     "blue": {
+      "ua": "Йоганна Вонью",
+      "en": "Johanna Wonyou"
+     },
+     "division": {
+      "ua": "Легша вага",
+      "en": "Bantamweight"
+     },
+     "rounds": 10,
+     "winner": "red",
+     "method": "UD 10"
+    },
+    {
+     "red": {
+      "ua": "Фрейзер Кларк",
+      "en": "Frazer Clarke"
+     },
+     "blue": {
+      "ua": "Ден Гарбер",
+      "en": "Dan Garber"
+     },
+     "division": null,
+     "rounds": null,
+     "winner": "red",
+     "method": "TKO 2"
+    }
+   ]
+  },
+  {
+   "id": "pl-12-05-gien",
+   "date": "2026-12-05",
+   "tournament": null,
+   "venue": {
+    "name": "Salle Cuiry",
+    "cityUa": "Жьєн",
+    "cityEn": "Gien",
+    "countryIso": "FR"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Ефрем Барико",
+      "en": "Ephrem Bariko"
+     },
+     "blue": {
+      "ua": "Нурредін Ель Гумі",
+      "en": "Nourredine El Goumi"
+     },
+     "division": null,
+     "rounds": null,
+     "winner": "red",
+     "method": "TKO 2"
+    }
+   ]
+  },
+  {
+   "id": "pl-12-05-harrow",
+   "date": "2026-12-05",
+   "tournament": null,
+   "venue": {
+    "name": "Harrow Leisure Centre",
+    "cityUa": "Гарроу",
+    "cityEn": "Harrow",
+    "countryIso": "GB"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Елліс Зорро",
+      "en": "Ellis Zorro"
+     },
+     "blue": {
+      "ua": "Росс Макгуайґан",
+      "en": "Ross McGuigan"
+     },
+     "division": null,
+     "rounds": 6,
+     "winner": "red",
+     "method": "PTS 6"
+    }
+   ]
+  },
+  {
+   "id": "pl-12-10-vale",
+   "date": "2026-12-10",
+   "tournament": null,
+   "venue": {
+    "name": "Vale Sports Arena",
+    "cityUa": "Кардіфф",
+    "cityEn": "Cardiff",
+    "countryIso": "GB"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Джеймі Чікева",
+      "en": "Jeamie Tshikeva"
+     },
+     "blue": {
+      "ua": "Джастіс Хуні",
+      "en": "Justis Huni"
+     },
+     "division": {
+      "ua": "Надважка вага",
+      "en": "Heavyweight"
+     },
+     "rounds": 12,
+     "winner": "blue",
+     "method": "TKO 10"
+    }
+   ]
+  },
+  {
+   "id": "pl-12-10-orlando",
+   "date": "2026-12-10",
+   "tournament": null,
+   "venue": {
+    "name": "Caribe Royale Orlando",
+    "cityUa": "Орландо",
+    "cityEn": "Orlando",
+    "countryIso": "US"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Робейсі Рамірес",
+      "en": "Robeisy Ramirez"
+     },
+     "blue": {
+      "ua": "Хесус Еммануель Домінгес Акоста",
+      "en": "Jesus Emmanuel Dominguez Acosta"
+     },
+     "division": null,
+     "rounds": null,
+     "winner": "red",
+     "method": "KO 2"
+    }
+   ]
+  },
+  {
+   "id": "pl-12-12-ottawa",
+   "date": "2026-12-12",
+   "tournament": null,
+   "venue": {
+    "name": "Hard Rock Casino Ottawa",
+    "cityUa": "Оттава",
+    "cityEn": "Ottawa",
+    "countryIso": "CA"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Вадим Клим",
+      "en": "Vadym Klym"
+     },
+     "blue": {
+      "ua": "Брендон Паласіос Рейєс",
+      "en": "Brandon Palacios Reyes"
+     },
+     "division": null,
+     "rounds": null,
+     "winner": "red",
+     "method": "TKO 1"
+    }
+   ]
+  },
+  {
+   "id": "pl-12-12-monaco",
+   "date": "2026-12-12",
+   "tournament": null,
+   "venue": {
+    "name": "Salle des Étoiles",
+    "cityUa": "Монте-Карло",
+    "cityEn": "Monte Carlo",
+    "countryIso": "MC"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Лео Атанг",
+      "en": "Leo Atang"
+     },
+     "blue": {
+      "ua": "Матеус Мунхоз да Пенья",
+      "en": "Mateus Munhoz Da Penha"
+     },
+     "division": null,
+     "rounds": 6,
+     "winner": "red",
+     "method": "TKO 2"
+    }
+   ]
+  },
+  {
+   "id": "pl-12-12-unknown",
+   "date": "2026-12-12",
+   "tournament": null,
+   "venue": {
+    "name": null,
+    "cityUa": "",
+    "cityEn": "",
+    "countryIso": null
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Дмітрій Бівол",
+      "en": "Dmitrii Bivol"
+     },
+     "blue": {
+      "ua": "Каллум Сміт",
+      "en": "Callum Smith"
+     },
+     "division": {
+      "ua": "Напівважка вага",
+      "en": "Light Heavyweight"
+     },
+     "rounds": 12,
+     "winner": "red",
+     "method": "UD 12"
+    }
+   ]
   }
  ]
 }
