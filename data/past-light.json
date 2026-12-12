@@ -719,6 +719,23 @@
      "rounds": 6,
      "winner": "red",
      "method": "TKO 2"
+    },
+    {
+     "red": {
+      "ua": "Джош Падлі",
+      "en": "Josh Padley"
+     },
+     "blue": {
+      "ua": "Мусса Голам",
+      "en": "Moussa Gholam"
+     },
+     "division": {
+      "ua": "Друга напівлегка вага",
+      "en": "Super Featherweight"
+     },
+     "rounds": null,
+     "winner": "blue",
+     "method": "TKO 5"
     }
    ]
   },
