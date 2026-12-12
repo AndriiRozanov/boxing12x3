@@ -187,6 +187,189 @@
      "method": "UD 8"
     }
    ]
+  },
+  {
+   "id": "pl-fury-joshua",
+   "date": "2026-12-11",
+   "tournament": "fury-joshua",
+   "venue": {
+    "name": "Principality Stadium",
+    "cityUa": "Кардіфф",
+    "cityEn": "Cardiff",
+    "countryIso": "GB"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Хаято Цуцумі",
+      "en": "Hayato Tsutsumi"
+     },
+     "blue": {
+      "ua": "Віктор Пасільяс",
+      "en": "Victor Pasillas"
+     },
+     "division": {
+      "en": "Super Featherweight",
+      "ua": "Друга напівлегка вага"
+     },
+     "rounds": 12,
+     "winner": "red",
+     "method": "SD 12"
+    },
+    {
+     "red": {
+      "ua": "Джо Кордіна",
+      "en": "Joe Cordina"
+     },
+     "blue": {
+      "ua": "Маурісіо Лара",
+      "en": "Mauricio Lara"
+     },
+     "division": {
+      "en": "Lightweight",
+      "ua": "Легка вага"
+     },
+     "rounds": 10,
+     "winner": "red",
+     "method": "UD 10"
+    },
+    {
+     "red": {
+      "ua": "Мозес Джоллі",
+      "en": "Moses Jolly"
+     },
+     "blue": {
+      "ua": "Ігор Адієль Маседу",
+      "en": "Igor Adiel Macedo"
+     },
+     "division": {
+      "en": "Heavyweight",
+      "ua": "Надважка вага"
+     },
+     "rounds": 10,
+     "winner": "red",
+     "method": "UD 10"
+    },
+    {
+     "red": {
+      "ua": "Константіно Нанга",
+      "en": "Constantino Nanga"
+     },
+     "blue": {
+      "ua": "Леррон Річардс",
+      "en": "Lerrone Richards"
+     },
+     "division": {
+      "en": "Light Heavyweight",
+      "ua": "Напівважка вага"
+     },
+     "rounds": 8,
+     "winner": "red",
+     "method": "PTS 8"
+    },
+    {
+     "red": {
+      "ua": "Да'Мейзон Ванхаутер",
+      "en": "Da'Mazion Vanhouter"
+     },
+     "blue": {
+      "ua": "Майкл Ессомба",
+      "en": "Michael Essomba"
+     },
+     "division": {
+      "en": "Heavyweight",
+      "ua": "Надважка вага"
+     },
+     "rounds": 8,
+     "winner": "blue",
+     "method": "PTS 8"
+    },
+    {
+     "red": {
+      "ua": "Рейто Цуцумі",
+      "en": "Reito Tsutsumi"
+     },
+     "blue": {
+      "ua": "Мухіб Фазелдін",
+      "en": "Muheeb Fazeldin"
+     },
+     "division": {
+      "en": "Super Featherweight",
+      "ua": "Друга напівлегка вага"
+     },
+     "rounds": 8,
+     "winner": "red",
+     "method": "TKO 1"
+    },
+    {
+     "red": {
+      "ua": "Майкі Таллон",
+      "en": "Mikie Tallon"
+     },
+     "blue": {
+      "ua": "Шон Брюс",
+      "en": "Sean Bruce"
+     },
+     "division": {
+      "en": "Super Flyweight",
+      "ua": "Друга найлегша вага"
+     },
+     "rounds": 6,
+     "winner": "red",
+     "method": "PTS 6"
+    },
+    {
+     "red": {
+      "ua": "Мохаммед Алакель",
+      "en": "Mohammed Alakel"
+     },
+     "blue": {
+      "ua": "Роджер Рівера",
+      "en": "Rogger Rivera"
+     },
+     "division": {
+      "en": "Super Featherweight",
+      "ua": "Друга напівлегка вага"
+     },
+     "rounds": 6,
+     "winner": "red",
+     "method": "PTS 6"
+    },
+    {
+     "red": {
+      "ua": "Одел Камара",
+      "en": "Odel Kamara"
+     },
+     "blue": {
+      "ua": "Патрік Матейчек",
+      "en": "Patrik Matejcek"
+     },
+     "division": {
+      "en": "Super Welterweight",
+      "ua": "Перша середня вага"
+     },
+     "rounds": 4,
+     "winner": "red",
+     "method": "PTS 4"
+    },
+    {
+     "red": {
+      "ua": "Роман Ф'юрі",
+      "en": "Roman Fury"
+     },
+     "blue": {
+      "ua": "Адам Коларік",
+      "en": "Adam Kolarik"
+     },
+     "division": {
+      "en": "Heavyweight",
+      "ua": "Надважка вага"
+     },
+     "rounds": 4,
+     "winner": "red",
+     "method": "PTS 4"
+    }
+   ]
   }
  ]
 }

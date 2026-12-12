@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-12",
  "fights": [
   {
    "id": "corrales-freitas",
@@ -2138,7 +2138,7 @@
     "en": "/en/garcia-benn"
    },
    "date": "2026-09-12",
-   "startUtc": "2026-09-12T00:00Z",
+   "startUtc": "2026-09-11T21:00Z",
    "startPrecision": "time",
    "startApprox": false,
    "startSource": "page JSON-LD",
@@ -5133,7 +5133,7 @@
    "startPrecision": "time",
    "startApprox": true,
    "startSource": "votes-close.json",
-   "status": "scheduled",
+   "status": "completed",
    "tournamentId": "fury-joshua",
    "red": {
     "ua": "Мартін Баколе",
@@ -5170,7 +5170,10 @@
      "Netflix"
     ]
    },
-   "result": null,
+   "result": {
+    "winner": "Мартін Баколе",
+    "method": "TKO 3"
+   },
    "replaces": [
     {
      "id": "opetaia-wilder",
@@ -5196,7 +5199,7 @@
    "startPrecision": "time",
    "startApprox": true,
    "startSource": "votes-close.json",
-   "status": "scheduled",
+   "status": "completed",
    "tournamentId": "fury-joshua",
    "red": {
     "ua": "Тайсон Ф'юрі",
@@ -5237,7 +5240,10 @@
      "Netflix"
     ]
    },
-   "result": null,
+   "result": {
+    "winner": "Ентоні Джошуа",
+    "method": "MD 12"
+   },
    "main": true
   },
   {

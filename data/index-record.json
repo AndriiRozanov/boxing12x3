@@ -1,6 +1,6 @@
 {
- "hits": 5,
- "total": 6,
+ "hits": 8,
+ "total": 10,
  "show_from": 30,
  "fights": [
   {
@@ -48,6 +48,38 @@
    "pa": 65,
    "pb": 35,
    "winner": "r",
+   "counted": true,
+   "hit": true
+  },
+  {
+   "id": "benavidez-cieslak",
+   "pa": 64,
+   "pb": 36,
+   "winner": "r",
+   "counted": true,
+   "hit": true
+  },
+  {
+   "id": "petrosyan-jara",
+   "pa": 65,
+   "pb": 35,
+   "winner": "r",
+   "counted": true,
+   "hit": true
+  },
+  {
+   "id": "bakole-wilder",
+   "pa": 35,
+   "pb": 65,
+   "winner": "r",
+   "counted": true,
+   "hit": false
+  },
+  {
+   "id": "fury-joshua",
+   "pa": 47,
+   "pb": 53,
+   "winner": "b",
    "counted": true,
    "hit": true
   }
