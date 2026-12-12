@@ -624,6 +624,20 @@
      "rounds": 12,
      "winner": "blue",
      "method": "TKO 10"
+    },
+    {
+     "red": {
+      "ua": "Султан Альмохаммед",
+      "en": "Sultan Almohammed"
+     },
+     "blue": {
+      "ua": "Хорхе Бальмаседа",
+      "en": "Jorge Balmaceda"
+     },
+     "division": null,
+     "rounds": null,
+     "winner": "red",
+     "method": "KO 2"
     }
    ]
   },
@@ -735,6 +749,36 @@
      "rounds": 12,
      "winner": "red",
      "method": "UD 12"
+    }
+   ]
+  },
+  {
+   "id": "pl-12-05-paranaque",
+   "date": "2026-12-05",
+   "tournament": null,
+   "venue": {
+    "name": "The Flash Grand Ballroom of the Elorde Sports Complex",
+    "cityUa": "Паранаке",
+    "cityEn": "Parañaque",
+    "countryIso": "PH"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Джон Вінсент Панґга",
+      "en": "John Vincent Pangga"
+     },
+     "blue": {
+      "ua": "Кеннет Албіно",
+      "en": "Kenneth Albino"
+     },
+     "division": {
+      "ua": "Друга найлегша вага",
+      "en": "Super Flyweight"
+     },
+     "rounds": 10,
+     "winner": "red",
+     "method": "UD 10"
     }
    ]
   }
