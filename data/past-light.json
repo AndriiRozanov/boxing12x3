@@ -798,6 +798,50 @@
      "method": "UD 10"
     }
    ]
+  },
+  {
+   "id": "pl-12-13-goldcoast",
+   "date": "2026-12-13",
+   "tournament": null,
+   "venue": {
+    "name": "Cbus Super Stadium",
+    "cityUa": "Голд-Кост",
+    "cityEn": "Gold Coast",
+    "countryIso": "AU"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Ерісланді Лара",
+      "en": "Erislandy Lara"
+     },
+     "blue": {
+      "ua": "Тім Цзю",
+      "en": "Tim Tszyu"
+     },
+     "division": {
+      "ua": "Середня вага",
+      "en": "Middleweight"
+     },
+     "rounds": null,
+     "winner": "red",
+     "method": "KO 10"
+    },
+    {
+     "red": {
+      "ua": "Джермелл Чарло",
+      "en": "Jermell Charlo"
+     },
+     "blue": {
+      "ua": "Брок Джарвіс",
+      "en": "Brock Jarvis"
+     },
+     "division": null,
+     "rounds": null,
+     "winner": "red",
+     "method": "KO 5"
+    }
+   ]
   }
  ]
 }
