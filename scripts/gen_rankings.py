@@ -81,8 +81,8 @@ def flag(c,l):
     if not k: return ''
     alt=CUA.get(c,c) if l=='ua' else c.replace('N. Ireland','Northern Ireland')
     return f'<img class="fl" src="/images/flags/{k}.png" alt="{e(alt)}" title="{e(alt)}" width="20" height="15" loading="lazy">'
-T={'ua':dict(home='Головна',rk='Рейтинги',tag_s='Super',tag_i='Тимчасовий',tag_r='Regular',champ='Чемпіон',vac='Вакантний пояс',vpos='Вакантна позиція',all_orgs='Усі організації в цій вазі',src='Джерело',src_t='офіційний рейтинг',asof='станом на',monthly='Рейтинги оновлюються щомісяця за офіційними списками організацій.',only_wbc='Дивізіон є лише в рейтингу WBC.',read='Читай також',p4p='Найкращі боксери незалежно від ваги (P4P) за версією The Ring',ko='КО',top10='Топ-10',more='Показати всі дивізіони',champs_h='Чемпіони за дивізіонами',orgs_h='Рейтинги за організаціями',divs_h='Рейтинги за дивізіонами',list_h='Топ-10 рейтингу',ndiv='дивізіонів',vk='Вакантний'),
-'en':dict(home='Home',rk='Rankings',tag_s='Super',tag_i='Interim',tag_r='Regular',champ='Champion',vac='Vacant title',vpos='Vacant position',all_orgs='All organizations in this division',src='Source',src_t='official ranking',asof='as of',monthly='Rankings are updated monthly from the organizations\' official lists.',only_wbc='This division is only rated by the WBC.',read='Read next',p4p='Best fighters regardless of weight (P4P) according to The Ring',ko='KO',top10='Top 10',more='Show all divisions',champs_h='Champions by division',orgs_h='Rankings by organization',divs_h='Rankings by division',list_h='Top 10 ranking',ndiv='divisions',vk='Vacant')}
+T={'ua':dict(home='Головна',rk='Рейтинги',tag_s='Super',tag_i='Тимчасовий',tag_r='Regular',tag_g='Gold',champ='Чемпіон',vac='Вакантний пояс',vpos='Вакантна позиція',all_orgs='Усі організації в цій вазі',src='Джерело',src_t='офіційний рейтинг',asof='станом на',monthly='Рейтинги оновлюються щомісяця за офіційними списками організацій.',only_wbc='Дивізіон є лише в рейтингу WBC.',read='Читай також',p4p='Найкращі боксери незалежно від ваги (P4P) за версією The Ring',ko='КО',top10='Топ-10',more='Показати всі дивізіони',champs_h='Чемпіони за дивізіонами',orgs_h='Рейтинги за організаціями',divs_h='Рейтинги за дивізіонами',list_h='Топ-10 рейтингу',ndiv='дивізіонів',vk='Вакантний'),
+'en':dict(home='Home',rk='Rankings',tag_s='Super',tag_i='Interim',tag_r='Regular',tag_g='Gold',champ='Champion',vac='Vacant title',vpos='Vacant position',all_orgs='All organizations in this division',src='Source',src_t='official ranking',asof='as of',monthly='Rankings are updated monthly from the organizations\' official lists.',only_wbc='This division is only rated by the WBC.',read='Read next',p4p='Best fighters regardless of weight (P4P) according to The Ring',ko='KO',top10='Top 10',more='Show all divisions',champs_h='Champions by division',orgs_h='Rankings by organization',divs_h='Rankings by division',list_h='Top 10 ranking',ndiv='divisions',vk='Vacant')}
 BASE=re.search(r'<style>(.*?)</style>',open('ua/promoters.html',encoding='utf-8').read(),re.S).group(1)
 CSS='''
 .rk-tabs{display:flex;gap:6px;overflow-x:auto;margin:0 0 12px;padding-bottom:2px}
@@ -249,7 +249,7 @@ def champ_list(d,i):
 def card(l,org,n,c,st,wide=False):
     t=T[l]; col=ORGC[org]
     if n.startswith('VACANT'): return f'<div class="rk-ch vacant{" wide" if wide else ""}" style="--oc:{col}"><span class="rk-o">{org}</span><div class="rk-nm">{t["vac"]}</div></div>'
-    tag={'Super':t['tag_s'],'Interim':t['tag_i'],'Regular':t['tag_r']}.get(st,'')
+    tag={'Super':t['tag_s'],'Interim':t['tag_i'],'Regular':t['tag_r'],'Gold':t['tag_g']}.get(st,'')
     return f'<div class="rk-ch{" wide" if wide else ""}" style="--oc:{col}"><span class="rk-o">{org}</span><div class="rk-nm">{nm(n,l)}</div><div class="rk-ct">{flag(c,l)}<span>{e(CUA.get(c,c) if l=="ua" else c)}</span>'+(f'<em>{tag}</em>' if tag else '')+'</div></div>'
 def vac_parts(raw):
     pass
