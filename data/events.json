@@ -5721,7 +5721,7 @@
    "startUtc": null,
    "startPrecision": "date",
    "startApprox": false,
-   "startSource": "page date",
+   "startSource": "broadcast block (Kyiv time)",
    "status": "scheduled",
    "tournamentId": "paul-doumbe",
    "red": {

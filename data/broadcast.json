@@ -95,11 +95,19 @@
  },
  "paul-doumbe": {
   "UA": "DAZN",
-  "GB": "DAZN",
-  "US": "DAZN",
+  "GB": {
+   "uk": "DAZN і Prime Video",
+   "en": "DAZN and Prime Video"
+  },
+  "US": {
+   "uk": "DAZN і Prime Video (США і Канада)",
+   "en": "DAZN and Prime Video (US and Canada)"
+  },
+  "NL": "Kijk",
+  "AE": "STARZPLAY",
   "XX": "DAZN",
   "xg": true,
   "confirmed": true,
-  "src": "owner: DAZN"
+  "src": "owner (official broadcast graphic): US and Canada DAZN and Prime 2 PM ET, UK DAZN and Prime 7 PM GMT, Netherlands Kijk 8 PM CET, UAE STARZPLAY 11 PM GST"
  }
 }

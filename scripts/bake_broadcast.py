@@ -14,7 +14,7 @@ def entry(k):
 
 def flat(e, lang):
     out = {}
-    for c in KEYS:
+    for c in KEYS + tuple(x for x in ('NL', 'AE') if e.get(x)):
         v = e.get(c)
         out[c] = (v.get('uk' if lang == 'ua' else 'en') if isinstance(v, dict) else v)
     out['xg'] = 1 if e.get('xg') else 0

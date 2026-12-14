@@ -5,27 +5,29 @@
   var data; try { data = JSON.parse(box.getAttribute('data-bc')); } catch (e) { return; }
   var uk = (document.documentElement.lang || '').indexOf('uk') === 0;
   var T = uk ? {
-    UA: 'Україна', GB: 'Велика Британія', US: 'США', XX: 'Інша країна', cap: 'Країна',
+    UA: 'Україна', GB: 'Велика Британія', US: 'США', NL: 'Нідерланди', AE: 'ОАЕ', XX: 'Інша країна', cap: 'Країна',
     nc: 'Для цієї країни платформу не підтверджено. Показано платформу для інших країн: перевірте доступність у вашому регіоні.',
     xx: 'Платформа може відрізнятися залежно від країни. Перевірте доступність у вашому регіоні.',
     none: 'Для цієї країни платформу не підтверджено',
     noneXX: 'Для інших країн офіційного мовника не підтверджено'
   } : {
-    UA: 'Ukraine', GB: 'UK & Ireland', US: 'USA', XX: 'Other', cap: 'Country',
+    UA: 'Ukraine', GB: 'UK & Ireland', US: 'USA', NL: 'Netherlands', AE: 'UAE', XX: 'Other', cap: 'Country',
     nc: 'Not confirmed for this country. Showing the platform for other countries: check availability in your region.',
     xx: 'The platform may differ by country. Check availability in your region.',
     none: 'Platform not confirmed for this country',
     noneXX: 'No official broadcaster confirmed for other countries'
   };
-  var ORDER = ['UA', 'GB', 'US', 'XX'];
-  var FLAG = { UA: 'ua', GB: 'gb', US: 'us' };
+  var ORDER = ['UA', 'GB', 'US', 'NL', 'AE', 'XX'].filter(function (c) { return (c !== 'NL' && c !== 'AE') || data[c]; });
+  var FLAG = { UA: 'ua', GB: 'gb', US: 'us', NL: 'nl', AE: 'ae' };
   var TZ = {
     UA: ['Europe/Kyiv', 'Europe/Kiev', 'Europe/Uzhgorod', 'Europe/Zaporozhye'],
-    GB: ['Europe/London', 'Europe/Dublin', 'Europe/Belfast', 'Europe/Jersey', 'Europe/Guernsey', 'Europe/Isle_of_Man']
+    GB: ['Europe/London', 'Europe/Dublin', 'Europe/Belfast', 'Europe/Jersey', 'Europe/Guernsey', 'Europe/Isle_of_Man'],
+    NL: ['Europe/Amsterdam'],
+    AE: ['Asia/Dubai']
   };
   function detect() {
     var tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
-    for (var c in TZ) if (TZ[c].indexOf(tz) > -1) return c;
+    for (var c in TZ) if (TZ[c].indexOf(tz) > -1 && ORDER.indexOf(c) > -1) return c;
     if (/^America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Juneau|Sitka|Nome|Adak|Menominee|Yakutat|Metlakatla)|^America\/(Indiana|Kentucky|North_Dakota)\/|^Pacific\/Honolulu$/.test(tz)) return 'US';
     return 'XX';
   }
