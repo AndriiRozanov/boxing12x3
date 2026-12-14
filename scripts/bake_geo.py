@@ -88,7 +88,7 @@ INTRO = {
   "Бій Алієв – Камбаров на 6 раундів у напівсередній вазі, без пояса, у програмі турніру Rising Stars III: Constellation. Бій відбудеться 19 грудня у Львові, трансляція на Київстар ТБ починається о 16:00 за Києвом.",
   "Aliyev vs Kambarov is a scheduled 6-round non-title welterweight fight on the Rising Stars III: Constellation card. It takes place on December 19 in Lviv and is streamed on DAZN from 9:00 AM ET / 2:00 PM GMT."),
  'abduraimov-arce': (
-  "Бій Абдурайімов – Арсе на 6 раундів у другій напівлегкій вазі, без пояса, у програмі турніру Rising Stars III: Constellation. Бій відбудеться 19 грудня у Львові, трансляція на Київстар ТБ починається о 16:00 за Києвом.",
+  "Бій Абдураімов – Арсе на 6 раундів у другій напівлегкій вазі, без пояса, у програмі турніру Rising Stars III: Constellation. Бій відбудеться 19 грудня у Львові, трансляція на Київстар ТБ починається о 16:00 за Києвом.",
   "Abduraimov vs Arce is a scheduled 6-round non-title super featherweight fight on the Rising Stars III: Constellation card. It takes place on December 19 in Lviv and is streamed on DAZN from 9:00 AM ET / 2:00 PM GMT."),
  'miller-yoka': (
   "Бій Міллер – Йока на 10 раундів – елімінатор WBA в надважкій вазі: американець Джаррелл Міллер зустрінеться з французом Тоні Йокою. Бій відбудеться 20 грудня в Аккрі, трансляція на DAZN починається о 21:00 за Києвом.",
