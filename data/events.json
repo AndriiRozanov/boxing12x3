@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "fights": [
   {
    "id": "corrales-freitas",
@@ -5297,6 +5297,106 @@
    "result": null
   },
   {
+   "id": "abduraimov-arce",
+   "urls": {
+    "ua": "/ua/abduraimov-arce",
+    "en": "/en/abduraimov-arce"
+   },
+   "date": "2026-12-19",
+   "startUtc": "2026-12-19T14:00Z",
+   "startPrecision": "time",
+   "startApprox": false,
+   "startSource": "votes-close.json",
+   "status": "scheduled",
+   "tournamentId": "rising-stars-iii",
+   "red": {
+    "ua": "Айдер Абдурайімов",
+    "en": "Aider Abduraimov"
+   },
+   "blue": {
+    "ua": "Реукен Кона Факундо Арсе",
+    "en": "Reuquen Cona Facundo Arce"
+   },
+   "division": {
+    "ua": "Друга напівлегка вага",
+    "en": "Super Featherweight"
+   },
+   "rounds": 6,
+   "belts": [],
+   "beltsEn": [],
+   "pa": null,
+   "ko": null,
+   "venue": {
+    "name": "Emily Resort",
+    "cityUa": "Львів, Україна",
+    "cityEn": "Lviv",
+    "countryIso": "UA",
+    "continent": "Europe",
+    "tz": "Europe/Kyiv",
+    "lat": 49.84,
+    "lon": 24.03
+   },
+   "broadcast": {
+    "ua": [
+     "Київстар ТБ"
+    ],
+    "en": [
+     "DAZN"
+    ]
+   },
+   "result": null
+  },
+  {
+   "id": "aliyev-kambarov",
+   "urls": {
+    "ua": "/ua/aliyev-kambarov",
+    "en": "/en/aliyev-kambarov"
+   },
+   "date": "2026-12-19",
+   "startUtc": "2026-12-19T14:00Z",
+   "startPrecision": "time",
+   "startApprox": false,
+   "startSource": "votes-close.json",
+   "status": "scheduled",
+   "tournamentId": "rising-stars-iii",
+   "red": {
+    "ua": "Ельвін Алієв",
+    "en": "Elvin Aliyev"
+   },
+   "blue": {
+    "ua": "Машхурбек Камбаров",
+    "en": "Mashkhurbek Kambarov"
+   },
+   "division": {
+    "ua": "Напівсередня вага",
+    "en": "Welterweight"
+   },
+   "rounds": 6,
+   "belts": [],
+   "beltsEn": [],
+   "pa": null,
+   "ko": null,
+   "venue": {
+    "name": "Emily Resort",
+    "cityUa": "Львів, Україна",
+    "cityEn": "Lviv",
+    "countryIso": "UA",
+    "continent": "Europe",
+    "tz": "Europe/Kyiv",
+    "lat": 49.84,
+    "lon": 24.03
+   },
+   "broadcast": {
+    "ua": [
+     "Київстар ТБ"
+    ],
+    "en": [
+     "DAZN"
+    ]
+   },
+   "result": null
+  },
+  {
    "id": "haney-paro",
    "urls": {
     "ua": "/ua/haney-paro",
@@ -5345,6 +5445,210 @@
    "broadcast": {
     "ua": [
      "DAZN"
+    ],
+    "en": [
+     "DAZN"
+    ]
+   },
+   "result": null
+  },
+  {
+   "id": "illiusha-guzel",
+   "urls": {
+    "ua": "/ua/illiusha-guzel",
+    "en": "/en/illiusha-guzel"
+   },
+   "date": "2026-12-19",
+   "startUtc": "2026-12-19T14:00Z",
+   "startPrecision": "time",
+   "startApprox": false,
+   "startSource": "votes-close.json",
+   "status": "scheduled",
+   "tournamentId": "rising-stars-iii",
+   "red": {
+    "ua": "Павло Іллюша",
+    "en": "Pavlo Illiusha"
+   },
+   "blue": {
+    "ua": "Кенан Гюзель",
+    "en": "Kenan Guzel"
+   },
+   "division": {
+    "ua": "Друга середня вага",
+    "en": "Super Middleweight"
+   },
+   "rounds": 8,
+   "belts": [],
+   "beltsEn": [],
+   "pa": null,
+   "ko": null,
+   "venue": {
+    "name": "Emily Resort",
+    "cityUa": "Львів, Україна",
+    "cityEn": "Lviv",
+    "countryIso": "UA",
+    "continent": "Europe",
+    "tz": "Europe/Kyiv",
+    "lat": 49.84,
+    "lon": 24.03
+   },
+   "broadcast": {
+    "ua": [
+     "Київстар ТБ"
+    ],
+    "en": [
+     "DAZN"
+    ]
+   },
+   "result": null
+  },
+  {
+   "id": "khyzhnyak-kongolo",
+   "urls": {
+    "ua": "/ua/khyzhnyak-kongolo",
+    "en": "/en/khyzhnyak-kongolo"
+   },
+   "date": "2026-12-19",
+   "startUtc": "2026-12-19T14:00Z",
+   "startPrecision": "time",
+   "startApprox": false,
+   "startSource": "votes-close.json",
+   "status": "scheduled",
+   "tournamentId": "rising-stars-iii",
+   "red": {
+    "ua": "Олександр Хижняк",
+    "en": "Oleksandr Khyzhnyak"
+   },
+   "blue": {
+    "ua": "Йоанн Конголо",
+    "en": "Yoann Kongolo"
+   },
+   "division": {
+    "ua": "Напівважка вага",
+    "en": "Light Heavyweight"
+   },
+   "rounds": 10,
+   "belts": [
+    "Пояс WBA Gold International"
+   ],
+   "beltsEn": [
+    "WBA Gold International"
+   ],
+   "pa": null,
+   "ko": null,
+   "venue": {
+    "name": "Emily Resort",
+    "cityUa": "Львів, Україна",
+    "cityEn": "Lviv",
+    "countryIso": "UA",
+    "continent": "Europe",
+    "tz": "Europe/Kyiv",
+    "lat": 49.84,
+    "lon": 24.03
+   },
+   "broadcast": {
+    "ua": [
+     "Київстар ТБ"
+    ],
+    "en": [
+     "DAZN"
+    ]
+   },
+   "result": null
+  },
+  {
+   "id": "laktionov-ivkov",
+   "urls": {
+    "ua": "/ua/laktionov-ivkov",
+    "en": "/en/laktionov-ivkov"
+   },
+   "date": "2026-12-19",
+   "startUtc": "2026-12-19T14:00Z",
+   "startPrecision": "time",
+   "startApprox": false,
+   "startSource": "votes-close.json",
+   "status": "scheduled",
+   "tournamentId": "rising-stars-iii",
+   "red": {
+    "ua": "Микола Лактіонов",
+    "en": "Mykola Laktionov"
+   },
+   "blue": {
+    "ua": "Олександр Івков",
+    "en": "Oleksandr Ivkov"
+   },
+   "division": {
+    "ua": "Напівважка вага",
+    "en": "Light Heavyweight"
+   },
+   "rounds": 8,
+   "belts": [],
+   "beltsEn": [],
+   "pa": null,
+   "ko": null,
+   "venue": {
+    "name": "Emily Resort",
+    "cityUa": "Львів, Україна",
+    "cityEn": "Lviv",
+    "countryIso": "UA",
+    "continent": "Europe",
+    "tz": "Europe/Kyiv",
+    "lat": 49.84,
+    "lon": 24.03
+   },
+   "broadcast": {
+    "ua": [
+     "Київстар ТБ"
+    ],
+    "en": [
+     "DAZN"
+    ]
+   },
+   "result": null
+  },
+  {
+   "id": "lapin-ciriani",
+   "urls": {
+    "ua": "/ua/lapin-ciriani",
+    "en": "/en/lapin-ciriani"
+   },
+   "date": "2026-12-19",
+   "startUtc": "2026-12-19T14:00Z",
+   "startPrecision": "time",
+   "startApprox": false,
+   "startSource": "votes-close.json",
+   "status": "scheduled",
+   "tournamentId": "rising-stars-iii",
+   "red": {
+    "ua": "Даніель Лапін",
+    "en": "Daniel Lapin"
+   },
+   "blue": {
+    "ua": "Нікола Чіріані",
+    "en": "Nicola Ciriani"
+   },
+   "division": {
+    "ua": "Напівважка вага",
+    "en": "Light Heavyweight"
+   },
+   "rounds": 10,
+   "belts": [],
+   "beltsEn": [],
+   "pa": null,
+   "ko": null,
+   "venue": {
+    "name": "Emily Resort",
+    "cityUa": "Львів, Україна",
+    "cityEn": "Lviv",
+    "countryIso": "UA",
+    "continent": "Europe",
+    "tz": "Europe/Kyiv",
+    "lat": 49.84,
+    "lon": 24.03
+   },
+   "broadcast": {
+    "ua": [
+     "Київстар ТБ"
     ],
     "en": [
      "DAZN"
@@ -5615,6 +5919,22 @@
     "illiusha-jordelli"
    ],
    "poster": "/images/cards/rising-stars-ii.jpg"
+  },
+  {
+   "id": "rising-stars-iii",
+   "urls": {
+    "ua": "/ua/cards/rising-stars-iii",
+    "en": "/en/cards/rising-stars-iii"
+   },
+   "name": {
+    "ua": "Rising Stars III: Constellation",
+    "en": "Rising Stars III: Constellation"
+   },
+   "startDate": "2026-12-19",
+   "venue": "Emily Resort",
+   "organizer": "Usyk 17 Promotions",
+   "fights": [],
+   "poster": "/images/cards/rising-stars-iii.jpg"
   },
   {
    "id": "rising-stars",

@@ -72,6 +72,24 @@ INTRO = {
  'benavidez-cieslak': (
   "Бій Бенавідес – Чесляк на 12 раундів – об'єднання поясів у важкій вазі: Давід Бенавідес захищає пояси WBA і WBO, Міхал Чесляк – пояс WBC. Бій відбудеться 5 грудня в Глендейлі, трансляція на DAZN починається 6 грудня о 01:00 за Києвом, головний бій вечора – орієнтовно о 07:15 за Києвом.",
   "Benavidez vs Cieslak is a scheduled 12-round cruiserweight unification fight: David Benavidez is the WBA and WBO champion and Michal Cieslak is the WBC champion. It takes place on December 5 in Glendale, Arizona, and is streamed on DAZN from 6:00 PM ET / 11:00 PM GMT; the main event is expected at about 12:15 AM ET / 5:15 AM GMT."),
+ 'khyzhnyak-kongolo': (
+  "Бій Хижняк – Конголо на 10 раундів у напівважкій вазі: на кону пояс WBA Gold International, який захищає українець Олександр Хижняк проти швейцарця Йоанна Конголо. Бій відбудеться 19 грудня у Львові, трансляція на Київстар ТБ починається о 16:00 за Києвом.",
+  "Khyzhnyak vs Kongolo is a scheduled 10-round Light heavyweight fight for the WBA Gold International title, defended by Ukraine's Oleksandr Khyzhnyak against Switzerland's Yoann Kongolo. It takes place on December 19 in Lviv and is streamed on DAZN from 9:00 AM ET / 2:00 PM GMT."),
+ 'lapin-ciriani': (
+  "Бій Лапін – Чіріані на 10 раундів у напівважкій вазі, без пояса, у програмі турніру Rising Stars III: Constellation. Бій відбудеться 19 грудня у Львові, трансляція на Київстар ТБ починається о 16:00 за Києвом.",
+  "Lapin vs Ciriani is a scheduled 10-round non-title light heavyweight fight on the Rising Stars III: Constellation card. It takes place on December 19 in Lviv and is streamed on DAZN from 9:00 AM ET / 2:00 PM GMT."),
+ 'laktionov-ivkov': (
+  "Бій Лактіонов – Івков на 8 раундів у напівважкій вазі, без пояса, у програмі турніру Rising Stars III: Constellation. Бій відбудеться 19 грудня у Львові, трансляція на Київстар ТБ починається о 16:00 за Києвом.",
+  "Laktionov vs Ivkov is a scheduled 8-round non-title light heavyweight fight on the Rising Stars III: Constellation card. It takes place on December 19 in Lviv and is streamed on DAZN from 9:00 AM ET / 2:00 PM GMT."),
+ 'illiusha-guzel': (
+  "Бій Іллюша – Гюзель на 8 раундів у другій середній вазі, без пояса, у програмі турніру Rising Stars III: Constellation. Бій відбудеться 19 грудня у Львові, трансляція на Київстар ТБ починається о 16:00 за Києвом.",
+  "Illiusha vs Guzel is a scheduled 8-round non-title super middleweight fight on the Rising Stars III: Constellation card. It takes place on December 19 in Lviv and is streamed on DAZN from 9:00 AM ET / 2:00 PM GMT."),
+ 'aliyev-kambarov': (
+  "Бій Алієв – Камбаров на 6 раундів у напівсередній вазі, без пояса, у програмі турніру Rising Stars III: Constellation. Бій відбудеться 19 грудня у Львові, трансляція на Київстар ТБ починається о 16:00 за Києвом.",
+  "Aliyev vs Kambarov is a scheduled 6-round non-title welterweight fight on the Rising Stars III: Constellation card. It takes place on December 19 in Lviv and is streamed on DAZN from 9:00 AM ET / 2:00 PM GMT."),
+ 'abduraimov-arce': (
+  "Бій Абдурайімов – Арсе на 6 раундів у другій напівлегкій вазі, без пояса, у програмі турніру Rising Stars III: Constellation. Бій відбудеться 19 грудня у Львові, трансляція на Київстар ТБ починається о 16:00 за Києвом.",
+  "Abduraimov vs Arce is a scheduled 6-round non-title super featherweight fight on the Rising Stars III: Constellation card. It takes place on December 19 in Lviv and is streamed on DAZN from 9:00 AM ET / 2:00 PM GMT."),
  'miller-yoka': (
   "Бій Міллер – Йока на 10 раундів – елімінатор WBA в надважкій вазі: американець Джаррелл Міллер зустрінеться з французом Тоні Йокою. Бій відбудеться 20 грудня в Аккрі, трансляція на DAZN починається о 21:00 за Києвом.",
   "Miller vs Yoka is a scheduled 10-round heavyweight WBA eliminator: American Jarrell Miller faces Frenchman Tony Yoka. It takes place on December 20 in Accra, Ghana, and is streamed on DAZN from 2:00 PM ET / 7:00 PM GMT."),

@@ -57,6 +57,24 @@
   "confirmed": true,
   "src": "owner: DAZN everywhere"
  },
+ "rising-stars-iii": {
+  "UA": {
+   "uk": "Київстар ТБ",
+   "en": "Kyivstar TV"
+  },
+  "GB": "DAZN",
+  "US": "DAZN",
+  "XX": "DAZN",
+  "xg": true,
+  "confirmed": true,
+  "src": "owner: DAZN worldwide, Kyivstar TV in Ukraine"
+ },
+ "khyzhnyak-kongolo": "@rising-stars-iii",
+ "lapin-ciriani": "@rising-stars-iii",
+ "laktionov-ivkov": "@rising-stars-iii",
+ "illiusha-guzel": "@rising-stars-iii",
+ "aliyev-kambarov": "@rising-stars-iii",
+ "abduraimov-arce": "@rising-stars-iii",
  "miller-yoka": {
   "UA": "DAZN",
   "GB": "DAZN",
