@@ -1411,6 +1411,62 @@
      "belts": []
     }
    ]
-  }
+  },
+  {
+  "id": "le-12-19-lviv",
+  "date": "2026-12-19",
+  "group": "rising-stars-iii",
+  "platform": null,
+  "venue": {
+   "name": "Emily Resort",
+   "cityUa": "Львів",
+   "cityEn": "Lviv",
+   "countryIso": "UA",
+   "continent": "Europe",
+   "lat": 49.84,
+   "lon": 24.03
+  },
+  "fights": [
+   {
+    "red": {
+     "ua": "Максим Зименко",
+     "en": "Maksym Zymenko"
+    },
+    "blue": {
+     "ua": "Владислав Стась",
+     "en": "Vladyslav Stas"
+    },
+    "division": null,
+    "rounds": null,
+    "belts": []
+   },
+   {
+    "red": {
+     "ua": "Олександр Гриців",
+     "en": "Oleksandr Hrytsiv"
+    },
+    "blue": {
+     "ua": "Хосе Хуліо Рохас Мунгія",
+     "en": "Jose Julio Rojas Munguia"
+    },
+    "division": null,
+    "rounds": null,
+    "belts": []
+   },
+   {
+    "red": {
+     "ua": "Джамал Кулієв",
+     "en": "Jamal Kuliiev"
+    },
+    "blue": {
+     "ua": "Аллеф Джорделлі",
+     "en": "Allef Jordelli"
+    },
+    "division": null,
+    "rounds": null,
+    "belts": []
+   }
+  ]
+ }
  ]
 }
