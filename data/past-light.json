@@ -842,6 +842,106 @@
      "method": "KO 5"
     }
    ]
+  },
+  {
+   "id": "pl-rising-stars-iii",
+   "date": "2026-12-19",
+   "tournament": "rising-stars-iii",
+   "venue": {
+    "name": "Emily Resort",
+    "cityUa": "Львів",
+    "cityEn": "Lviv",
+    "countryIso": "UA"
+   },
+   "fights": [
+    {
+     "red": {
+      "ua": "Максим Зименко",
+      "en": "Maksym Zymenko"
+     },
+     "blue": {
+      "ua": "Владислав Стась",
+      "en": "Vladyslav Stas"
+     },
+     "division": null,
+     "rounds": 6,
+     "winner": "red",
+     "method": "UD 6"
+    },
+    {
+     "red": {
+      "ua": "Олександр Гриців",
+      "en": "Oleksandr Hrytsiv"
+     },
+     "blue": {
+      "ua": "Хосе Хуліо Рохас Мунгія",
+      "en": "Jose Julio Rojas Munguia"
+     },
+     "division": null,
+     "rounds": null,
+     "winner": "red",
+     "method": "KO 4"
+    },
+    {
+     "red": {
+      "ua": "Джамал Кулієв",
+      "en": "Jamal Kuliiev"
+     },
+     "blue": {
+      "ua": "Аллеф Джорделлі",
+      "en": "Allef Jordelli"
+     },
+     "division": null,
+     "rounds": null,
+     "winner": "red",
+     "method": "RTD 3"
+    },
+    {
+     "red": {
+      "ua": "Павло Іллюша",
+      "en": "Pavlo Illiusha"
+     },
+     "blue": {
+      "ua": "Матіас Еррера",
+      "en": "Matias Herrera"
+     },
+     "division": {
+      "en": "Super middleweight",
+      "ua": "Друга середня вага"
+     },
+     "rounds": null,
+     "winner": "red",
+     "method": "KO 4"
+    },
+    {
+     "red": {
+      "ua": "Дмитро Ловчинський",
+      "en": "Dmytro Lovchynskyi"
+     },
+     "blue": {
+      "ua": "Павел Соур",
+      "en": "Pavel Sour"
+     },
+     "division": null,
+     "rounds": null,
+     "winner": "red",
+     "method": "TKO 1"
+    },
+    {
+     "red": {
+      "ua": "Олександр Деньгуб",
+      "en": "Oleksandr Denhub"
+     },
+     "blue": {
+      "ua": "Валеріу Размеріца",
+      "en": "Valeriu Razmerita"
+     },
+     "division": null,
+     "rounds": 4,
+     "winner": "red",
+     "method": "UD 4"
+    }
+   ]
   }
  ]
 }
